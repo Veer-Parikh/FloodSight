@@ -1,0 +1,927 @@
+{
+  "base_commit": "551813e87a96faa9ba0ae7ad1d0308de64498115",
+  "config": {
+    "batch_size": 8,
+    "epochs": 4,
+    "learning_rate": 0.001,
+    "optical_bands": [
+      "B4",
+      "B3",
+      "B2",
+      "B8",
+      "B11",
+      "B12"
+    ],
+    "patch_size": 128,
+    "radar_bands": [
+      "VV",
+      "VH"
+    ],
+    "resnet_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "seed": 42,
+    "threads": 4,
+    "unet_width": 8
+  },
+  "config_sha256": "27d9c2af73b59a40dc39a04456a23ae5bbae3c00697bb00e1671f602b79298e4",
+  "folds": {
+    "train": {
+      "chip_ids": [
+        "Ghana_103272",
+        "Ghana_147015",
+        "Ghana_24858",
+        "India_1072277",
+        "India_285297",
+        "India_324254"
+      ],
+      "event_ids": [
+        "Ghana",
+        "India"
+      ],
+      "patches": 83
+    },
+    "validation": {
+      "chip_ids": [
+        "Nigeria_143329",
+        "Nigeria_439488",
+        "Nigeria_529525"
+      ],
+      "event_ids": [
+        "Nigeria"
+      ],
+      "patches": 48
+    }
+  },
+  "inventory_sha256": "fdaeff4bd41b98222a45abd100fd49f108a9ee16761acfa4be7c7ec96ea73dde",
+  "normalization": {
+    "bands": [
+      "VV",
+      "VH",
+      "B4",
+      "B3",
+      "B2",
+      "B8",
+      "B11",
+      "B12"
+    ],
+    "mean": [
+      -8.826040267944336,
+      -15.579346656799316,
+      821.0777587890625,
+      1122.5726318359375,
+      1131.879638671875,
+      2876.33642578125,
+      1879.2987060546875,
+      883.2241821289062
+    ],
+    "std": [
+      3.023458480834961,
+      3.403428554534912,
+      316.226318359375,
+      232.1598663330078,
+      230.1360626220703,
+      814.5062255859375,
+      598.2689208984375,
+      381.3383483886719
+    ]
+  },
+  "release": "Sen1Floods11 v1.1",
+  "run_id": "phase2-20261203T071818Z-1d9a8863",
+  "runtime": {
+    "device": "cpu",
+    "numpy": "2.3.5",
+    "python": "3.11.18",
+    "rasterio": "1.4.3",
+    "torch": "2.7.1+cpu",
+    "torchvision": "0.22.1+cpu"
+  },
+  "source_sha256": {
+    "__init__.py": "6f3628df5d1f590331dacf5a3748792163b1201003832cf9dc1555abf16a87ba",
+    "__main__.py": "cd8b93b096ed7def78d0df5b7c34c132186c1ae3945c5206236e4483466bde5b",
+    "baselines/__init__.py": "c2930312a86ee26357e06cdada7e071d6268f168e89fe7249baeba75857441fa",
+    "baselines/phase1.py": "2a69f64dd0d6f2bb10b3f51afcb76fbd5b24bfec65a4c5c51b37e1b8150a32c7",
+    "baselines/water.py": "1efc209dc4add6a2f5ff7e7e46a45f4334b445247773b877b9e84c436f0cd78c",
+    "data/__init__.py": "7f2eedd642b7550c514620a68c857ef6bf3032713ddde1aa00335cb58a742235",
+    "data/acquire.py": "22fd8d1b765c26802256ca86f56a59f2ef72a8e51e93b414cf493030cd99fd6c",
+    "data/inventory.py": "006e418368d9d29c95f9db2b2c756c6580bb9d21c1ab6318f6493005511a494e",
+    "data/labels.py": "90335161efd60f57cce9e70a690d3db41b02b196ae86bc637589f306bf5f6d08",
+    "data/splits.py": "18e5ea6e65134cd9134667b58d8a4bd9fc7a8ddc0e1e9fa236aaf5fdf80f75f7",
+    "evaluation/__init__.py": "7334edebc8afcb86f692b2225a72acbc4b1f009703ef2fbcac6e67b5e41cb506",
+    "evaluation/segmentation.py": "a4de2888a6b3566edd05cba11a069539e5b7ca0bbf7101a01cfaea5bd9903465",
+    "logging.py": "6de94dfeebc287b448b00869fcec7e2d759467ed935736eb9a5ac4e798bb8d0e",
+    "models/__init__.py": "2fb4593f8ec67c1d45a5934580a6aa0b778fb9d6c77cd401ad03a18ca6bd0d31",
+    "models/losses.py": "dc0047131c33edd777c1f248dc3f47736fc7c448c54831da83211ba9c3ebb2b5",
+    "models/resnet_unet.py": "2c12240fbb0cd961562313be34640efad01cb065d4455fcf817bd9dc67783d42",
+    "models/unet.py": "a33977fd07d2db45614cdb03fd24ed8c78f0939d30ca5b291996bf24fe9a14a7",
+    "nn_scratch/__init__.py": "bb7a75beefa0978b2a8381747dbeb94687154c8ad9818363118cdd69de1286bf",
+    "nn_scratch/convolution.py": "674424c94c41e84bc2f93e884e0244bb12ea21a132c254c07018a6c5414e78a4",
+    "nn_scratch/layers.py": "018f4c051ac8fbc581a662f2cff529623894511b32e80100673d79229ae05024",
+    "training/__init__.py": "db3e45ac01cdf63f532a69de8c129df624ae5a79ceaf13bca05bccde6bdac21a",
+    "training/dataset.py": "297efffb230037df20f11d3fbfe1f302b73b92b857638fd06375bb700811b599",
+    "training/patches.py": "d627ba4c6f7d8e5f251795cd8f28cb65c56126670aaa17e06cd2d69774121cca",
+    "training/phase2.py": "17bdf35146e5056a13dcf6b60ee0dd98441d0b9ced32e16e9ca45badf1e734a6"
+  },
+  "split_sha256": "70438eb3ceb9884faa28e232e0de26c51c3bda420823722dc1d21a699ac90809",
+  "variants": {
+    "fused-ce-unet": {
+      "bands": [
+        "VV",
+        "VH",
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 2,
+      "checkpoint": "fused-ce-unet.pth",
+      "checkpoint_sha256": "93f6be4e500119d6a7b1c449cd36029a34b896ad241fe5300f5fb8fe488f490a",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.9471173611554232,
+          "val_loss": 0.880691130956014,
+          "val_macro_iou": 0.23070631103520833
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.679780900478363,
+          "val_loss": 0.8476850092411041,
+          "val_macro_iou": 0.23080861938059102
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6141155633059415,
+          "val_loss": 0.8336951732635498,
+          "val_macro_iou": 0.23080552557138298
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5643735040317882,
+          "val_loss": 0.8124171793460846,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "ce",
+      "modality": "fused",
+      "parameters": 30163,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.8182177832440806,
+            "iou": 0.6923591941416664,
+            "precision": 0.692385363331655,
+            "recall": 0.9999454132509333,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.00013331911262798635,
+            "iou": 6.66640001066624e-05,
+            "precision": 0.3409090909090909,
+            "recall": 6.667259311938839e-05,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23080861938059102
+      }
+    },
+    "fused-combined-resnet-pretrained": {
+      "bands": [
+        "VV",
+        "VH",
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 1,
+      "checkpoint": "fused-combined-resnet-pretrained.pth",
+      "checkpoint_sha256": "13dc9f8266825041cb25dbe258e462e525ad8ec481091826db974b86e7676b57",
+      "encoder": "resnet-pretrained",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6265827417373657,
+          "val_loss": 0.6965101361274719,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5440873286940835,
+          "val_loss": 0.676207443078359,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5119859792969443,
+          "val_loss": 0.6498392721017202,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4850611144846136,
+          "val_loss": 0.6280035873254141,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "combined",
+      "modality": "fused",
+      "parameters": 2917523,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.818233733667468,
+            "iou": 0.692382036091415,
+            "precision": 0.692382036091415,
+            "recall": 1.0,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23079401203047167
+      }
+    },
+    "fused-combined-resnet-random": {
+      "bands": [
+        "VV",
+        "VH",
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 1,
+      "checkpoint": "fused-combined-resnet-random.pth",
+      "checkpoint_sha256": "eee8fe28360ccda5610a83a3a96c6883deef24a866e06b09ce083514020080c1",
+      "encoder": "resnet-random",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6255098960616372,
+          "val_loss": 0.6926211615403494,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5426550941033796,
+          "val_loss": 0.6732922742764155,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5103616118431091,
+          "val_loss": 0.6495292683442434,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4836514510891654,
+          "val_loss": 0.6424213722348213,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "combined",
+      "modality": "fused",
+      "parameters": 2917523,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.818233733667468,
+            "iou": 0.692382036091415,
+            "precision": 0.692382036091415,
+            "recall": 1.0,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23079401203047167
+      }
+    },
+    "fused-combined-unet": {
+      "bands": [
+        "VV",
+        "VH",
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 2,
+      "checkpoint": "fused-combined-unet.pth",
+      "checkpoint_sha256": "7862523eca451886ef0527e263df14dab111d56a56f2b58da72d7f5f755c6cbd",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.8177115808833729,
+          "val_loss": 0.7647644778092703,
+          "val_macro_iou": 0.23072812070544846
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6564566926522688,
+          "val_loss": 0.7383445302645365,
+          "val_macro_iou": 0.23080861938059102
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6123677763071927,
+          "val_loss": 0.7268787125746409,
+          "val_macro_iou": 0.23080059617915938
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5832040364092047,
+          "val_loss": 0.7112474044164022,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "combined",
+      "modality": "fused",
+      "parameters": 30163,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.8182177832440806,
+            "iou": 0.6923591941416664,
+            "precision": 0.692385363331655,
+            "recall": 0.9999454132509333,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.00013331911262798635,
+            "iou": 6.66640001066624e-05,
+            "precision": 0.3409090909090909,
+            "recall": 6.667259311938839e-05,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23080861938059102
+      }
+    },
+    "fused-dice-unet": {
+      "bands": [
+        "VV",
+        "VH",
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 4,
+      "checkpoint": "fused-dice-unet.pth",
+      "checkpoint_sha256": "d2b185b8adfa1dcc493c5f616125b82f87fe85d25cedd98a1069a490ed263ce8",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6825340661135587,
+          "val_loss": 0.6378346184889475,
+          "val_macro_iou": 0.2409046676992326
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6182062571698969,
+          "val_loss": 0.6036115686098734,
+          "val_macro_iou": 0.44760536318654626
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.576019362969832,
+          "val_loss": 0.5738925238450369,
+          "val_macro_iou": 0.5720159597109788
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5578425797549161,
+          "val_loss": 0.554982473452886,
+          "val_macro_iou": 0.5731368425671207
+        }
+      ],
+      "loss": "dice",
+      "modality": "fused",
+      "parameters": 30163,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9605865876399539,
+            "iou": 0.9241622016969057,
+            "precision": 0.9531908930891976,
+            "recall": 0.9680979442240396,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0014956066554496167,
+            "iou": 0.0007483629560336763,
+            "precision": 0.0010280133641737343,
+            "recall": 0.0027434842249657062,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.8854833986162463,
+            "iou": 0.794499963048423,
+            "precision": 0.9123870773060747,
+            "recall": 0.8601208996355232,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.5731368425671207
+      }
+    },
+    "optical-ce-unet": {
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 3,
+      "checkpoint": "optical-ce-unet.pth",
+      "checkpoint_sha256": "8590e997d5b33bee0c9be63bd675a9e211bac3b3065b92dc272e5765fede3550",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.9079169414260171,
+          "val_loss": 0.9163705309232076,
+          "val_macro_iou": 0.22980794634508342
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5296476618810133,
+          "val_loss": 0.8791233549515406,
+          "val_macro_iou": 0.23077961397924793
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.43003271384672687,
+          "val_loss": 0.8626909156640371,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3834483948620883,
+          "val_loss": 0.8470094700654348,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "ce",
+      "modality": "optical",
+      "parameters": 30019,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.818233733667468,
+            "iou": 0.692382036091415,
+            "precision": 0.692382036091415,
+            "recall": 1.0,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23079401203047167
+      }
+    },
+    "optical-combined-unet": {
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 4,
+      "checkpoint": "optical-combined-unet.pth",
+      "checkpoint_sha256": "e5e5b5ac7849183db958f30c4eea8213e459de5b0f573b9a7492ad58ef3715de",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7859930070963773,
+          "val_loss": 0.7666658808787664,
+          "val_macro_iou": 0.22911517124874473
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.560536422512748,
+          "val_loss": 0.7338485270738602,
+          "val_macro_iou": 0.23078096379655014
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.49128320813179016,
+          "val_loss": 0.7014559085170428,
+          "val_macro_iou": 0.23079387362093481
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4601402553645047,
+          "val_loss": 0.678058385848999,
+          "val_macro_iou": 0.23081128731129205
+        }
+      ],
+      "loss": "combined",
+      "modality": "optical",
+      "parameters": 30019,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.8182699218067638,
+            "iou": 0.6924338619338761,
+            "precision": 0.6924497532210858,
+            "recall": 0.9999668580452096,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23081128731129205
+      }
+    },
+    "optical-dice-unet": {
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11",
+        "B12"
+      ],
+      "best_epoch": 4,
+      "checkpoint": "optical-dice-unet.pth",
+      "checkpoint_sha256": "0630c958194d1e17c5368b337ade64eb615fbd965a260f1c9e8ccc70ffc503cf",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6593204249035228,
+          "val_loss": 0.6084866722424825,
+          "val_macro_iou": 0.23066450945718517
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5737900733947754,
+          "val_loss": 0.5697392324606577,
+          "val_macro_iou": 0.22984344720585673
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5218039100820367,
+          "val_loss": 0.5323215425014496,
+          "val_macro_iou": 0.4629185107140839
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4979790178212253,
+          "val_loss": 0.5033742984135946,
+          "val_macro_iou": 0.5480042160572608
+        }
+      ],
+      "loss": "dice",
+      "modality": "optical",
+      "parameters": 30019,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9454176984622795,
+            "iou": 0.896485458824537,
+            "precision": 0.9136285361511619,
+            "recall": 0.9794987766719628,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.8555256752559821,
+            "iou": 0.7475271893472453,
+            "precision": 0.9332653993833419,
+            "recall": 0.7897413103386968,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.5480042160572608
+      }
+    },
+    "radar-ce-unet": {
+      "bands": [
+        "VV",
+        "VH"
+      ],
+      "best_epoch": 2,
+      "checkpoint": "radar-ce-unet.pth",
+      "checkpoint_sha256": "21ff231c0a0a62a0cedd09cf6a531615b61aa5e05cdf533d68d25701ed823774",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7496655583381653,
+          "val_loss": 0.8048045039176941,
+          "val_macro_iou": 0.23073275074668098
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5254535322839563,
+          "val_loss": 0.7666852573553721,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4768757793036374,
+          "val_loss": 0.7572517792383829,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4356968186118386,
+          "val_loss": 0.7508412500222524,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "ce",
+      "modality": "radar",
+      "parameters": 29731,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.818233733667468,
+            "iou": 0.692382036091415,
+            "precision": 0.692382036091415,
+            "recall": 1.0,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23079401203047167
+      }
+    },
+    "radar-combined-unet": {
+      "bands": [
+        "VV",
+        "VH"
+      ],
+      "best_epoch": 2,
+      "checkpoint": "radar-combined-unet.pth",
+      "checkpoint_sha256": "781fc480d7887fc43de15e7c91659a24fb9fdd90dd1346501a7f6c646f417ecf",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.695178053595803,
+          "val_loss": 0.7070902387301127,
+          "val_macro_iou": 0.23073095097327245
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5586767088283192,
+          "val_loss": 0.6802054941654205,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5248940153555437,
+          "val_loss": 0.670590211947759,
+          "val_macro_iou": 0.23079401203047167
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5009935010563243,
+          "val_loss": 0.6625998169183731,
+          "val_macro_iou": 0.23079401203047167
+        }
+      ],
+      "loss": "combined",
+      "modality": "radar",
+      "parameters": 29731,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.818233733667468,
+            "iou": 0.692382036091415,
+            "precision": 0.692382036091415,
+            "recall": 1.0,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.23079401203047167
+      }
+    },
+    "radar-dice-unet": {
+      "bands": [
+        "VV",
+        "VH"
+      ],
+      "best_epoch": 4,
+      "checkpoint": "radar-dice-unet.pth",
+      "checkpoint_sha256": "433ae567cc613be9275f48df33ab4545d7cf9dceb7d72cabc364e3683ec8190d",
+      "encoder": "unet",
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6395975893194025,
+          "val_loss": 0.6100981732209524,
+          "val_macro_iou": 0.23064633538273546
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5884975790977478,
+          "val_loss": 0.5946271518866221,
+          "val_macro_iou": 0.23126030021919167
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5653372515331615,
+          "val_loss": 0.5843464732170105,
+          "val_macro_iou": 0.3326924698952773
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5565201098268683,
+          "val_loss": 0.5751786331335703,
+          "val_macro_iou": 0.368019866499786
+        }
+      ],
+      "loss": "dice",
+      "modality": "radar",
+      "parameters": 29731,
+      "validation": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.855342368178351,
+            "iou": 0.7472473378936272,
+            "precision": 0.783912204691164,
+            "recall": 0.9410950491768123,
+            "support": 512945
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 2916
+          },
+          {
+            "class_id": 2,
+            "dice": 0.5259567173773302,
+            "iou": 0.35681226160573076,
+            "precision": 0.7361269942820584,
+            "recall": 0.4091430349364388,
+            "support": 224980
+          }
+        ],
+        "evaluated_pixels": 740841,
+        "macro_iou": 0.368019866499786
+      }
+    }
+  }
+}

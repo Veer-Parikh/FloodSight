@@ -1,8 +1,8 @@
 # Current state
 
-**Updated** 2026-12-03  
-**Status** Phase 1 complete on CPU. [Phase 2](../docs/plans/phases/phase-2-unet.md) is next.
+**Updated** 2026-12-03
+**Status** Phases 1 and 2 complete on CPU. [Phase 3](../docs/plans/phases/phase-3-generalization.md) is next.
 
-The 12-chip, four-event subset is pinned. The real CPU run validated grids and proxy masks and produced reproducible VH and NDWI scores. See the [baseline report](../reports/phase1-baselines.md) and [exit audit](../docs/audits/2026-12-03-phase1-exit.md).
+The private FloodSight GitHub repo contains the Phase 1 snapshot at `551813e`. Phase 2 completed the 11-variant CPU experiment. Fused Dice U-Net led Nigeria validation on both macro IoU and candidate floodwater IoU. See the [results](../reports/phase2-results.md) and [exit audit](../docs/audits/2026-12-03-phase2-exit.md).
 
-Start Phase 2 with synthetic U-Net tests and small CPU fixtures. Carry forward the [proxy label semantics](../docs/decisions/0002-evaluation-and-labels.md). Keep raw and generated chip imagery local under the source usage terms.
+The Bolivia fold remains held out. Use the [Phase 2 manifest](../reports/phase2-run.json) and [CPU runbook](../docs/runbooks/phase2-cpu.md) to locate or regenerate checkpoints for Phase 3. Keep raw rasters and chip imagery local under the dataset terms.

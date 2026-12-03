@@ -7,4 +7,6 @@
 
 - [0004 · Binary surface-water baselines](0004-binary-water-baselines.md) — accepted
 
+- [0005 · Phase 2 CPU comparison](0005-phase2-cpu-comparison.md) — accepted
+
 For a new ADR, record date, status, context, alternatives, decision, consequences and acceptance evidence. Link superseded records from the new ADR.

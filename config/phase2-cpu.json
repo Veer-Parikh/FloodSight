@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "patch_size": 128,
+  "batch_size": 8,
+  "epochs": 4,
+  "learning_rate": 0.001,
+  "unet_width": 8,
+  "threads": 4,
+  "radar_bands": ["VV", "VH"],
+  "optical_bands": ["B4", "B3", "B2", "B8", "B11", "B12"],
+  "resnet_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+}

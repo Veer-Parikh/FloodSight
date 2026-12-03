@@ -16,7 +16,7 @@ Researchers and portfolio reviewers need to see how accurately satellite models 
 | F4 | Measure performance on unseen events, compare with random-chip results and explain failures. | Phase 3 per-event metrics, IoU gap, ablations, failure gallery and write-up |
 | F5 | Show a chip, prediction and flooded area in a hosted research demo. | Phase 3 area checks, gallery and Hugging Face Spaces link |
 | N1 | Make work reproducible and portable across assistants. | Versioned split and runs, Docker workflow, offline tests, structured logs and dated handoff |
-| N2 | Start with a subset that fits a hosted GPU session. | Phase 1 inventory and GPU smoke run |
+| N2 | Keep the initial dataset and experiment budget small enough for local CPU execution. | Phase 1 inventory and Phase 2 CPU run manifest |
 
 ## Scope
 

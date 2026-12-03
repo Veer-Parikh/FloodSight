@@ -15,9 +15,21 @@ services:
     build:
       context: .
       dockerfile: infra/docker/phase1.Dockerfile
+      target: phase1
     profiles: [phase1]
     network_mode: none
     volumes:
       - ./src:/workspace/src:ro
       - ./tests/phase1:/workspace/tests/phase1:ro
     command: ["python", "-m", "unittest", "discover", "-s", "tests/phase1", "-v"]
+  phase2:
+    build:
+      context: .
+      dockerfile: infra/docker/phase1.Dockerfile
+      target: phase2
+    profiles: [phase2]
+    network_mode: none
+    volumes:
+      - ./src:/workspace/src:ro
+      - ./tests/phase2:/workspace/tests/phase2:ro
+    command: ["python", "-m", "unittest", "discover", "-s", "tests/phase2", "-v"]

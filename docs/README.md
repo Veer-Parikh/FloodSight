@@ -10,3 +10,5 @@
 - [Project memory](../memory/README.md) records the current state and change history.
 
 - [Local raster inventory](runbooks/local-raster-inventory.md) covers manifest generation and raster validation.
+
+- [Phase 2 CPU experiments](runbooks/phase2-cpu.md) reproduces training, checkpoint selection and learning curves.

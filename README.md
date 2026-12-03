@@ -26,7 +26,7 @@ Use Sen1Floods11 and compare radar VH and optical water-index thresholds with ra
 | Deliverable | Status |
 | --- | --- |
 | Binary water threshold baselines | [Phase 1 CPU results](reports/phase1-baselines.md) |
-| U-Net model metrics | Planned |
+| U-Net model metrics | [Phase 2 CPU results](reports/phase2-results.md) |
 | Ablations and failure analysis | Planned |
 | Overlay gallery and live demo | Planned |
 
