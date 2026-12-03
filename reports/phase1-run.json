@@ -1,0 +1,155 @@
+{
+  "class_counts": {
+    "Bolivia": {
+      "dry_permanent_conflicts": 158,
+      "floodwater_proxy": 189562,
+      "ignored": 199364,
+      "land": 393512,
+      "permanent_water": 3994
+    },
+    "Ghana": {
+      "dry_permanent_conflicts": 57,
+      "floodwater_proxy": 5197,
+      "ignored": 264592,
+      "land": 516268,
+      "permanent_water": 375
+    },
+    "India": {
+      "dry_permanent_conflicts": 9,
+      "floodwater_proxy": 62435,
+      "ignored": 17113,
+      "land": 706884,
+      "permanent_water": 0
+    },
+    "Nigeria": {
+      "dry_permanent_conflicts": 3,
+      "floodwater_proxy": 224980,
+      "ignored": 45591,
+      "land": 512945,
+      "permanent_water": 2916
+    }
+  },
+  "event_metrics": {
+    "Bolivia": {
+      "coverage": 0.9978406950645918,
+      "evaluated_pixels": 585958,
+      "iou": {
+        "ndwi": 0.8867920115990833,
+        "vh": 0.8349429450837399
+      },
+      "labeled_pixels": 587226,
+      "task": "binary_surface_water",
+      "water_pixels": 192766
+    },
+    "Ghana": {
+      "coverage": 1.0,
+      "evaluated_pixels": 521897,
+      "iou": {
+        "ndwi": 0.35047784535186793,
+        "vh": 0.13271115806773492
+      },
+      "labeled_pixels": 521897,
+      "task": "binary_surface_water",
+      "water_pixels": 5572
+    },
+    "India": {
+      "coverage": 1.0,
+      "evaluated_pixels": 769328,
+      "iou": {
+        "ndwi": 0.537332973545608,
+        "vh": 0.265674522371939
+      },
+      "labeled_pixels": 769328,
+      "task": "binary_surface_water",
+      "water_pixels": 62435
+    },
+    "Nigeria": {
+      "coverage": 1.0,
+      "evaluated_pixels": 740844,
+      "iou": {
+        "ndwi": 0.9534780644556388,
+        "vh": 0.6067755833700232
+      },
+      "labeled_pixels": 740844,
+      "task": "binary_surface_water",
+      "water_pixels": 227896
+    }
+  },
+  "inventory_sha256": "fdaeff4bd41b98222a45abd100fd49f108a9ee16761acfa4be7c7ec96ea73dde",
+  "metrics": {
+    "test": {
+      "coverage": 0.9978406950645918,
+      "evaluated_pixels": 585958,
+      "iou": {
+        "ndwi": 0.8867920115990833,
+        "vh": 0.8349429450837399
+      },
+      "labeled_pixels": 587226,
+      "task": "binary_surface_water",
+      "water_pixels": 192766
+    },
+    "train": {
+      "coverage": 1.0,
+      "evaluated_pixels": 1291225,
+      "iou": {
+        "ndwi": 0.5271703177273329,
+        "vh": 0.2482479556276973
+      },
+      "labeled_pixels": 1291225,
+      "task": "binary_surface_water",
+      "water_pixels": 68007
+    },
+    "validation": {
+      "coverage": 1.0,
+      "evaluated_pixels": 740844,
+      "iou": {
+        "ndwi": 0.9534780644556388,
+        "vh": 0.6067755833700232
+      },
+      "labeled_pixels": 740844,
+      "task": "binary_surface_water",
+      "water_pixels": 227896
+    }
+  },
+  "observed_label_codes": {
+    "hand": [
+      -1,
+      0,
+      1
+    ],
+    "permanent": [
+      0,
+      1
+    ]
+  },
+  "release": "Sen1Floods11 v1.1",
+  "run_id": "phase1-20261203T070806Z-d1497062",
+  "runtime": {
+    "device": "cpu",
+    "numpy": "2.3.5",
+    "python": "3.11.18",
+    "rasterio": "1.4.3"
+  },
+  "source_sha256": {
+    "__init__.py": "6f3628df5d1f590331dacf5a3748792163b1201003832cf9dc1555abf16a87ba",
+    "__main__.py": "cd8b93b096ed7def78d0df5b7c34c132186c1ae3945c5206236e4483466bde5b",
+    "baselines/__init__.py": "c2930312a86ee26357e06cdada7e071d6268f168e89fe7249baeba75857441fa",
+    "baselines/phase1.py": "2a69f64dd0d6f2bb10b3f51afcb76fbd5b24bfec65a4c5c51b37e1b8150a32c7",
+    "baselines/water.py": "1efc209dc4add6a2f5ff7e7e46a45f4334b445247773b877b9e84c436f0cd78c",
+    "data/__init__.py": "7f2eedd642b7550c514620a68c857ef6bf3032713ddde1aa00335cb58a742235",
+    "data/acquire.py": "22fd8d1b765c26802256ca86f56a59f2ef72a8e51e93b414cf493030cd99fd6c",
+    "data/inventory.py": "006e418368d9d29c95f9db2b2c756c6580bb9d21c1ab6318f6493005511a494e",
+    "data/labels.py": "61ceef1181d5a734ba4b7a58708cd824a8f05190599f269490b975d6aa7db453",
+    "data/splits.py": "18e5ea6e65134cd9134667b58d8a4bd9fc7a8ddc0e1e9fa236aaf5fdf80f75f7",
+    "logging.py": "6de94dfeebc287b448b00869fcec7e2d759467ed935736eb9a5ac4e798bb8d0e",
+    "nn_scratch/__init__.py": "bb7a75beefa0978b2a8381747dbeb94687154c8ad9818363118cdd69de1286bf",
+    "nn_scratch/convolution.py": "674424c94c41e84bc2f93e884e0244bb12ea21a132c254c07018a6c5414e78a4",
+    "nn_scratch/layers.py": "018f4c051ac8fbc581a662f2cff529623894511b32e80100673d79229ae05024"
+  },
+  "split_sha256": "70438eb3ceb9884faa28e232e0de26c51c3bda420823722dc1d21a699ac90809",
+  "subset_spec_sha256": "9e1a84e832306399cfc1ba58f68559c49eb10a310223ccd3824e62017ace6a5e",
+  "thresholds": {
+    "ndwi": -0.15228070175438596,
+    "vh_db": -20.53799819946289
+  }
+}

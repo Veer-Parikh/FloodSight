@@ -1,0 +1,314 @@
+[
+  {
+    "name": "v1.1/splits/flood_handlabeled/flood_train_data.csv",
+    "generation": "1601586113872989",
+    "size": "13574",
+    "md5Hash": "LlaQkQPhCA4jkpVnOF6icQ=="
+  },
+  {
+    "name": "v1.1/splits/flood_handlabeled/flood_valid_data.csv",
+    "generation": "1601586113873707",
+    "size": "4804",
+    "md5Hash": "Ncty4Axvu6bWSxQtr27XOw=="
+  },
+  {
+    "name": "v1.1/splits/flood_handlabeled/flood_test_data.csv",
+    "generation": "1601586113841291",
+    "size": "4858",
+    "md5Hash": "6bLjqClk1I3fHkUO2dR0Nw=="
+  },
+  {
+    "name": "v1.1/splits/flood_handlabeled/flood_bolivia_data.csv",
+    "generation": "1601586113803640",
+    "size": "834",
+    "md5Hash": "XsAnM1l3NsfrwLCgocLjRQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_103272_S1Hand.tif",
+    "generation": "1601572698721398",
+    "size": "1787221",
+    "md5Hash": "2m5py0bUw9245Sax+UMvJw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_103272_S2Hand.tif",
+    "generation": "1601573256314820",
+    "size": "2241323",
+    "md5Hash": "ZPWcjYLYiuY2c+zKBX/47A=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_103272_LabelHand.tif",
+    "generation": "1601572621252638",
+    "size": "1413",
+    "md5Hash": "hRoCLByG4HYpVk5Ix3VO5w=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_103272_JRCWaterHand.tif",
+    "generation": "1601572618804575",
+    "size": "899",
+    "md5Hash": "GbmY5C8ATd+qRTtR115roQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_24858_S1Hand.tif",
+    "generation": "1601572691594539",
+    "size": "1781630",
+    "md5Hash": "royu8uNrba2s/znN/uRX3Q=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_24858_S2Hand.tif",
+    "generation": "1601573279276766",
+    "size": "2194285",
+    "md5Hash": "WcS5B7QMspYSu9SFyJxqRA=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_24858_LabelHand.tif",
+    "generation": "1601572621393712",
+    "size": "1368",
+    "md5Hash": "2yemuMae8fBNLuK/zOcw3Q=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_24858_JRCWaterHand.tif",
+    "generation": "1601572618960276",
+    "size": "835",
+    "md5Hash": "s5d5zb5Ou+zvdD2//AWmZg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_147015_S1Hand.tif",
+    "generation": "1601572676161242",
+    "size": "1779360",
+    "md5Hash": "UmD18GUc+/xH5S8Lkt0uqg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_147015_S2Hand.tif",
+    "generation": "1601573243655984",
+    "size": "2133925",
+    "md5Hash": "CHvwiDmsO+O0Y5L2aSlE+A=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_147015_LabelHand.tif",
+    "generation": "1601572621364861",
+    "size": "2126",
+    "md5Hash": "T89hrpbFur5mIZoiGug/fA=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_147015_JRCWaterHand.tif",
+    "generation": "1601572618843628",
+    "size": "835",
+    "md5Hash": "odeTdJLCIhyEEZ2rH5EyYg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/India_285297_S1Hand.tif",
+    "generation": "1601572752767088",
+    "size": "1669481",
+    "md5Hash": "5PzRLlV28bGniAdJM/hdHQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/India_285297_S2Hand.tif",
+    "generation": "1601573350505571",
+    "size": "2398643",
+    "md5Hash": "X4D1pUbERndeLnxD9F6YUQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/India_285297_LabelHand.tif",
+    "generation": "1601572621807948",
+    "size": "15127",
+    "md5Hash": "ijxcoJDpfkGmc0+4up4QDg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_285297_JRCWaterHand.tif",
+    "generation": "1601572619193823",
+    "size": "835",
+    "md5Hash": "d6S3dnd2x2ClXLYdRpkVcg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/India_1072277_S1Hand.tif",
+    "generation": "1601572749196191",
+    "size": "1668141",
+    "md5Hash": "dD0Re+7CMOwH2DSp+ZuwIg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/India_1072277_S2Hand.tif",
+    "generation": "1601573343601412",
+    "size": "2301250",
+    "md5Hash": "+S0r/lNlRWZvSze5VPknyQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/India_1072277_LabelHand.tif",
+    "generation": "1601572621642423",
+    "size": "10719",
+    "md5Hash": "k7wmmS2cnL/Y1RVBBiIc0g=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_1072277_JRCWaterHand.tif",
+    "generation": "1601572619109929",
+    "size": "847",
+    "md5Hash": "q99QOo2ZwyrGifEFt7iTEw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/India_324254_S1Hand.tif",
+    "generation": "1601572776337835",
+    "size": "1677446",
+    "md5Hash": "nF5Zc5c0WRJe/Gkvn3mUMg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/India_324254_S2Hand.tif",
+    "generation": "1601573340800747",
+    "size": "2202680",
+    "md5Hash": "0qa8PzSdvjitHg2dVCLZ6A=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/India_324254_LabelHand.tif",
+    "generation": "1601572621738445",
+    "size": "3284",
+    "md5Hash": "TRudwx05/xdMBPj4LforMA=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_324254_JRCWaterHand.tif",
+    "generation": "1601572619219612",
+    "size": "835",
+    "md5Hash": "gHCFmHL6OoffM5gkMqOPHQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_529525_S1Hand.tif",
+    "generation": "1601572892483510",
+    "size": "1794341",
+    "md5Hash": "yMj3WX8CVVt7hV2ol1sBuQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_529525_S2Hand.tif",
+    "generation": "1601573493929392",
+    "size": "2259657",
+    "md5Hash": "5R0meeA63MaIRb6gUANXAQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_529525_LabelHand.tif",
+    "generation": "1601572622436919",
+    "size": "11861",
+    "md5Hash": "R2tUf/JsG20Xjd64WKG7HQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_529525_JRCWaterHand.tif",
+    "generation": "1601572619659638",
+    "size": "1058",
+    "md5Hash": "KTTIJ08fvQ+RExo2We+ORg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_143329_S1Hand.tif",
+    "generation": "1601572881002520",
+    "size": "1778640",
+    "md5Hash": "H5znWlreYa/x7QQVX+qXyA=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_143329_S2Hand.tif",
+    "generation": "1601573474072145",
+    "size": "2319362",
+    "md5Hash": "1Q0VOuAga9npaEXrkavlLQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_143329_LabelHand.tif",
+    "generation": "1601572622302530",
+    "size": "3480",
+    "md5Hash": "R88RB+0+1vLAiAtFwR1WMg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_143329_JRCWaterHand.tif",
+    "generation": "1601572619620470",
+    "size": "835",
+    "md5Hash": "V1WRFk5Oa04Rt+hXxrGGlA=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_439488_S1Hand.tif",
+    "generation": "1601572877304508",
+    "size": "1780253",
+    "md5Hash": "mii8Hd81dwT7h7bZJJo8dg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_439488_S2Hand.tif",
+    "generation": "1601573524779385",
+    "size": "2590732",
+    "md5Hash": "TNccsvOvEIUvHOoPJWhb9g=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_439488_LabelHand.tif",
+    "generation": "1601572622425865",
+    "size": "6447",
+    "md5Hash": "wKFqUQShXJgsAYEzZix9FQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_439488_JRCWaterHand.tif",
+    "generation": "1601572619661242",
+    "size": "835",
+    "md5Hash": "QM3j5UfinjpUyg4FI7kc8Q=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_103757_S1Hand.tif",
+    "generation": "1601572653484826",
+    "size": "698748",
+    "md5Hash": "BKgZ336iw6AYNukaYQbzXQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_103757_S2Hand.tif",
+    "generation": "1601573197287337",
+    "size": "908533",
+    "md5Hash": "Oe7mGdC4EPKPTj4jboBwOw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_103757_LabelHand.tif",
+    "generation": "1601572621199497",
+    "size": "7609",
+    "md5Hash": "sYDDsZoqt9k0cxLRNmXrJQ=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_103757_JRCWaterHand.tif",
+    "generation": "1601572618761409",
+    "size": "835",
+    "md5Hash": "k5FLzYoiIMJ1yQPN2PYGjw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_129334_S1Hand.tif",
+    "generation": "1601572685647701",
+    "size": "1764952",
+    "md5Hash": "7RERf1sT7ItqI2oin17G/Q=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_129334_S2Hand.tif",
+    "generation": "1601573238158344",
+    "size": "2191905",
+    "md5Hash": "LG5naaAujSS6Pv/mJmM9Tw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_129334_LabelHand.tif",
+    "generation": "1601572621201837",
+    "size": "13085",
+    "md5Hash": "HHIs/o6okSKma73IDXnWqA=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_129334_JRCWaterHand.tif",
+    "generation": "1601572618763949",
+    "size": "1246",
+    "md5Hash": "hdZbByXGz4tMVr/0u1ckPg=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_195474_S1Hand.tif",
+    "generation": "1601572685641788",
+    "size": "1769545",
+    "md5Hash": "93n8aeF8c3m/OnDKAxr8kw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_195474_S2Hand.tif",
+    "generation": "1601573279139377",
+    "size": "3103128",
+    "md5Hash": "nW87FeEwrqIiemS8DfdBow=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_195474_LabelHand.tif",
+    "generation": "1601572621204570",
+    "size": "1923",
+    "md5Hash": "OTirC4FBSoyXWmGFJo6Gvw=="
+  },
+  {
+    "name": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_195474_JRCWaterHand.tif",
+    "generation": "1601572618779356",
+    "size": "835",
+    "md5Hash": "5vD8B2n/3R86L7mbCYWMeQ=="
+  }
+]

@@ -1,0 +1,23 @@
+name: floodsight
+services:
+  smoke:
+    build:
+      context: .
+      dockerfile: infra/docker/Dockerfile
+    profiles: [dev]
+  tests:
+    build:
+      context: .
+      dockerfile: infra/docker/Dockerfile
+    profiles: [test]
+    command: ["python", "-m", "unittest", "discover", "-s", "tests", "-v"]
+  phase1-tests:
+    build:
+      context: .
+      dockerfile: infra/docker/phase1.Dockerfile
+    profiles: [phase1]
+    network_mode: none
+    volumes:
+      - ./src:/workspace/src:ro
+      - ./tests/phase1:/workspace/tests/phase1:ro
+    command: ["python", "-m", "unittest", "discover", "-s", "tests/phase1", "-v"]

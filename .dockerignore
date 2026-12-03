@@ -1,0 +1,10 @@
+**
+!src/
+!src/**
+!tests/
+!tests/**
+!infra/
+!infra/docker/
+!infra/docker/Dockerfile
+**/__pycache__/
+**/*.pyc

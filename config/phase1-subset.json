@@ -1,0 +1,164 @@
+{
+  "release": "Sen1Floods11 v1.1",
+  "bands": {
+    "radar": [
+      "VV",
+      "VH"
+    ],
+    "optical": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B9",
+      "B10",
+      "B11",
+      "B12"
+    ],
+    "water": [
+      "water"
+    ],
+    "permanent": [
+      "permanent"
+    ]
+  },
+  "chips": [
+    {
+      "event_id": "Ghana",
+      "chip_id": "Ghana_103272",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_103272_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_103272_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_103272_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_103272_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Ghana",
+      "chip_id": "Ghana_24858",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_24858_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_24858_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_24858_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_24858_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Ghana",
+      "chip_id": "Ghana_147015",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_147015_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_147015_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_147015_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_147015_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "India",
+      "chip_id": "India_285297",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_285297_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_285297_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_285297_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_285297_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "India",
+      "chip_id": "India_1072277",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_1072277_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_1072277_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_1072277_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_1072277_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "India",
+      "chip_id": "India_324254",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_324254_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_324254_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_324254_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_324254_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Nigeria",
+      "chip_id": "Nigeria_529525",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_529525_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_529525_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_529525_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_529525_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Nigeria",
+      "chip_id": "Nigeria_143329",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_143329_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_143329_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_143329_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_143329_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Nigeria",
+      "chip_id": "Nigeria_439488",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_439488_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_439488_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_439488_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_439488_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Bolivia",
+      "chip_id": "Bolivia_103757",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_103757_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_103757_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_103757_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_103757_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Bolivia",
+      "chip_id": "Bolivia_129334",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_129334_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_129334_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_129334_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_129334_JRCWaterHand.tif"
+      }
+    },
+    {
+      "event_id": "Bolivia",
+      "chip_id": "Bolivia_195474",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_195474_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_195474_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_195474_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_195474_JRCWaterHand.tif"
+      }
+    }
+  ],
+  "folds": {
+    "train": [
+      "Ghana",
+      "India"
+    ],
+    "validation": [
+      "Nigeria"
+    ],
+    "test": [
+      "Bolivia"
+    ]
+  }
+}
