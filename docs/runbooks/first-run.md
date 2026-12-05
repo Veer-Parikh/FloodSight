@@ -10,6 +10,8 @@ docker compose run --build --rm tests
 
 Expected output is one JSON line with the event `scaffold.ready` from the smoke service and one passing test from the test service. Use `docker info` to check engine connectivity if Compose cannot start. The first image build may pull the Python base image.
 
+To build and run the complete offline CPU suite, use `python infra/verify.py`.
+
 With Python 3.11 or later installed locally:
 
 ```powershell

@@ -12,7 +12,9 @@ Build an independent earlier radar history to improve separation of longstanding
 - [x] Export the map changes and their areas on the verified chip grid. [Runbook](../../runbooks/phase4-temporal.md)
 - [x] Test frozen radar-history models on a separate reserve. The pooled policy cleared the precision, recall and IoU targets. [Confirmation](../../../reports/phase4-independent-run.json)
 - [x] Fit the local CPU reference and smoke-test full-chip georeferenced inference. [Model lineage](../../../reports/phase4-reference-release.json)
-- [ ] Validate newly gathered events, improve weak regions and clear the gate when only single-date imagery is available.
+- [x] Clear the pooled gate using a single-date fallback on the 36-chip reserve. [Fallback results](../../../reports/roadmap-fallback.md)
+- [x] Provide an aligned external-event scorer and exercise it on a synthetic fixture. [External runbook](../../runbooks/external-holdout.md)
+- [ ] Validate the frozen model family on independently gathered real events and improve the lowest-scoring regions.
 
 The scope was added after the Phase 3 studies found a persistent permanent-water gap. Phase 4 begins with a catalog and an independently dated, one-chip temporal pilot.
 

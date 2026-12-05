@@ -7,6 +7,8 @@
 - [Audits](audits/README.md) holds dated findings and verification evidence.
 - [Development guide](guides/development.md) defines testing, logging and run conventions.
 - [First-run runbook](runbooks/first-run.md) explains the host and Docker smoke checks.
+- [Roadmap closeout](runbooks/roadmap-closeout.md) reproduces the matched baselines and runs the full offline suite.
+- [External-event evaluation](runbooks/external-holdout.md) describes how to score frozen masks on independent labels.
 - [Project memory](../memory/README.md) records the current state and change history.
 
 - [Local raster inventory](runbooks/local-raster-inventory.md) covers manifest generation and raster validation.

@@ -8,4 +8,6 @@
 | [3. Generalization and demo](phases/phase-3-generalization.md) | Week 8 | Event-level evaluation, overlays and demo |
 | [4. Radar history and precision](phases/phase-4-temporal-context.md) | Follow-up | Matched comparison with independent pre-event radar |
 
+The [roadmap closeout](roadmap-closeout.md) reconciles the original project deliverables with the Phase 4 research.
+
 Refine interfaces within the active phase before coding. Record acceptance evidence in audits and status in memory.

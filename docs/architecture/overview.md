@@ -9,10 +9,10 @@ Use one Python package. Docker provides a CPU foundation and a deterministic tes
 | `src/floodsight/nn_scratch/` | NumPy exercises with PyTorch parity tests | 1 |
 | `src/floodsight/baselines/` | Training-only threshold calibration and predictions | 1 |
 | `src/floodsight/models/`, `training/` within the package | U-Net, masked loss and training runner | 2 |
-| `src/floodsight/evaluation/` | Metrics, holdouts, overlays and area estimates | 2–3 |
+| `src/floodsight/evaluation/` | Metrics, holdouts, overlays and area estimates | 2–4 |
 | `app/` | Read saved predictions and metadata for the demo | 3 |
-| `config/`, `experiments/` | Versioned run settings and experiment recipes | 1–3 |
-| `data/`, `artifacts/`, `reports/` | Local data, model lineage and evaluation evidence | 1–3 |
-| `infra/`, `tests/` | Runtime definitions and verification | 0–3 |
+| `config/`, `experiments/` | Versioned run settings and experiment recipes | 1–4 |
+| `data/`, `artifacts/`, `reports/` | Local data, model lineage and evaluation evidence | 1–4 |
+| `infra/`, `tests/` | Runtime definitions and verification | 0–4 |
 
 The data path is raw rasters → validated chip manifest and masks → versioned split → train and predict → reports and demo artifacts. See the [data contracts](data-contracts.md).

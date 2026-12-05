@@ -24,4 +24,6 @@
 
 - [0013 · Validate flood precision against recall and matched IoU](0013-validating-flood-precision.md) — accepted
 
+- [0014 · Use a two-stage model for the single-date fallback](0014-single-date-fallback.md) — accepted
+
 For a new ADR, record date, status, context, alternatives, decision, consequences and acceptance evidence. Link superseded records from the new ADR.

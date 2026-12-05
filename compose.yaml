@@ -5,11 +5,13 @@ services:
       context: .
       dockerfile: infra/docker/Dockerfile
     profiles: [dev]
+    network_mode: none
   tests:
     build:
       context: .
       dockerfile: infra/docker/Dockerfile
     profiles: [test]
+    network_mode: none
     command: ["python", "-m", "unittest", "discover", "-s", "tests", "-v"]
   phase1-tests:
     build:

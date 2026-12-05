@@ -58,7 +58,8 @@ def _temporal_raster(root, chip, record):
         return raster.read()
 
 
-def _collect(raw, chip, temporal, training, sample_limit):
+def _collect(raw, chip, temporal, training, sample_limit,
+             single_date_features=contextual_features):
     products = chip["products"]
     optical = _read(raw, products["optical"], OPTICAL).astype(np.float32).filled(np.nan)
     original = _read(raw, products["radar"], RADAR).astype(np.float32).filled(np.nan)
@@ -67,7 +68,7 @@ def _collect(raw, chip, temporal, training, sample_limit):
     target = derive(hand, permanent)
     target[~np.isfinite(optical).all(axis=0) | ~np.isfinite(original).all(axis=0)] = IGNORE
     if temporal is None:
-        features = {"contextual": contextual_features(original, optical)}
+        features = {"contextual": single_date_features(original, optical)}
     else:
         paired = _temporal_raster(temporal[0], chip, temporal[1])
         target[~np.isfinite(paired).all(axis=0)] = IGNORE
