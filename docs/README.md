@@ -12,3 +12,16 @@
 - [Local raster inventory](runbooks/local-raster-inventory.md) covers manifest generation and raster validation.
 
 - [Phase 2 CPU experiments](runbooks/phase2-cpu.md) reproduces training, checkpoint selection and learning curves.
+
+- [Phase 3 frozen CPU holdout](runbooks/phase3-holdout.md) reproduces the reserved-event evaluation.
+
+- [Full Phase 3 study](runbooks/phase3-study.md) reproduces the folds, gallery and local viewer.
+
+- [Fresh-chip model comparison](runbooks/confirmation-cpu.md) reproduces the class-balanced follow-up.
+
+- [CPU optimization experiments](runbooks/optimization-cpu.md) reproduces decision tuning, rare-tile training and review masks.
+- [Interview walkthrough](guides/floodsight-interview.md) explains the evaluation and the area sensitivity feature.
+
+- [Phase 4 temporal radar pilot](runbooks/phase4-temporal.md) describes external data provenance and the first repeated-scene baseline.
+
+- [Flood precision recovery](runbooks/precision-recovery.md) reproduces calibration, spatial modeling and the separate confirmation set.

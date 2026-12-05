@@ -1,0 +1,62 @@
+{
+  "Ghana": {
+    "cutoff_utc": "2018-08-01T00:00:00Z",
+    "rationale": "Start of August precedes the documented early-August rains and subsequent flood response.",
+    "region": "Northern Ghana and the White Volta basin",
+    "source": "https://adore.ifrc.org/Download.aspx?FileId=245411#page=1"
+  },
+  "India": {
+    "cutoff_utc": "2016-04-24T00:00:00Z",
+    "rationale": "The first dated 2016 flood in the atlas precedes the July flood wave.",
+    "region": "Assam, including Kaziranga",
+    "source": "https://www.nrsc.gov.in/sites/default/files/pdf/DMSP/Flood_Hazard_Zonation_Atlas_of_Assam_using_multi_sensor_satellite_data1998_2023.pdf#page=49"
+  },
+  "Mekong": {
+    "cutoff_utc": "2018-06-01T00:00:00Z",
+    "rationale": "Start of June precedes the documented July flood episode and July 31 peak at Stung Treng.",
+    "region": "Northern Cambodia, Mekong basin",
+    "source": "https://www.mrcmekong.org/wp-content/uploads/2024/08/Annual-Mekong-Hydrology-Flood-and-Drought-Report-2018.pdf#page=95"
+  },
+  "Nigeria": {
+    "cutoff_utc": "2018-07-13T00:00:00Z",
+    "rationale": "Start of the day of the documented July extreme rainfall and flash flood.",
+    "region": "Niger State",
+    "source": "https://adore.ifrc.org/Download.aspx?FileId=215893#page=2"
+  },
+  "Pakistan": {
+    "cutoff_utc": "2017-06-20T00:00:00Z",
+    "rationale": "Precedes the documented June 21 precipitation peak and the later June 27\u201329 spell.",
+    "region": "Punjab and the Indus near Chashma",
+    "source": "https://ffd.gov.pk/flood-reports/11/download#page=13"
+  },
+  "Paraguay": {
+    "cutoff_utc": "2018-09-01T00:00:00Z",
+    "rationale": "Precedes the October high-water period documented in the official incident report.",
+    "region": "Eastern Paraguay and the San Pedro region",
+    "source": "https://dgvs.mspbs.gov.py/files/boletines_inundaciones/SE43_2018_Boletin_Inundaciones.pdf"
+  },
+  "Somalia": {
+    "cutoff_utc": "2018-04-01T00:00:00Z",
+    "rationale": "Start of April precedes the documented April and May Gu-season flooding.",
+    "region": "Belet Weyne and the Shabelle River",
+    "source": "https://www.unicef.org/somalia/stories/halimos-story"
+  },
+  "Spain": {
+    "cutoff_utc": "2019-09-09T00:00:00Z",
+    "rationale": "Conservative boundary before the September DANA episode.",
+    "region": "Lower Segura, Alicante",
+    "source": "https://aemetblog.es/2019/09/26/analisis-meteorologico-y-climatico-temporal-de-precipitaciones-torrenciales-septiembre-de-2019-en-la-comunidad-valenciana/"
+  },
+  "Sri-Lanka": {
+    "cutoff_utc": "2017-05-20T00:00:00Z",
+    "rationale": "Uses a five-day buffer before the government post-disaster assessment dates the main rains.",
+    "region": "Sri Lanka monsoon flood episode",
+    "source": "https://ddlrs.uat.dmc.gov.lk/media/news/files/PDNA_SL_2017_NB0bohh.pdf#page=5"
+  },
+  "USA": {
+    "cutoff_utc": "2019-03-01T00:00:00Z",
+    "rationale": "Precedes the March rise documented by USACE and the second May\u2013June flood episode.",
+    "region": "Kansas City and the Lower Missouri",
+    "source": "https://www.nwk.usace.army.mil/Portals/29/Appendix%20A1%20Hydrology%20and%20Hydraulics.pdf#page=16"
+  }
+}

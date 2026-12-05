@@ -1,0 +1,472 @@
+{
+  "release": "Sen1Floods11 v1.1",
+  "bands": {
+    "radar": [
+      "VV",
+      "VH"
+    ],
+    "optical": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B9",
+      "B10",
+      "B11",
+      "B12"
+    ],
+    "water": [
+      "water"
+    ],
+    "permanent": [
+      "permanent"
+    ]
+  },
+  "chips": [
+    {
+      "chip_id": "Bolivia_60373",
+      "event_id": "Bolivia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_60373_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_60373_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_60373_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_60373_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Bolivia_294583",
+      "event_id": "Bolivia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_294583_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_294583_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_294583_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_294583_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Bolivia_312675",
+      "event_id": "Bolivia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_312675_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_312675_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_312675_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_312675_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Bolivia_233925",
+      "event_id": "Bolivia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Bolivia_233925_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Bolivia_233925_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Bolivia_233925_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Bolivia_233925_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Ghana_187318",
+      "event_id": "Ghana",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_187318_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_187318_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_187318_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_187318_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Ghana_868803",
+      "event_id": "Ghana",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_868803_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_868803_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_868803_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_868803_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Ghana_264787",
+      "event_id": "Ghana",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_264787_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_264787_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_264787_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_264787_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Ghana_49890",
+      "event_id": "Ghana",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Ghana_49890_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Ghana_49890_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Ghana_49890_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Ghana_49890_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "India_1068117",
+      "event_id": "India",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_1068117_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_1068117_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_1068117_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_1068117_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "India_631692",
+      "event_id": "India",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_631692_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_631692_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_631692_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_631692_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "India_981708",
+      "event_id": "India",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_981708_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_981708_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_981708_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_981708_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "India_118868",
+      "event_id": "India",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/India_118868_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/India_118868_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/India_118868_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/India_118868_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Mekong_1396181",
+      "event_id": "Mekong",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Mekong_1396181_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Mekong_1396181_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Mekong_1396181_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Mekong_1396181_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Mekong_474783",
+      "event_id": "Mekong",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Mekong_474783_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Mekong_474783_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Mekong_474783_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Mekong_474783_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Mekong_382276",
+      "event_id": "Mekong",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Mekong_382276_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Mekong_382276_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Mekong_382276_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Mekong_382276_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Mekong_269835",
+      "event_id": "Mekong",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Mekong_269835_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Mekong_269835_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Mekong_269835_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Mekong_269835_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Nigeria_35845",
+      "event_id": "Nigeria",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_35845_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_35845_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_35845_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_35845_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Nigeria_707067",
+      "event_id": "Nigeria",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_707067_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_707067_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_707067_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_707067_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Nigeria_598959",
+      "event_id": "Nigeria",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_598959_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_598959_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_598959_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_598959_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Nigeria_78061",
+      "event_id": "Nigeria",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Nigeria_78061_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Nigeria_78061_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Nigeria_78061_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Nigeria_78061_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Pakistan_211386",
+      "event_id": "Pakistan",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Pakistan_211386_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Pakistan_211386_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Pakistan_211386_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Pakistan_211386_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Pakistan_35915",
+      "event_id": "Pakistan",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Pakistan_35915_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Pakistan_35915_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Pakistan_35915_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Pakistan_35915_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Pakistan_528249",
+      "event_id": "Pakistan",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Pakistan_528249_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Pakistan_528249_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Pakistan_528249_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Pakistan_528249_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Pakistan_43105",
+      "event_id": "Pakistan",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Pakistan_43105_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Pakistan_43105_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Pakistan_43105_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Pakistan_43105_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Paraguay_153941",
+      "event_id": "Paraguay",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Paraguay_153941_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Paraguay_153941_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Paraguay_153941_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Paraguay_153941_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Paraguay_997480",
+      "event_id": "Paraguay",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Paraguay_997480_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Paraguay_997480_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Paraguay_997480_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Paraguay_997480_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Paraguay_191503",
+      "event_id": "Paraguay",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Paraguay_191503_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Paraguay_191503_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Paraguay_191503_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Paraguay_191503_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Paraguay_126224",
+      "event_id": "Paraguay",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Paraguay_126224_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Paraguay_126224_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Paraguay_126224_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Paraguay_126224_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Somalia_1068756",
+      "event_id": "Somalia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Somalia_1068756_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Somalia_1068756_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Somalia_1068756_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Somalia_1068756_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Somalia_61368",
+      "event_id": "Somalia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Somalia_61368_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Somalia_61368_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Somalia_61368_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Somalia_61368_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Somalia_626316",
+      "event_id": "Somalia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Somalia_626316_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Somalia_626316_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Somalia_626316_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Somalia_626316_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Somalia_7931",
+      "event_id": "Somalia",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Somalia_7931_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Somalia_7931_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Somalia_7931_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Somalia_7931_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Spain_6860600",
+      "event_id": "Spain",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Spain_6860600_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Spain_6860600_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Spain_6860600_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Spain_6860600_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Spain_8104659",
+      "event_id": "Spain",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Spain_8104659_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Spain_8104659_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Spain_8104659_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Spain_8104659_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Spain_2472849",
+      "event_id": "Spain",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Spain_2472849_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Spain_2472849_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Spain_2472849_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Spain_2472849_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Spain_4915752",
+      "event_id": "Spain",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Spain_4915752_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Spain_4915752_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Spain_4915752_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Spain_4915752_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Sri-Lanka_849649",
+      "event_id": "Sri-Lanka",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Sri-Lanka_849649_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Sri-Lanka_849649_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Sri-Lanka_849649_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Sri-Lanka_849649_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Sri-Lanka_236030",
+      "event_id": "Sri-Lanka",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Sri-Lanka_236030_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Sri-Lanka_236030_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Sri-Lanka_236030_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Sri-Lanka_236030_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Sri-Lanka_249079",
+      "event_id": "Sri-Lanka",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Sri-Lanka_249079_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Sri-Lanka_249079_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Sri-Lanka_249079_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Sri-Lanka_249079_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "Sri-Lanka_236628",
+      "event_id": "Sri-Lanka",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/Sri-Lanka_236628_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/Sri-Lanka_236628_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/Sri-Lanka_236628_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/Sri-Lanka_236628_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "USA_788696",
+      "event_id": "USA",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/USA_788696_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/USA_788696_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/USA_788696_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/USA_788696_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "USA_652955",
+      "event_id": "USA",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/USA_652955_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/USA_652955_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/USA_652955_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/USA_652955_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "USA_181503",
+      "event_id": "USA",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/USA_181503_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/USA_181503_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/USA_181503_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/USA_181503_JRCWaterHand.tif"
+      }
+    },
+    {
+      "chip_id": "USA_770353",
+      "event_id": "USA",
+      "products": {
+        "radar": "v1.1/data/flood_events/HandLabeled/S1Hand/USA_770353_S1Hand.tif",
+        "optical": "v1.1/data/flood_events/HandLabeled/S2Hand/USA_770353_S2Hand.tif",
+        "water": "v1.1/data/flood_events/HandLabeled/LabelHand/USA_770353_LabelHand.tif",
+        "permanent": "v1.1/data/flood_events/HandLabeled/JRCWaterHand/USA_770353_JRCWaterHand.tif"
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "assessment": "full-development checkpoint; generalization is measured using separate held-out fold models",
+  "checkpoint": "radar-history.joblib",
+  "checkpoint_sha256": "1c4775c35f2f6a299c1131131015b6ed80f97002b3354f7024927742befa71ea",
+  "decision": "highest_scored_class",
+  "inputs_sha256": {
+    "pairs": "e99e4f3595bf2eb3ff22ad2ea1580a58163a72689c3aa547b68e20b7043e3274"
+  },
+  "optical_bands": [
+    "B4",
+    "B3",
+    "B2",
+    "B8",
+    "B11",
+    "B12"
+  ],
+  "parameters": {
+    "early_stopping": false,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.09,
+    "max_iter": 120,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 25,
+    "random_state": 71
+  },
+  "radar_bands": [
+    "current_VV_dB",
+    "current_VH_dB",
+    "earlier_VV_dB",
+    "earlier_VH_dB",
+    "VV_change_dB",
+    "VH_change_dB",
+    "earlier_valid_days"
+  ],
+  "same_platform_only": true,
+  "sklearn": "1.7.2",
+  "source_sha256": "692f3f90250ed9efc121113cc7cbab4a09ef5db69eb0082c39b50654e1d993e6",
+  "training_chips": [
+    "India_1072277",
+    "India_285297",
+    "India_324254",
+    "Nigeria_143329",
+    "Nigeria_439488",
+    "Nigeria_529525",
+    "Pakistan_132143",
+    "Pakistan_712873",
+    "Pakistan_909806",
+    "Somalia_371421",
+    "Somalia_93023",
+    "Somalia_989553",
+    "Spain_5923267",
+    "Spain_7786924",
+    "Spain_7856615",
+    "USA_11422",
+    "USA_66026",
+    "USA_994009"
+  ],
+  "training_class_support": [
+    21776,
+    2507,
+    2039
+  ],
+  "training_events": [
+    "India",
+    "Nigeria",
+    "Pakistan",
+    "Somalia",
+    "Spain",
+    "USA"
+  ],
+  "utc": "2026-12-05T05:05:12.373080+00:00"
+}

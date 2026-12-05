@@ -1,0 +1,746 @@
+{
+  "chips": [
+    {
+      "chip_id": "Bolivia_103757",
+      "event_id": "Bolivia",
+      "overlap_pixels_excluded": 0,
+      "patches": 8,
+      "variants": {
+        "fused-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 3.1410096636891467,
+            "predicted_flood_km2": 0.21353225919763547,
+            "valid_km2": 7.889327388769357
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.7634211791713847,
+                "iou": 0.6173655623988661,
+                "precision": 0.6178383128295255,
+                "recall": 0.9987621250862454,
+                "support": 49278
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.12380076980525076,
+                "iou": 0.06598487400104106,
+                "precision": 0.9724729241877257,
+                "recall": 0.06610835020553409,
+                "support": 32598
+              }
+            ],
+            "evaluated_pixels": 81876,
+            "macro_iou": 0.34167521819995356
+          },
+          "raster": "fused-dice-unet/Bolivia_103757.tif"
+        },
+        "optical-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 3.1410096636891467,
+            "predicted_flood_km2": 9.635594402818406e-05,
+            "valid_km2": 7.889327388769357
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.7514563699027054,
+                "iou": 0.6018663279265194,
+                "precision": 0.6018810309026505,
+                "recall": 0.999959413937254,
+                "support": 49278
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 6.13515752016933e-05,
+                "iou": 3.0676728633658504e-05,
+                "precision": 1.0,
+                "recall": 3.0676728633658504e-05,
+                "support": 32598
+              }
+            ],
+            "evaluated_pixels": 81876,
+            "macro_iou": 0.30094850232757653
+          },
+          "raster": "optical-dice-unet/Bolivia_103757.tif"
+        },
+        "radar-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 3.1410096636891467,
+            "predicted_flood_km2": 2.63437132643074,
+            "valid_km2": 7.889327388769357
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.922361145895544,
+                "iou": 0.8559093265638129,
+                "precision": 0.8778971688425994,
+                "recall": 0.9715694630463899,
+                "support": 49278
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.8655277119690347,
+                "iou": 0.7629342039471749,
+                "precision": 0.9487564008778346,
+                "recall": 0.7957236640284681,
+                "support": 32598
+              }
+            ],
+            "evaluated_pixels": 81876,
+            "macro_iou": 0.8094217652554939
+          },
+          "raster": "radar-dice-unet/Bolivia_103757.tif"
+        }
+      }
+    },
+    {
+      "chip_id": "Bolivia_129334",
+      "event_id": "Bolivia",
+      "overlap_pixels_excluded": 0,
+      "patches": 16,
+      "variants": {
+        "fused-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 14.64197926998596,
+            "predicted_flood_km2": 0.17397433564047837,
+            "valid_km2": 22.809656147302793
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.5080458314869912,
+                "iou": 0.34052375214269953,
+                "precision": 0.3413696299447044,
+                "recall": 0.9927758535378526,
+                "support": 80840
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 3994
+              },
+              {
+                "class_id": 2,
+                "dice": 0.01204834936314011,
+                "iou": 0.006060685308558839,
+                "precision": 0.51300498063088,
+                "recall": 0.006095756643191099,
+                "support": 152073
+              }
+            ],
+            "evaluated_pixels": 236907,
+            "macro_iou": 0.11552814581708613
+          },
+          "raster": "fused-dice-unet/Bolivia_129334.tif"
+        },
+        "optical-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 14.64197926998596,
+            "predicted_flood_km2": 0.0006740372791169567,
+            "valid_km2": 22.809656147302793
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.5088566320878235,
+                "iou": 0.34125265419669126,
+                "precision": 0.3412540947620817,
+                "recall": 0.9999876298861949,
+                "support": 80840
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 3994
+              },
+              {
+                "class_id": 2,
+                "dice": 9.20568122041031e-05,
+                "iou": 4.603052481374077e-05,
+                "precision": 1.0,
+                "recall": 4.603052481374077e-05,
+                "support": 152073
+              }
+            ],
+            "evaluated_pixels": 236907,
+            "macro_iou": 0.11376622824050166
+          },
+          "raster": "optical-dice-unet/Bolivia_129334.tif"
+        },
+        "radar-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 14.64197926998596,
+            "predicted_flood_km2": 7.617833887455689,
+            "valid_km2": 22.809656147302793
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.6466856084416619,
+                "iou": 0.4778531969182748,
+                "precision": 0.4890040941528399,
+                "recall": 0.9544532409698169,
+                "support": 80840
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 3994
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6280093774059881,
+                "iou": 0.4577359109194315,
+                "precision": 0.9175313759937311,
+                "recall": 0.47737599705404643,
+                "support": 152073
+              }
+            ],
+            "evaluated_pixels": 236907,
+            "macro_iou": 0.3118630359459021
+          },
+          "raster": "radar-dice-unet/Bolivia_129334.tif"
+        }
+      }
+    },
+    {
+      "chip_id": "Bolivia_195474",
+      "event_id": "Bolivia",
+      "overlap_pixels_excluded": 0,
+      "patches": 16,
+      "variants": {
+        "fused-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 0.14868305726332673,
+            "predicted_flood_km2": 0.0003834543062327297,
+            "valid_km2": 25.051931863485247
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9970160137397696,
+                "iou": 0.9940497828457727,
+                "precision": 0.9940649980293191,
+                "recall": 0.9999846025929233,
+                "support": 259784
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 1551
+              }
+            ],
+            "evaluated_pixels": 261335,
+            "macro_iou": 0.49702489142288636
+          },
+          "raster": "fused-dice-unet/Bolivia_195474.tif"
+        },
+        "optical-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 0.14868305726332673,
+            "predicted_flood_km2": 9.586383859001084e-05,
+            "valid_km2": 25.051931863485247
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9969948417206546,
+                "iou": 0.9940076912774791,
+                "precision": 0.9940647482014389,
+                "recall": 0.9999422597234626,
+                "support": 259784
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 1551
+              }
+            ],
+            "evaluated_pixels": 261335,
+            "macro_iou": 0.49700384563873956
+          },
+          "raster": "optical-dice-unet/Bolivia_195474.tif"
+        },
+        "radar-dice-unet": {
+          "area": {
+            "labeled_flood_km2": 0.14868305726332673,
+            "predicted_flood_km2": 0.3406967112704693,
+            "valid_km2": 25.051931863485247
+          },
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9912030372996629,
+                "iou": 0.9825594980445034,
+                "precision": 0.9950539411360806,
+                "recall": 0.9873818249006867,
+                "support": 259784
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.10812928501469148,
+                "iou": 0.0571546904120936,
+                "precision": 0.07765897580191333,
+                "recall": 0.17794970986460348,
+                "support": 1551
+              }
+            ],
+            "evaluated_pixels": 261335,
+            "macro_iou": 0.5198570942282985
+          },
+          "raster": "radar-dice-unet/Bolivia_195474.tif"
+        }
+      }
+    }
+  ],
+  "evaluation_fold": {
+    "chip_ids": [
+      "Bolivia_103757",
+      "Bolivia_129334",
+      "Bolivia_195474"
+    ],
+    "event_ids": [
+      "Bolivia"
+    ]
+  },
+  "inventory_sha256": "fdaeff4bd41b98222a45abd100fd49f108a9ee16761acfa4be7c7ec96ea73dde",
+  "phase2_manifest_sha256": "2ea022b053315364599c397aa4163e17940bea06a92ec0decd01ca202eb15521",
+  "phase2_run_id": "phase2-20261203T071818Z-1d9a8863",
+  "run_id": "phase3-holdout-20261203T104400Z-5846782c",
+  "runtime": {
+    "device": "cpu",
+    "numpy": "2.3.5",
+    "python": "3.11.18",
+    "rasterio": "1.4.3",
+    "torch": "2.7.1+cpu"
+  },
+  "source_sha256": {
+    "area.py": "fc768db273cee32420798d242f7b0cd7e34de343b6d0f39938e030b85eb7aa95",
+    "holdout.py": "c3b6f689b7f2d5d4ef7055ac1e5070d880384f468a4e582d4905ec77a27f05a6"
+  },
+  "split_sha256": "70438eb3ceb9884faa28e232e0de26c51c3bda420823722dc1d21a699ac90809",
+  "variants": {
+    "fused-dice-unet": {
+      "checkpoint_sha256": "d2b185b8adfa1dcc493c5f616125b82f87fe85d25cedd98a1069a490ed263ce8",
+      "events": {
+        "Bolivia": {
+          "area": {
+            "labeled_flood_km2": 17.931671990938433,
+            "predicted_flood_km2": 0.38789004914434655,
+            "valid_km2": 55.7509153995574
+          },
+          "chips": 3,
+          "confusion": [
+            [
+              389253,
+              0,
+              649
+            ],
+            [
+              3698,
+              0,
+              296
+            ],
+            [
+              183140,
+              0,
+              3082
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.8059126722450369,
+                "iou": 0.6749193744148143,
+                "precision": 0.6756797103235427,
+                "recall": 0.9983354791716893,
+                "support": 389902
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 3994
+              },
+              {
+                "class_id": 2,
+                "dice": 0.03239964467618752,
+                "iou": 0.016466577975818388,
+                "precision": 0.7653339955301713,
+                "recall": 0.016550139081311553,
+                "support": 186222
+              }
+            ],
+            "evaluated_pixels": 580118,
+            "macro_iou": 0.2304619841302109
+          }
+        }
+      },
+      "pooled": {
+        "area": {
+          "labeled_flood_km2": 17.931671990938433,
+          "predicted_flood_km2": 0.38789004914434655,
+          "valid_km2": 55.7509153995574
+        },
+        "chips": 3,
+        "confusion": [
+          [
+            389253,
+            0,
+            649
+          ],
+          [
+            3698,
+            0,
+            296
+          ],
+          [
+            183140,
+            0,
+            3082
+          ]
+        ],
+        "metrics": {
+          "classes": [
+            {
+              "class_id": 0,
+              "dice": 0.8059126722450369,
+              "iou": 0.6749193744148143,
+              "precision": 0.6756797103235427,
+              "recall": 0.9983354791716893,
+              "support": 389902
+            },
+            {
+              "class_id": 1,
+              "dice": 0.0,
+              "iou": 0.0,
+              "precision": null,
+              "recall": 0.0,
+              "support": 3994
+            },
+            {
+              "class_id": 2,
+              "dice": 0.03239964467618752,
+              "iou": 0.016466577975818388,
+              "precision": 0.7653339955301713,
+              "recall": 0.016550139081311553,
+              "support": 186222
+            }
+          ],
+          "evaluated_pixels": 580118,
+          "macro_iou": 0.2304619841302109
+        }
+      },
+      "validation_macro_iou": 0.5731368425671207
+    },
+    "optical-dice-unet": {
+      "checkpoint_sha256": "0630c958194d1e17c5368b337ade64eb615fbd965a260f1c9e8ccc70ffc503cf",
+      "events": {
+        "Bolivia": {
+          "area": {
+            "labeled_flood_km2": 17.931671990938433,
+            "predicted_flood_km2": 0.0008662570617351517,
+            "valid_km2": 55.7509153995574
+          },
+          "chips": 3,
+          "confusion": [
+            [
+              389884,
+              17,
+              1
+            ],
+            [
+              3994,
+              0,
+              0
+            ],
+            [
+              186200,
+              14,
+              8
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.8039011113631209,
+                "iou": 0.6721025485436893,
+                "precision": 0.6721234040939322,
+                "recall": 0.999953834553298,
+                "support": 389902
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 3994
+              },
+              {
+                "class_id": 2,
+                "dice": 8.591480473175787e-05,
+                "iou": 4.295924778357131e-05,
+                "precision": 0.8888888888888888,
+                "recall": 4.295947847193135e-05,
+                "support": 186222
+              }
+            ],
+            "evaluated_pixels": 580118,
+            "macro_iou": 0.2240485025971576
+          }
+        }
+      },
+      "pooled": {
+        "area": {
+          "labeled_flood_km2": 17.931671990938433,
+          "predicted_flood_km2": 0.0008662570617351517,
+          "valid_km2": 55.7509153995574
+        },
+        "chips": 3,
+        "confusion": [
+          [
+            389884,
+            17,
+            1
+          ],
+          [
+            3994,
+            0,
+            0
+          ],
+          [
+            186200,
+            14,
+            8
+          ]
+        ],
+        "metrics": {
+          "classes": [
+            {
+              "class_id": 0,
+              "dice": 0.8039011113631209,
+              "iou": 0.6721025485436893,
+              "precision": 0.6721234040939322,
+              "recall": 0.999953834553298,
+              "support": 389902
+            },
+            {
+              "class_id": 1,
+              "dice": 0.0,
+              "iou": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "support": 3994
+            },
+            {
+              "class_id": 2,
+              "dice": 8.591480473175787e-05,
+              "iou": 4.295924778357131e-05,
+              "precision": 0.8888888888888888,
+              "recall": 4.295947847193135e-05,
+              "support": 186222
+            }
+          ],
+          "evaluated_pixels": 580118,
+          "macro_iou": 0.2240485025971576
+        }
+      },
+      "validation_macro_iou": 0.5480042160572608
+    },
+    "radar-dice-unet": {
+      "checkpoint_sha256": "433ae567cc613be9275f48df33ab4545d7cf9dceb7d72cabc364e3683ec8190d",
+      "events": {
+        "Bolivia": {
+          "area": {
+            "labeled_flood_km2": 17.931671990938433,
+            "predicted_flood_km2": 10.592901925156898,
+            "valid_km2": 55.7509153995574
+          },
+          "chips": 3,
+          "confusion": [
+            [
+              381541,
+              0,
+              8361
+            ],
+            [
+              1151,
+              0,
+              2843
+            ],
+            [
+              87411,
+              0,
+              98811
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.8872994924448113,
+                "iou": 0.797428855671482,
+                "precision": 0.8116114979057781,
+                "recall": 0.9785561500069249,
+                "support": 389902
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 3994
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6671077549394573,
+                "iou": 0.5004963885202557,
+                "precision": 0.8981593419079217,
+                "recall": 0.5306086284112511,
+                "support": 186222
+              }
+            ],
+            "evaluated_pixels": 580118,
+            "macro_iou": 0.4326417480639126
+          }
+        }
+      },
+      "pooled": {
+        "area": {
+          "labeled_flood_km2": 17.931671990938433,
+          "predicted_flood_km2": 10.592901925156898,
+          "valid_km2": 55.7509153995574
+        },
+        "chips": 3,
+        "confusion": [
+          [
+            381541,
+            0,
+            8361
+          ],
+          [
+            1151,
+            0,
+            2843
+          ],
+          [
+            87411,
+            0,
+            98811
+          ]
+        ],
+        "metrics": {
+          "classes": [
+            {
+              "class_id": 0,
+              "dice": 0.8872994924448113,
+              "iou": 0.797428855671482,
+              "precision": 0.8116114979057781,
+              "recall": 0.9785561500069249,
+              "support": 389902
+            },
+            {
+              "class_id": 1,
+              "dice": 0.0,
+              "iou": 0.0,
+              "precision": null,
+              "recall": 0.0,
+              "support": 3994
+            },
+            {
+              "class_id": 2,
+              "dice": 0.6671077549394573,
+              "iou": 0.5004963885202557,
+              "precision": 0.8981593419079217,
+              "recall": 0.5306086284112511,
+              "support": 186222
+            }
+          ],
+          "evaluated_pixels": 580118,
+          "macro_iou": 0.4326417480639126
+        }
+      },
+      "validation_macro_iou": 0.368019866499786
+    }
+  }
+}

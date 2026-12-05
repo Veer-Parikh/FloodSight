@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodSight · Chip explorer</title>
+<style>
+  :root { color-scheme: light; font: 16px system-ui, sans-serif; color: #142b30; background: #f4f5ef; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  header { background: #103438; color: #e6f4e8; padding: 1.3rem max(1.4rem, calc((100vw - 70rem)/2)); }
+  header p { margin: 0; font-weight: 700; letter-spacing: .05em; }
+  main { max-width: 73rem; margin: auto; padding: 2.2rem 1.4rem 3rem; }
+  h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin: 0 0 .5rem; line-height: 1; letter-spacing: -.055em; }
+  .intro { max-width: 46rem; color: #3d5656; line-height: 1.6; margin-bottom: 1.8rem; }
+  .toolbar { display: flex; gap: 1rem; align-items: end; flex-wrap: wrap; margin-bottom: 1rem; }
+  label { display: grid; gap: .35rem; font-weight: 650; }
+  select { font: inherit; color: inherit; background: white; border: 1px solid #809793; padding: .55rem; border-radius: .4rem; }
+  .stats { display: flex; gap: 1.4rem; flex-wrap: wrap; background: #e3ebe3; border-radius: .55rem; padding: 1rem; }
+  .stats div { min-width: 9rem; }
+  .stats span { display: block; font-size: .85rem; color: #405758; }
+  .stats strong { display: block; font-variant-numeric: tabular-nums; margin-top: .3rem; font-size: 1.45rem; }
+  .panels { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin-top: 1.3rem; }
+  figure { margin: 0; min-width: 0; }
+  canvas { width: 100%; height: auto; aspect-ratio: 1; border-radius: .5rem; image-rendering: pixelated; }
+  figcaption { font-weight: 660; margin-top: .35rem; }
+  .legend { display: flex; flex-wrap: wrap; gap: .9rem; margin: 1.2rem 0 0; color: #405758; }
+  .legend span::before { content: ""; background: var(--swatch); display: inline-block; width: .8rem; height: .8rem; margin-right: .35rem; border-radius: .15rem; }
+  @media (max-width: 620px) { .panels { grid-template-columns: 1fr; } figure { max-width: 26rem; } }
+</style>
+</head>
+<body>
+<header><p>FloodSight</p></header>
+<main>
+  <h1>Flood chip explorer</h1>
+  <p class="intro">Compare saved flood masks over synthetic terrain. These teaching examples illustrate area and error reporting with 10 m pixels. <a href="./study.html">Read the real-chip study results</a>.</p>
+  <div class="toolbar">
+    <label for="case">Synthetic chip
+      <select id="case">
+        <option value="meander">Meandering river</option>
+        <option value="delta">Flooded delta</option>
+        <option value="channel">Narrow channel</option>
+      </select>
+    </label>
+  </div>
+  <div class="stats" aria-live="polite">
+    <div><span>Prediction</span><strong id="predicted"></strong></div>
+    <div><span>Reference</span><strong id="reference"></strong></div>
+    <div><span>Flood IoU</span><strong id="iou"></strong></div>
+  </div>
+  <div class="panels">
+    <figure><canvas id="prediction-map" width="192" height="192" role="img" aria-label="Predicted flood mask"></canvas><figcaption>Prediction</figcaption></figure>
+    <figure><canvas id="reference-map" width="192" height="192" role="img" aria-label="Reference flood mask"></canvas><figcaption>Reference</figcaption></figure>
+    <figure><canvas id="error-map" width="192" height="192" role="img" aria-label="Overlap, false positives, and misses"></canvas><figcaption>Error map</figcaption></figure>
+  </div>
+  <p class="legend"><span style="--swatch:#438df7">Floodwater</span><span style="--swatch:#3ba471">Agreement</span><span style="--swatch:#f2a93d">False positive</span><span style="--swatch:#d85e92">Miss</span></p>
+</main>
+<script>
+const size = 192;
+const modes = {
+  meander: {offset: 0, span: 0.12, error: 0.035},
+  delta: {offset: 0.08, span: 0.19, error: -0.045},
+  channel: {offset: -0.10, span: 0.065, error: 0.025},
+};
+const panels = ["prediction-map", "reference-map", "error-map"].map(
+  id => document.getElementById(id).getContext("2d")
+);
+
+function render(mode) {
+  const buffers = panels.map(canvas => canvas.createImageData(size, size));
+  let actualCount = 0;
+  let predictedCount = 0;
+  let intersection = 0;
+  for (let row = 0; row < size; row++) {
+    for (let col = 0; col < size; col++) {
+      const y = row / size;
+      const x = col / size;
+      const center = 0.47 + mode.offset + Math.sin(y * 8) * 0.15;
+      const width = mode.span * (0.82 + Math.sin(y * 13 + 1) * 0.28);
+      const actual = Math.abs(x - center) < width;
+      const predicted = Math.abs(x - center - mode.error * Math.sin(y * 15 + 0.5)) <
+        width * (0.82 + Math.sin(y * 7) * 0.25);
+      actualCount += Number(actual);
+      predictedCount += Number(predicted);
+      intersection += Number(actual && predicted);
+
+      const texture = ((row * 61 + col * 17 + row * col * 7) % 31) - 15;
+      const terrain = [46 + texture, 79 + texture, 65 + texture];
+      const blue = [67, 141, 247];
+      let residual = terrain;
+      if (actual && predicted) residual = [59, 164, 113];
+      else if (predicted) residual = [242, 169, 61];
+      else if (actual) residual = [216, 94, 146];
+      const colors = [predicted ? blue : terrain, actual ? blue : terrain, residual];
+      buffers.forEach((image, panel) => image.data.set([...colors[panel], 255], 4 * (row * size + col)));
+    }
+  }
+  panels.forEach((panel, index) => panel.putImageData(buffers[index], 0, 0));
+  document.getElementById("prediction-map").dataset.pixels = predictedCount;
+  document.getElementById("predicted").textContent = (predictedCount * 0.0001).toFixed(3) + " km²";
+  document.getElementById("reference").textContent = (actualCount * 0.0001).toFixed(3) + " km²";
+  document.getElementById("iou").textContent = (intersection / (actualCount + predictedCount - intersection)).toFixed(3);
+}
+const chooser = document.getElementById("case");
+chooser.addEventListener("change", event => render(modes[event.target.value]));
+render(modes[chooser.value]);
+</script>
+</body>
+</html>

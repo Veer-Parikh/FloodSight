@@ -1,0 +1,83 @@
+{
+  "events": {
+    "Bolivia": {
+      "chips": 3,
+      "labeled_flood_km2": 2.506153409326657,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 2.5129587513215847,
+      "valid_km2": 8.043385499200113
+    },
+    "Ghana": {
+      "chips": 3,
+      "labeled_flood_km2": 0.06285465982399945,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 0.027150071111095655,
+      "valid_km2": 7.205063844055007
+    },
+    "India": {
+      "chips": 3,
+      "labeled_flood_km2": 0.8781134565823132,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 1.8609655669604268,
+      "valid_km2": 9.765430465735212
+    },
+    "Mekong": {
+      "chips": 3,
+      "labeled_flood_km2": 2.979003933131565,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 4.592402801373483,
+      "valid_km2": 9.240717250640829
+    },
+    "Nigeria": {
+      "chips": 3,
+      "labeled_flood_km2": 3.1240056445616533,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 2.529905766992071,
+      "valid_km2": 10.33425990725046
+    },
+    "Pakistan": {
+      "chips": 3,
+      "labeled_flood_km2": 0.05220415491355438,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 0.41819884759608605,
+      "valid_km2": 6.780292043643275
+    },
+    "Paraguay": {
+      "chips": 3,
+      "labeled_flood_km2": 1.0676557560734858,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 1.2523266912982913,
+      "valid_km2": 10.010325208068785
+    },
+    "Somalia": {
+      "chips": 3,
+      "labeled_flood_km2": 0.5132993530306778,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 0.8707466330499212,
+      "valid_km2": 7.465457000398315
+    },
+    "Spain": {
+      "chips": 3,
+      "labeled_flood_km2": 0.16739617807293333,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 2.377359069320627,
+      "valid_km2": 8.178455660491714
+    },
+    "Sri-Lanka": {
+      "chips": 3,
+      "labeled_flood_km2": 0.9756030258036681,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 0.5651140604045372,
+      "valid_km2": 9.784398416228818
+    },
+    "USA": {
+      "chips": 3,
+      "labeled_flood_km2": 0.2553390002052152,
+      "overlap_pixels_excluded": 0,
+      "predicted_flood_km2": 0.6377869221998342,
+      "valid_km2": 8.507104333917967
+    }
+  },
+  "model": "fused",
+  "study_run": "phase3-study-20261203T104923Z-8b4bc398"
+}

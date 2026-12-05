@@ -1,0 +1,1774 @@
+{
+  "events": {
+    "India": {
+      "evaluation": {
+        "rtc_static_argmax": {
+          "confusion": [
+            [
+              80359,
+              1,
+              105
+            ],
+            [
+              157,
+              12,
+              94
+            ],
+            [
+              1043,
+              26,
+              865
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9919394657581593,
+                "iou": 0.9840078368946304,
+                "precision": 0.985286724947584,
+                "recall": 0.9986826570558628,
+                "support": 80465
+              },
+              {
+                "class_id": 1,
+                "dice": 0.07947019867549669,
+                "iou": 0.041379310344827586,
+                "precision": 0.3076923076923077,
+                "recall": 0.045627376425855515,
+                "support": 263
+              },
+              {
+                "class_id": 2,
+                "dice": 0.5770513675783856,
+                "iou": 0.4055321143928739,
+                "precision": 0.8129699248120301,
+                "recall": 0.44725956566701136,
+                "support": 1934
+              }
+            ],
+            "evaluated_pixels": 82662,
+            "macro_iou": 0.4769730872107773
+          }
+        },
+        "rtc_static_precision": {
+          "confusion": [
+            [
+              76948,
+              0,
+              3517
+            ],
+            [
+              10,
+              0,
+              253
+            ],
+            [
+              290,
+              0,
+              1644
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9757978099459144,
+                "iou": 0.9527394292081967,
+                "precision": 0.9961164043082021,
+                "recall": 0.9562915553346175,
+                "support": 80465
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 263
+              },
+              {
+                "class_id": 2,
+                "dice": 0.44746869896570496,
+                "iou": 0.288218793828892,
+                "precision": 0.3036571850757296,
+                "recall": 0.8500517063081696,
+                "support": 1934
+              }
+            ],
+            "evaluated_pixels": 82662,
+            "macro_iou": 0.4136527410123629
+          }
+        },
+        "rtc_temporal_argmax": {
+          "confusion": [
+            [
+              80363,
+              0,
+              102
+            ],
+            [
+              110,
+              10,
+              143
+            ],
+            [
+              964,
+              38,
+              932
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9927363466788551,
+                "iou": 0.9855774537337961,
+                "precision": 0.9868118914007147,
+                "recall": 0.9987323681103586,
+                "support": 80465
+              },
+              {
+                "class_id": 1,
+                "dice": 0.06430868167202572,
+                "iou": 0.03322259136212625,
+                "precision": 0.20833333333333334,
+                "recall": 0.03802281368821293,
+                "support": 263
+              },
+              {
+                "class_id": 2,
+                "dice": 0.599164255866281,
+                "iou": 0.42771913721890775,
+                "precision": 0.7918436703483432,
+                "recall": 0.48190279214064113,
+                "support": 1934
+              }
+            ],
+            "evaluated_pixels": 82662,
+            "macro_iou": 0.4821730607716101
+          }
+        },
+        "rtc_temporal_precision": {
+          "confusion": [
+            [
+              80304,
+              0,
+              161
+            ],
+            [
+              28,
+              0,
+              235
+            ],
+            [
+              666,
+              0,
+              1268
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9947046691811746,
+                "iou": 0.9894651240158208,
+                "precision": 0.9914318872070915,
+                "recall": 0.9979991300565463,
+                "support": 80465
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 263
+              },
+              {
+                "class_id": 2,
+                "dice": 0.7048360200111173,
+                "iou": 0.544206008583691,
+                "precision": 0.7620192307692307,
+                "recall": 0.655635987590486,
+                "support": 1934
+              }
+            ],
+            "evaluated_pixels": 82662,
+            "macro_iou": 0.511223710866504
+          }
+        }
+      },
+      "models": {
+        "rtc_static": {
+          "checkpoint": "rtc_static.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.00037010994856245816,
+            "validation": {
+              "iou": 0.9173180121325245,
+              "precision": 0.9274614454633916,
+              "recall": 0.9882179213271334,
+              "support": 31828
+            },
+            "validation_precision_gate": true,
+            "validation_recall_gate": true
+          },
+          "sha256": "6dc8dce6beb92abc770eb87c82b9b780b86bc7fb1e379b785f76327675d52a48",
+          "training_class_pixels": [
+            14948,
+            2259,
+            482
+          ]
+        },
+        "rtc_temporal": {
+          "checkpoint": "rtc_temporal.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.014565863646566868,
+            "validation": {
+              "iou": 0.9773771102284012,
+              "precision": 0.9875827035840833,
+              "recall": 0.9895375141384944,
+              "support": 31828
+            },
+            "validation_precision_gate": true,
+            "validation_recall_gate": true
+          },
+          "sha256": "09ce97026cc28d2dd9968f4aa3dd2b034593f7624ec1ea094365eb5aa91aed59",
+          "training_class_pixels": [
+            14948,
+            2259,
+            482
+          ]
+        }
+      },
+      "test_chips": [
+        "India_747970",
+        "India_869358",
+        "India_979278"
+      ],
+      "training_events": [
+        "Pakistan",
+        "Somalia",
+        "Spain",
+        "USA"
+      ],
+      "validation_events": [
+        "Nigeria"
+      ]
+    },
+    "Nigeria": {
+      "evaluation": {
+        "rtc_static_argmax": {
+          "confusion": [
+            [
+              53852,
+              146,
+              2125
+            ],
+            [
+              9,
+              5848,
+              1305
+            ],
+            [
+              1068,
+              5621,
+              21373
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9698519612433815,
+                "iou": 0.9414685314685315,
+                "precision": 0.9803928707968469,
+                "recall": 0.9595353063806282,
+                "support": 56123
+              },
+              {
+                "class_id": 1,
+                "dice": 0.62288970549076,
+                "iou": 0.4523164977956532,
+                "precision": 0.503486870426173,
+                "recall": 0.8165316950572465,
+                "support": 7162
+              },
+              {
+                "class_id": 2,
+                "dice": 0.8085879126075853,
+                "iou": 0.6786802997586688,
+                "precision": 0.861710276982623,
+                "recall": 0.7616349511795311,
+                "support": 28062
+              }
+            ],
+            "evaluated_pixels": 91347,
+            "macro_iou": 0.6908217763409512
+          }
+        },
+        "rtc_static_precision": {
+          "confusion": [
+            [
+              47271,
+              0,
+              8852
+            ],
+            [
+              0,
+              0,
+              7162
+            ],
+            [
+              82,
+              35,
+              27945
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9136611388147976,
+                "iou": 0.841046170269549,
+                "precision": 0.9982683251325154,
+                "recall": 0.8422750031181512,
+                "support": 56123
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 7162
+              },
+              {
+                "class_id": 2,
+                "dice": 0.7760236597659016,
+                "iou": 0.634018513476722,
+                "precision": 0.6357059987715826,
+                "recall": 0.995830660679923,
+                "support": 28062
+              }
+            ],
+            "evaluated_pixels": 91347,
+            "macro_iou": 0.4916882279154236
+          }
+        },
+        "rtc_temporal_argmax": {
+          "confusion": [
+            [
+              53980,
+              34,
+              2109
+            ],
+            [
+              8,
+              6949,
+              205
+            ],
+            [
+              1257,
+              1240,
+              25565
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9693987500897924,
+                "iou": 0.9406147626681536,
+                "precision": 0.9771020001810119,
+                "recall": 0.9618160112609804,
+                "support": 56123
+              },
+              {
+                "class_id": 1,
+                "dice": 0.9033474163145921,
+                "iou": 0.8237316263632053,
+                "precision": 0.8450687097166484,
+                "recall": 0.970259703993298,
+                "support": 7162
+              },
+              {
+                "class_id": 2,
+                "dice": 0.9139986771777409,
+                "iou": 0.8416183829338951,
+                "precision": 0.9169984576204312,
+                "recall": 0.9110184591262205,
+                "support": 28062
+              }
+            ],
+            "evaluated_pixels": 91347,
+            "macro_iou": 0.868654923988418
+          }
+        },
+        "rtc_temporal_precision": {
+          "confusion": [
+            [
+              46166,
+              0,
+              9957
+            ],
+            [
+              1,
+              3642,
+              3519
+            ],
+            [
+              89,
+              4,
+              27969
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9018646402094179,
+                "iou": 0.8212691014534005,
+                "precision": 0.99805430646835,
+                "recall": 0.8225861055182367,
+                "support": 56123
+              },
+              {
+                "class_id": 1,
+                "dice": 0.6739452257586973,
+                "iou": 0.5082333240301423,
+                "precision": 0.9989029072956664,
+                "recall": 0.5085171739737504,
+                "support": 7162
+              },
+              {
+                "class_id": 2,
+                "dice": 0.8047822521472657,
+                "iou": 0.6733352592806586,
+                "precision": 0.6748461816865726,
+                "recall": 0.9966859097712208,
+                "support": 28062
+              }
+            ],
+            "evaluated_pixels": 91347,
+            "macro_iou": 0.6676125615880671
+          }
+        }
+      },
+      "models": {
+        "rtc_static": {
+          "checkpoint": "rtc_static.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.0006493237451650202,
+            "validation": {
+              "iou": 0.04962025316455696,
+              "precision": 0.05098192222655742,
+              "recall": 0.6500829187396352,
+              "support": 603
+            },
+            "validation_precision_gate": false,
+            "validation_recall_gate": true
+          },
+          "sha256": "f7f03117c37cd6e8c8a960543f4b41eb07168aeff0a5a80371c9274b7c63987e",
+          "training_class_pixels": [
+            14619,
+            2259,
+            811
+          ]
+        },
+        "rtc_temporal": {
+          "checkpoint": "rtc_temporal.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.0005098408437334001,
+            "validation": {
+              "iou": 0.05319582032840277,
+              "precision": 0.05476390053087454,
+              "recall": 0.6500829187396352,
+              "support": 603
+            },
+            "validation_precision_gate": false,
+            "validation_recall_gate": true
+          },
+          "sha256": "04466a2d27b0ff2536b6ddecafc50db8f0478cee22236a53f9931bf5ae76881c",
+          "training_class_pixels": [
+            14619,
+            2259,
+            811
+          ]
+        }
+      },
+      "test_chips": [
+        "Nigeria_600295",
+        "Nigeria_81933",
+        "Nigeria_952958"
+      ],
+      "training_events": [
+        "Somalia",
+        "Spain",
+        "USA",
+        "India"
+      ],
+      "validation_events": [
+        "Pakistan"
+      ]
+    },
+    "Pakistan": {
+      "evaluation": {
+        "rtc_static_argmax": {
+          "confusion": [
+            [
+              94453,
+              464,
+              6442
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              523,
+              36,
+              126
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9621616115313113,
+                "iou": 0.9270823109086983,
+                "precision": 0.9944933456873315,
+                "recall": 0.9318659418502551,
+                "support": 101359
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.03474424376120226,
+                "iou": 0.0176792479304055,
+                "precision": 0.019183922046285017,
+                "recall": 0.18394160583941604,
+                "support": 685
+              }
+            ],
+            "evaluated_pixels": 102044,
+            "macro_iou": 0.4723807794195519
+          }
+        },
+        "rtc_static_precision": {
+          "confusion": [
+            [
+              93708,
+              463,
+              7188
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              519,
+              36,
+              130
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9582280940353604,
+                "iou": 0.9198060425214473,
+                "precision": 0.9944920245789424,
+                "recall": 0.924515829872039,
+                "support": 101359
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.032487817068599274,
+                "iou": 0.016512130064778356,
+                "precision": 0.017764416507242416,
+                "recall": 0.1897810218978102,
+                "support": 685
+              }
+            ],
+            "evaluated_pixels": 102044,
+            "macro_iou": 0.4681590862931128
+          }
+        },
+        "rtc_temporal_argmax": {
+          "confusion": [
+            [
+              93903,
+              2605,
+              4851
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              493,
+              174,
+              18
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9593931189497076,
+                "iou": 0.9219553862467109,
+                "precision": 0.9947773210729268,
+                "recall": 0.926439684685129,
+                "support": 101359
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.006481814908174289,
+                "iou": 0.0032514450867052024,
+                "precision": 0.0036968576709796672,
+                "recall": 0.026277372262773723,
+                "support": 685
+              }
+            ],
+            "evaluated_pixels": 102044,
+            "macro_iou": 0.46260341566670804
+          }
+        },
+        "rtc_temporal_precision": {
+          "confusion": [
+            [
+              85002,
+              1720,
+              14637
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              401,
+              119,
+              165
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9102708259710219,
+                "iou": 0.8353183962264151,
+                "precision": 0.9953046145919933,
+                "recall": 0.8386231119091546,
+                "support": 101359
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.021308193969135403,
+                "iou": 0.010768829134577731,
+                "precision": 0.01114714227807053,
+                "recall": 0.24087591240875914,
+                "support": 685
+              }
+            ],
+            "evaluated_pixels": 102044,
+            "macro_iou": 0.42304361268049645
+          }
+        }
+      },
+      "models": {
+        "rtc_static": {
+          "checkpoint": "rtc_static.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.4440789222717285,
+            "validation": {
+              "iou": 0.6062361560742886,
+              "precision": 0.8387553041018387,
+              "recall": 0.6862102217936354,
+              "support": 5185
+            },
+            "validation_precision_gate": true,
+            "validation_recall_gate": true
+          },
+          "sha256": "b019da33366257ea6bfed08005c99e8b3ed02f1ece1b36842cf44803359e19f1",
+          "training_class_pixels": [
+            13653,
+            2507,
+            1762
+          ]
+        },
+        "rtc_temporal": {
+          "checkpoint": "rtc_temporal.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.07185859233140945,
+            "validation": {
+              "iou": 0.4761331728840754,
+              "precision": 0.6081981212638771,
+              "recall": 0.6867888138862103,
+              "support": 5185
+            },
+            "validation_precision_gate": false,
+            "validation_recall_gate": true
+          },
+          "sha256": "026dcdcd6db4bd6c3c5c786fedc76b0dc440580809db6c32b35e8f19d8b938b5",
+          "training_class_pixels": [
+            13653,
+            2507,
+            1762
+          ]
+        }
+      },
+      "test_chips": [
+        "Pakistan_667363",
+        "Pakistan_740461",
+        "Pakistan_760290",
+        "Pakistan_9684"
+      ],
+      "training_events": [
+        "Spain",
+        "USA",
+        "India",
+        "Nigeria"
+      ],
+      "validation_events": [
+        "Somalia"
+      ]
+    },
+    "Somalia": {
+      "evaluation": {
+        "rtc_static_argmax": {
+          "confusion": [
+            [
+              109658,
+              65,
+              3109
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1835,
+              778,
+              4584
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9776707901482224,
+                "iou": 0.9563169874506179,
+                "precision": 0.9835415676320487,
+                "recall": 0.9718696823596142,
+                "support": 112832
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6157152451309604,
+                "iou": 0.44478944304288764,
+                "precision": 0.5958663720265176,
+                "recall": 0.6369320550229263,
+                "support": 7197
+              }
+            ],
+            "evaluated_pixels": 120029,
+            "macro_iou": 0.7005532152467527
+          }
+        },
+        "rtc_static_precision": {
+          "confusion": [
+            [
+              109671,
+              71,
+              3090
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1839,
+              778,
+              4580
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9777125995132432,
+                "iou": 0.9563969966251276,
+                "precision": 0.9835082055421038,
+                "recall": 0.9719848979013046,
+                "support": 112832
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6161296831909598,
+                "iou": 0.44522212501215125,
+                "precision": 0.5971316818774446,
+                "recall": 0.6363762678893984,
+                "support": 7197
+              }
+            ],
+            "evaluated_pixels": 120029,
+            "macro_iou": 0.7008095608186394
+          }
+        },
+        "rtc_temporal_argmax": {
+          "confusion": [
+            [
+              109747,
+              440,
+              2645
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1715,
+              1010,
+              4472
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9785995167057523,
+                "iou": 0.9580958034693182,
+                "precision": 0.9846135902818898,
+                "recall": 0.972658465683494,
+                "support": 112832
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6248428112337572,
+                "iou": 0.4543791912212965,
+                "precision": 0.6283546438105944,
+                "recall": 0.6213700152841461,
+                "support": 7197
+              }
+            ],
+            "evaluated_pixels": 120029,
+            "macro_iou": 0.7062374973453074
+          }
+        },
+        "rtc_temporal_precision": {
+          "confusion": [
+            [
+              107503,
+              188,
+              5141
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1362,
+              365,
+              5470
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9698191676026288,
+                "iou": 0.9414067288999423,
+                "precision": 0.9874890919946723,
+                "recall": 0.9527704906409529,
+                "support": 112832
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6143306379155435,
+                "iou": 0.4433457610633814,
+                "precision": 0.5155027801338234,
+                "recall": 0.7600389050993469,
+                "support": 7197
+              }
+            ],
+            "evaluated_pixels": 120029,
+            "macro_iou": 0.6923762449816618
+          }
+        }
+      },
+      "models": {
+        "rtc_static": {
+          "checkpoint": "rtc_static.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.4977264404296875,
+            "validation": {
+              "iou": 0.11405161818926669,
+              "precision": 0.12141299607501091,
+              "recall": 0.6529080675422139,
+              "support": 2132
+            },
+            "validation_precision_gate": false,
+            "validation_recall_gate": true
+          },
+          "sha256": "d6ffa455a8039d97484aae2e96d8d0687c39fccb248d9710200542dc108c535d",
+          "training_class_pixels": [
+            14992,
+            922,
+            1684
+          ]
+        },
+        "rtc_temporal": {
+          "checkpoint": "rtc_temporal.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.04351215064525604,
+            "validation": {
+              "iou": 0.3458083832335329,
+              "precision": 0.4248927038626609,
+              "recall": 0.650093808630394,
+              "support": 2132
+            },
+            "validation_precision_gate": false,
+            "validation_recall_gate": true
+          },
+          "sha256": "595a9d3a9bb4ae34229097d0ebdecdf2f37e0020444fed72277203ccebf65531",
+          "training_class_pixels": [
+            14992,
+            922,
+            1684
+          ]
+        }
+      },
+      "test_chips": [
+        "Somalia_230192",
+        "Somalia_94102",
+        "Somalia_970508",
+        "Somalia_992457"
+      ],
+      "training_events": [
+        "USA",
+        "India",
+        "Nigeria",
+        "Pakistan"
+      ],
+      "validation_events": [
+        "Spain"
+      ]
+    },
+    "Spain": {
+      "evaluation": {
+        "rtc_static_argmax": {
+          "confusion": [
+            [
+              138177,
+              0,
+              554
+            ],
+            [
+              2,
+              0,
+              5671
+            ],
+            [
+              838,
+              0,
+              2145
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9949810619698432,
+                "iou": 0.9900122518288184,
+                "precision": 0.9939575735341721,
+                "recall": 0.9960066603715103,
+                "support": 138731
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 5673
+              },
+              {
+                "class_id": 2,
+                "dice": 0.3778736897736281,
+                "iou": 0.2329496090356212,
+                "precision": 0.25627240143369173,
+                "recall": 0.7190747569560845,
+                "support": 2983
+              }
+            ],
+            "evaluated_pixels": 147387,
+            "macro_iou": 0.4076539536214798
+          }
+        },
+        "rtc_static_precision": {
+          "confusion": [
+            [
+              137937,
+              0,
+              794
+            ],
+            [
+              1,
+              0,
+              5672
+            ],
+            [
+              556,
+              0,
+              2427
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9951267021372532,
+                "iou": 0.9903006719889725,
+                "precision": 0.9959781651190666,
+                "recall": 0.9942766937454498,
+                "support": 138731
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 5673
+              },
+              {
+                "class_id": 2,
+                "dice": 0.40872347591781744,
+                "iou": 0.2568525769922743,
+                "precision": 0.2729112785336782,
+                "recall": 0.8136104592691921,
+                "support": 2983
+              }
+            ],
+            "evaluated_pixels": 147387,
+            "macro_iou": 0.41571774966041564
+          }
+        },
+        "rtc_temporal_argmax": {
+          "confusion": [
+            [
+              138154,
+              1,
+              576
+            ],
+            [
+              6,
+              5050,
+              617
+            ],
+            [
+              646,
+              130,
+              2207
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9955717616029575,
+                "iou": 0.9911825688929066,
+                "precision": 0.995302796709076,
+                "recall": 0.9958408719031795,
+                "support": 138731
+              },
+              {
+                "class_id": 1,
+                "dice": 0.9305325225723236,
+                "iou": 0.8700895933838731,
+                "precision": 0.974715305925497,
+                "recall": 0.8901815617838886,
+                "support": 5673
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6915243615854614,
+                "iou": 0.5284961685823755,
+                "precision": 0.6491176470588236,
+                "recall": 0.7398592021454912,
+                "support": 2983
+              }
+            ],
+            "evaluated_pixels": 147387,
+            "macro_iou": 0.7965894436197184
+          }
+        },
+        "rtc_temporal_precision": {
+          "confusion": [
+            [
+              138342,
+              4,
+              385
+            ],
+            [
+              13,
+              5211,
+              449
+            ],
+            [
+              894,
+              286,
+              1803
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9953377940859055,
+                "iou": 0.9907188587633738,
+                "precision": 0.9934864882333087,
+                "recall": 0.9971960124269269,
+                "support": 138731
+              },
+              {
+                "class_id": 1,
+                "dice": 0.9327009128333632,
+                "iou": 0.8738889820560121,
+                "precision": 0.9472823123068533,
+                "recall": 0.9185616076150185,
+                "support": 5673
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6416370106761566,
+                "iou": 0.4723604925334032,
+                "precision": 0.6837315130830489,
+                "recall": 0.6044250754274221,
+                "support": 2983
+              }
+            ],
+            "evaluated_pixels": 147387,
+            "macro_iou": 0.7789894444509297
+          }
+        }
+      },
+      "models": {
+        "rtc_static": {
+          "checkpoint": "rtc_static.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.12918591499328613,
+            "validation": {
+              "iou": 0.4239846322722283,
+              "precision": 0.4366256888512081,
+              "recall": 0.9360799757649197,
+              "support": 3301
+            },
+            "validation_precision_gate": false,
+            "validation_recall_gate": true
+          },
+          "sha256": "11c5a8ea19a81fa2caa394fee8f821a1e6b8e0fa6013c4e2a98764365c5958d4",
+          "training_class_pixels": [
+            14951,
+            248,
+            1834
+          ]
+        },
+        "rtc_temporal": {
+          "checkpoint": "rtc_temporal.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.8121663331985474,
+            "validation": {
+              "iou": 0.603996622572474,
+              "precision": 0.8949124270225187,
+              "recall": 0.6501060284762193,
+              "support": 3301
+            },
+            "validation_precision_gate": true,
+            "validation_recall_gate": true
+          },
+          "sha256": "71594c7ce6f723d1da500681b311b34d40338172801231f053f1a5a3fff48219",
+          "training_class_pixels": [
+            14951,
+            248,
+            1834
+          ]
+        }
+      },
+      "test_chips": [
+        "Spain_2523247",
+        "Spain_3285448",
+        "Spain_7604243",
+        "Spain_8154154"
+      ],
+      "training_events": [
+        "India",
+        "Nigeria",
+        "Pakistan",
+        "Somalia"
+      ],
+      "validation_events": [
+        "USA"
+      ]
+    },
+    "USA": {
+      "evaluation": {
+        "rtc_static_argmax": {
+          "confusion": [
+            [
+              93885,
+              0,
+              417
+            ],
+            [
+              1,
+              0,
+              1458
+            ],
+            [
+              789,
+              48,
+              13987
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9936129793572763,
+                "iou": 0.9873070289824591,
+                "precision": 0.9916556641140745,
+                "recall": 0.9955780365209645,
+                "support": 94302
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 1459
+              },
+              {
+                "class_id": 2,
+                "dice": 0.9116209346281692,
+                "iou": 0.8375950655727888,
+                "precision": 0.8817929643172362,
+                "recall": 0.9435375067458176,
+                "support": 14824
+              }
+            ],
+            "evaluated_pixels": 110585,
+            "macro_iou": 0.6083006981850826
+          }
+        },
+        "rtc_static_precision": {
+          "confusion": [
+            [
+              93584,
+              0,
+              718
+            ],
+            [
+              0,
+              0,
+              1459
+            ],
+            [
+              532,
+              0,
+              14292
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9933658143064887,
+                "iou": 0.9868190733281312,
+                "precision": 0.9943474010795189,
+                "recall": 0.9923861636020445,
+                "support": 94302
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 1459
+              },
+              {
+                "class_id": 2,
+                "dice": 0.9134311187805579,
+                "iou": 0.8406564319745897,
+                "precision": 0.8678122533244277,
+                "recall": 0.964112250404749,
+                "support": 14824
+              }
+            ],
+            "evaluated_pixels": 110585,
+            "macro_iou": 0.6091585017675737
+          }
+        },
+        "rtc_temporal_argmax": {
+          "confusion": [
+            [
+              93797,
+              0,
+              505
+            ],
+            [
+              2,
+              42,
+              1415
+            ],
+            [
+              686,
+              43,
+              14095
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9936807089471204,
+                "iou": 0.9874407832403411,
+                "precision": 0.9927184209133725,
+                "recall": 0.9946448643719115,
+                "support": 94302
+              },
+              {
+                "class_id": 1,
+                "dice": 0.054404145077720206,
+                "iou": 0.02796271637816245,
+                "precision": 0.49411764705882355,
+                "recall": 0.02878684030157642,
+                "support": 1459
+              },
+              {
+                "class_id": 2,
+                "dice": 0.9141022730957554,
+                "iou": 0.8417940754897276,
+                "precision": 0.8801123946300343,
+                "recall": 0.9508229897463573,
+                "support": 14824
+              }
+            ],
+            "evaluated_pixels": 110585,
+            "macro_iou": 0.6190658583694103
+          }
+        },
+        "rtc_temporal_precision": {
+          "confusion": [
+            [
+              93671,
+              0,
+              631
+            ],
+            [
+              1,
+              13,
+              1445
+            ],
+            [
+              597,
+              22,
+              14205
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9934825609452143,
+                "iou": 0.9870495258166491,
+                "precision": 0.9936564512193828,
+                "recall": 0.9933087315221311,
+                "support": 94302
+              },
+              {
+                "class_id": 1,
+                "dice": 0.01740294511378849,
+                "iou": 0.008777852802160702,
+                "precision": 0.37142857142857144,
+                "recall": 0.008910212474297465,
+                "support": 1459
+              },
+              {
+                "class_id": 2,
+                "dice": 0.9133579810319884,
+                "iou": 0.8405325443786982,
+                "precision": 0.8724894048277133,
+                "recall": 0.9582433890987587,
+                "support": 14824
+              }
+            ],
+            "evaluated_pixels": 110585,
+            "macro_iou": 0.6121199743325026
+          }
+        }
+      },
+      "models": {
+        "rtc_static": {
+          "checkpoint": "rtc_static.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.1493881493806839,
+            "validation": {
+              "iou": 0.8236876275273605,
+              "precision": 0.9032750203417412,
+              "recall": 0.9033669006204862,
+              "support": 9831
+            },
+            "validation_precision_gate": true,
+            "validation_recall_gate": true
+          },
+          "sha256": "14303aa8effed52528116cfabee0cc3d4471e31b4f22564e6de4a7f47e04884f",
+          "training_class_pixels": [
+            13941,
+            1833,
+            1583
+          ]
+        },
+        "rtc_temporal": {
+          "checkpoint": "rtc_temporal.joblib",
+          "selection": {
+            "model": "reference",
+            "threshold": 0.29145026206970215,
+            "validation": {
+              "iou": 0.8440573194717618,
+              "precision": 0.9141813755325624,
+              "recall": 0.9166920964296613,
+              "support": 9831
+            },
+            "validation_precision_gate": true,
+            "validation_recall_gate": true
+          },
+          "sha256": "e5390efbfd9174d3069227d2fe205c0694e5e802c56971bc7fce6fd31cc90c6d",
+          "training_class_pixels": [
+            13941,
+            1833,
+            1583
+          ]
+        }
+      },
+      "test_chips": [
+        "USA_1068362",
+        "USA_260929",
+        "USA_86502"
+      ],
+      "training_events": [
+        "Nigeria",
+        "Pakistan",
+        "Somalia",
+        "Spain"
+      ],
+      "validation_events": [
+        "India"
+      ]
+    }
+  },
+  "inputs_sha256": {
+    "pairs": "e99e4f3595bf2eb3ff22ad2ea1580a58163a72689c3aa547b68e20b7043e3274"
+  },
+  "inventory_sha256": "ea8e58866a52dd60daa94fd4fa5bcafe3bff78d73235f1ecd9db10a0d81ff7ec",
+  "parameters": {
+    "early_stopping": false,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.09,
+    "max_iter": 120,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 25,
+    "random_state": 71
+  },
+  "pooled": {
+    "rtc_static_argmax": {
+      "confusion": [
+        [
+          570384,
+          676,
+          12752
+        ],
+        [
+          169,
+          5860,
+          8528
+        ],
+        [
+          6096,
+          6509,
+          43080
+        ]
+      ],
+      "metrics": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9830300199662031,
+            "iou": 0.9666263894373107,
+            "precision": 0.989135505307388,
+            "recall": 0.9769994450268237,
+            "support": 583812
+          },
+          {
+            "class_id": 1,
+            "dice": 0.4246069125425694,
+            "iou": 0.26952442277619354,
+            "precision": 0.4492142583365274,
+            "recall": 0.40255547159442195,
+            "support": 14557
+          },
+          {
+            "class_id": 2,
+            "dice": 0.7177308509309009,
+            "iou": 0.5597349444552718,
+            "precision": 0.6693598508390305,
+            "recall": 0.7736374248002155,
+            "support": 55685
+          }
+        ],
+        "evaluated_pixels": 654054,
+        "macro_iou": 0.5986285855562588
+      }
+    },
+    "rtc_static_precision": {
+      "confusion": [
+        [
+          559119,
+          534,
+          24159
+        ],
+        [
+          11,
+          0,
+          14546
+        ],
+        [
+          3818,
+          849,
+          51018
+        ]
+      ],
+      "metrics": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9751281872405735,
+            "iou": 0.9514635636383438,
+            "precision": 0.9931983060602401,
+            "recall": 0.9577038498694785,
+            "support": 583812
+          },
+          {
+            "class_id": 1,
+            "dice": 0.0,
+            "iou": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 14557
+          },
+          {
+            "class_id": 2,
+            "dice": 0.701722051056338,
+            "iou": 0.5405021718402373,
+            "precision": 0.5686167426412403,
+            "recall": 0.9161892789799767,
+            "support": 55685
+          }
+        ],
+        "evaluated_pixels": 654054,
+        "macro_iou": 0.49732191182619373
+      }
+    },
+    "rtc_temporal_argmax": {
+      "confusion": [
+        [
+          569944,
+          3080,
+          10788
+        ],
+        [
+          126,
+          12051,
+          2380
+        ],
+        [
+          5761,
+          2635,
+          47289
+        ]
+      ],
+      "metrics": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9829645847903191,
+            "iou": 0.9664998584023374,
+            "precision": 0.989776514289783,
+            "recall": 0.9762457777503717,
+            "support": 583812
+          },
+          {
+            "class_id": 1,
+            "dice": 0.7456609844383256,
+            "iou": 0.594465272296764,
+            "precision": 0.6783181357649443,
+            "recall": 0.8278491447413615,
+            "support": 14557
+          },
+          {
+            "class_id": 2,
+            "dice": 0.8143307330681407,
+            "iou": 0.6868110321990327,
+            "precision": 0.7821923019666871,
+            "recall": 0.849223309688426,
+            "support": 55685
+          }
+        ],
+        "evaluated_pixels": 654054,
+        "macro_iou": 0.7492587209660447
+      }
+    },
+    "rtc_temporal_precision": {
+      "confusion": [
+        [
+          550988,
+          1912,
+          30912
+        ],
+        [
+          43,
+          8866,
+          5648
+        ],
+        [
+          4009,
+          796,
+          50880
+        ]
+      ],
+      "metrics": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9676200243754237,
+            "iou": 0.9372712055849652,
+            "precision": 0.9926996252522341,
+            "recall": 0.9437764211766801,
+            "support": 583812
+          },
+          {
+            "class_id": 1,
+            "dice": 0.6785809957521718,
+            "iou": 0.5135244714740805,
+            "precision": 0.7660273025747365,
+            "recall": 0.6090540633372261,
+            "support": 14557
+          },
+          {
+            "class_id": 2,
+            "dice": 0.7109868995633187,
+            "iou": 0.551574611090032,
+            "precision": 0.5818847209515096,
+            "recall": 0.9137110532459369,
+            "support": 55685
+          }
+        ],
+        "evaluated_pixels": 654054,
+        "macro_iou": 0.6674567627163593
+      }
+    }
+  },
+  "run_id": "contextual-20261205T045701Z-8c10e3b3",
+  "sample_limit": 1400,
+  "sklearn": "1.7.2",
+  "source_sha256": {
+    "contextual.py": "c08a3e75810b606eac3615944e19351163248d96ad60b6bef16d39b180969cb5",
+    "contextual_study.py": "3d1c5ee86234a65b992864462a0088534192804e5c64644a71e68fc4c763836f",
+    "precision.py": "2c4f01b3151f9a281543827a9946b41ef997fda1a1f71e48c62244bb161eede3"
+  }
+}

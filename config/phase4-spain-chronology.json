@@ -1,0 +1,8 @@
+{
+  "event": "Spain",
+  "conservative_pre_episode_cutoff_utc": "2019-09-09T00:00:00Z",
+  "region": "Lower Segura basin and Vega Baja, Alicante",
+  "source": "https://www.aemet.es/es/noticias/2019/09/temporal_sin_precedentes_en_la_vega_baja_del_segura",
+  "source_detail": "https://aemetblog.es/2019/09/26/analisis-meteorologico-y-climatico-temporal-de-precipitaciones-torrenciales-septiembre-de-2019-en-la-comunidad-valenciana/",
+  "rationale": "Use the start of 9 September UTC as a conservative boundary before the documented DANA episode, independent of the 17 September dataset acquisition."
+}

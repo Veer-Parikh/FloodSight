@@ -32,14 +32,15 @@ def pad_to(inputs, multiple):
 
 
 class UNet(nn.Module):
-    def __init__(self, in_channels: int, classes: int = 3, width: int = 8):
+    def __init__(self, in_channels: int, classes: int = 3, width: int = 8, *, skip_connections: bool = True):
         super().__init__()
+        self.skip_connections = skip_connections
         self.encoder_one = block(in_channels, width)
         self.encoder_two = block(width, width * 2)
         self.bottleneck = block(width * 2, width * 4)
         self.pool = nn.MaxPool2d(2)
-        self.decode_two = DecoderBlock(width * 4, width * 2, width * 2)
-        self.decode_one = DecoderBlock(width * 2, width, width)
+        self.decode_two = DecoderBlock(width * 4, width * 2 if skip_connections else 0, width * 2)
+        self.decode_one = DecoderBlock(width * 2, width if skip_connections else 0, width)
         self.head = nn.Conv2d(width, classes, 1)
 
     def forward(self, inputs):
@@ -47,5 +48,6 @@ class UNet(nn.Module):
         high = self.encoder_one(pad_to(inputs, 4))
         low = self.encoder_two(self.pool(high))
         center = self.bottleneck(self.pool(low))
-        output = self.decode_one(self.decode_two(center, low), high)
+        low_skip, high_skip = (low, high) if self.skip_connections else (low[:, :0], high[:, :0])
+        output = self.decode_one(self.decode_two(center, low_skip), high_skip)
         return self.head(output)[..., :height, :width]

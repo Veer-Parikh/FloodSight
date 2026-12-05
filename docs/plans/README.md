@@ -6,5 +6,6 @@
 | [1. Data and CNN fundamentals](phases/phase-1-data-and-cnn.md) | Week 6 | Validated subset, layer parity and baseline report |
 | [2. U-Net experiments](phases/phase-2-unet.md) | Week 7 | Reproducible modality, loss and encoder comparisons |
 | [3. Generalization and demo](phases/phase-3-generalization.md) | Week 8 | Event-level evaluation, overlays and demo |
+| [4. Radar history and precision](phases/phase-4-temporal-context.md) | Follow-up | Matched comparison with independent pre-event radar |
 
 Refine interfaces within the active phase before coding. Record acceptance evidence in audits and status in memory.

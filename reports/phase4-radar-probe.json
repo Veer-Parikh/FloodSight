@@ -1,0 +1,266 @@
+{
+  "Bolivia": {
+    "artifact": "Bolivia_103757.tif",
+    "artifact_sha256": "a8bec9dfd8733c585a07403fdcce680e3e3cd716d46edd289835eae2a6f95fd8",
+    "chip_id": "Bolivia_103757",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1B_IW_GRDH_1SDV_20180110T095746_20180110T095811_009107_0104AA_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32720",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32720",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2018-01-10T09:57:58.916399Z",
+    "total_pixels": 262144
+  },
+  "Ghana": {
+    "artifact": "Ghana_103272.tif",
+    "artifact_sha256": "9ff5ad9c5613883e04c5e586c668eca8c533180eb068d76a0796f36f1de3d67d",
+    "chip_id": "Ghana_103272",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1B_IW_GRDH_1SDV_20180813T181806_20180813T181831_012248_016915_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32630",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32630",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2018-08-13T18:18:18.932001Z",
+    "total_pixels": 262144
+  },
+  "India": {
+    "artifact": "India_1072277.tif",
+    "artifact_sha256": "a5a680aee8f3652d0c5a80eac1913767ae199568ecc8cf6063a7c0cf3f3fa828",
+    "chip_id": "India_1072277",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1A_IW_GRDH_1SDV_20160601T234647_20160601T234712_011524_01195C_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32646",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32646",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2016-06-01T23:46:59.811061Z",
+    "total_pixels": 262144
+  },
+  "Mekong": {
+    "artifact": "Mekong_221789.tif",
+    "artifact_sha256": "277b00a7126b5d8187449dc1c635757c77cec8c1fe18f69d7e76026b768cb96c",
+    "chip_id": "Mekong_221789",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1B_IW_GRDH_1SDV_20180630T111125_20180630T111150_011602_01553E_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32648",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32648",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2018-06-30T11:11:37.780451Z",
+    "total_pixels": 262144
+  },
+  "Nigeria": {
+    "artifact": "Nigeria_143329.tif",
+    "artifact_sha256": "56d1d9df975ebe2bf76ede92311c965845f283caf420557f1ce76cd8f77e39af",
+    "chip_id": "Nigeria_143329",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1A_IW_GRDH_1SDV_20180816T175421_20180816T175446_023275_0287D4_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32631",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32631",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2018-08-16T17:54:33.686831Z",
+    "total_pixels": 262144
+  },
+  "Pakistan": {
+    "artifact": "Pakistan_132143.tif",
+    "artifact_sha256": "516c715724ea03d262896b3dcc3a4b515f5caac79322d87ee95725b803e2c773",
+    "chip_id": "Pakistan_132143",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1A_IW_GRDH_1SDV_20170523T011542_20170523T011607_016702_01BBBA_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32642",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32642",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2017-05-23T01:15:54.657510Z",
+    "total_pixels": 262144
+  },
+  "Paraguay": {
+    "artifact": "Paraguay_36015.tif",
+    "artifact_sha256": "cde87884d7fabe5e2f5bc1ce961bdf95fe25678f66c3319ed8a1ddd945b7be70",
+    "chip_id": "Paraguay_36015",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1B_IW_GRDH_1SDV_20180925T091131_20180925T091156_012869_017C37_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32721",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32721",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2018-09-25T09:11:43.661861Z",
+    "total_pixels": 262144
+  },
+  "Somalia": {
+    "artifact": "Somalia_371421.tif",
+    "artifact_sha256": "1a5c58fcf36d9a4832a7938631c37b5d3e7bd8c3442a2ee7c0235d9282530e33",
+    "chip_id": "Somalia_371421",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1B_IW_GRDH_1SDV_20180401T151538_20180401T151603_010292_012B81_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32638",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32638",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2018-04-01T15:15:51.484330Z",
+    "total_pixels": 262144
+  },
+  "Spain": {
+    "artifact": "Spain_5923267.tif",
+    "artifact_sha256": "3deff4cb8e0ac0c045e7e2fbea8cbf49bcf7147652bae0b222b71958ec7a9271",
+    "chip_id": "Spain_5923267",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32631",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32631",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2019-08-12T06:02:33.612892Z",
+    "total_pixels": 262144
+  },
+  "Sri-Lanka": {
+    "artifact": "Sri-Lanka_152185.tif",
+    "artifact_sha256": "da78d8de86a5d1d6b857243720b974cb529c138cbb44ee09bd87ff10a72f9af0",
+    "chip_id": "Sri-Lanka_152185",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1A_IW_GRDH_1SDV_20170418T002445_20170418T002510_016191_01AC26_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32644",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32644",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2017-04-18T00:24:58.151374Z",
+    "total_pixels": 262144
+  },
+  "USA": {
+    "artifact": "USA_11422.tif",
+    "artifact_sha256": "a38795b660fc339bd9b2d756fd166a9ccebadda349fac81aade6f38870fa5e36",
+    "chip_id": "USA_11422",
+    "common_valid_pixels": 262144,
+    "confirmed_pre_onset": false,
+    "scene": "S1A_IW_GRDH_1SDV_20190416T002059_20190416T002124_026808_030341_rtc",
+    "source_bands": {
+      "vh": {
+        "source_crs": "EPSG:32614",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      },
+      "vv": {
+        "source_crs": "EPSG:32614",
+        "source_dtype": "float32",
+        "source_offset": 0.0,
+        "source_scale": 1.0
+      }
+    },
+    "source_datetime": "2019-04-16T00:21:12.185101Z",
+    "total_pixels": 262144
+  }
+}

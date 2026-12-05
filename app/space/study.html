@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodSight · CPU study results</title>
+<style>
+  :root { font: 16px system-ui, sans-serif; color: #142b30; background: #f4f5ef; }
+  body { max-width: 52rem; margin: auto; padding: 2rem 1.2rem; line-height: 1.6; }
+  a { color: #215f65; }
+  h1 { line-height: 1.1; font-size: clamp(2rem, 6vw, 3.4rem); margin: 1rem 0; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.7rem; }
+  th,td { padding: .55rem .4rem; border-bottom: 1px solid #c6d5cf; text-align: left; }
+  td:last-child,th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<a href="./index.html">FloodSight chip explorer</a>
+<h1>What changed on unseen flood events</h1>
+<p>We ran a CPU study using three Sen1Floods11 chips from each of 11 flood events. Each model learned from 27 chips, used three for checkpoint selection and scored three. Both protocols evaluated 1,046,210 pixels across the complete sample.</p>
+<table>
+<thead><tr><th scope="col">Protocol</th><th scope="col">U-Net inputs or ablation</th><th scope="col">Candidate floodwater IoU</th></tr></thead>
+<tbody>
+<tr><td>Event holdout</td><td>Radar</td><td>0.291</td></tr>
+<tr><td>Event holdout</td><td>Optical</td><td>0.510</td></tr>
+<tr><td>Event holdout</td><td>Fused control</td><td>0.505</td></tr>
+<tr><td>Event holdout</td><td>Fused without skips</td><td>0.435</td></tr>
+<tr><td>Event holdout</td><td>Fused without SWIR</td><td>0.445</td></tr>
+<tr><td>Event holdout</td><td>Fused with half-size tiles</td><td>0.508</td></tr>
+<tr><td>Seen-event chip split</td><td>Fused control</td><td>0.185</td></tr>
+</tbody>
+</table>
+<h2>Failure patterns</h2>
+<p>The gallery review found missed narrow features and false alarms in small, fragmented patches. Radar led the Bolivia holdout while optical led in Nigeria and Sri Lanka. The study used a single CPU budget and a small sample, with derived candidate floodwater labels. The two protocols also differed in their validation composition. The score gap is a result for this setup.</p>
+<p>The live explorer uses fabricated examples. <a href="https://github.com/cloudtostreet/Sen1Floods11">Sen1Floods11 dataset and attribution</a></p>
+</body>
+</html>

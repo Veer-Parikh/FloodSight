@@ -33,3 +33,28 @@ services:
       - ./src:/workspace/src:ro
       - ./tests/phase2:/workspace/tests/phase2:ro
     command: ["python", "-m", "unittest", "discover", "-s", "tests/phase2", "-v"]
+  phase3:
+    build:
+      context: .
+      dockerfile: infra/docker/phase1.Dockerfile
+      target: phase2
+    profiles: [phase3]
+    network_mode: none
+    volumes:
+      - ./src:/workspace/src:ro
+      - ./tests/phase3:/workspace/tests/phase3:ro
+    command: ["python", "-m", "unittest", "discover", "-s", "tests/phase3", "-v"]
+  contextual:
+    build:
+      context: .
+      dockerfile: infra/docker/phase1.Dockerfile
+      target: contextual
+    profiles: [phase4]
+    network_mode: none
+    environment:
+      OMP_NUM_THREADS: "4"
+      OPENBLAS_NUM_THREADS: "1"
+    volumes:
+      - ./src:/workspace/src:ro
+      - ./tests/phase3:/workspace/tests/phase3:ro
+    command: ["python", "-m", "unittest", "discover", "-s", "tests/phase3", "-v"]

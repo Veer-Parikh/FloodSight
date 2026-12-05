@@ -1,0 +1,2738 @@
+{
+  "epochs": 6,
+  "events": {
+    "Bolivia": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              77276,
+              0,
+              42
+            ],
+            [
+              1821,
+              0,
+              695
+            ],
+            [
+              1352,
+              0,
+              32
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9796218474078863,
+                "iou": 0.9600576461964692,
+                "precision": 0.9605588633792838,
+                "recall": 0.9994567888460643,
+                "support": 77318
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 2516
+              },
+              {
+                "class_id": 2,
+                "dice": 0.029725963771481654,
+                "iou": 0.015087223008015087,
+                "precision": 0.04161248374512354,
+                "recall": 0.023121387283236993,
+                "support": 1384
+              }
+            ],
+            "evaluated_pixels": 81218,
+            "macro_iou": 0.3250482897348281
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              77223,
+              0,
+              95
+            ],
+            [
+              1153,
+              0,
+              1363
+            ],
+            [
+              1138,
+              0,
+              246
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9847862681085493,
+                "iou": 0.9700285143639539,
+                "precision": 0.9711874638428453,
+                "recall": 0.9987713081041931,
+                "support": 77318
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 2516
+              },
+              {
+                "class_id": 2,
+                "dice": 0.15932642487046633,
+                "iou": 0.08655876143560873,
+                "precision": 0.1443661971830986,
+                "recall": 0.1777456647398844,
+                "support": 1384
+              }
+            ],
+            "evaluated_pixels": 81218,
+            "macro_iou": 0.35219575859985425
+          }
+        }
+      },
+      "test_chips": [
+        "Bolivia_233925",
+        "Bolivia_294583",
+        "Bolivia_312675",
+        "Bolivia_60373"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 2,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.06103407290015848,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.28391820192337036,
+              "validation": {
+                "iou": 0.4666049418436433,
+                "precision": 0.5095935082663431,
+                "recall": 0.8468890475990422,
+                "support": 47606
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.16579943235572375,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3374367654323578,
+              "validation": {
+                "iou": 0.4884095683728037,
+                "precision": 0.5307898867513329,
+                "recall": 0.859492500945259,
+                "support": 47606
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.18063635588160026,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3429659605026245,
+              "validation": {
+                "iou": 0.46232984264844434,
+                "precision": 0.4883159664634495,
+                "recall": 0.8967777170944838,
+                "support": 47606
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.21650146188404765,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.35930949449539185,
+              "validation": {
+                "iou": 0.47949130677991253,
+                "precision": 0.5122632419840718,
+                "recall": 0.8822837457463345,
+                "support": 47606
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.3430975529048422,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3648183047771454,
+              "validation": {
+                "iou": 0.48051872798071577,
+                "precision": 0.5173498034811903,
+                "recall": 0.8709616434903164,
+                "support": 47606
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.30043655734346186,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3418163061141968,
+              "validation": {
+                "iou": 0.4601419601419601,
+                "precision": 0.47917555081734187,
+                "recall": 0.9205352266521026,
+                "support": 47606
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.3374367654323578,
+          "validation": {
+            "iou": 0.4884095683728037,
+            "precision": 0.5307898867513329,
+            "recall": 0.859492500945259,
+            "support": 47606
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "2586c623fd46dec5c9a7ba9798549a92e720fb624a3555401bf6101b2799b987",
+        "train_windows": 1335
+      },
+      "training_events": [
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka",
+        "USA"
+      ],
+      "validation_events": [
+        "Ghana",
+        "India"
+      ]
+    },
+    "Ghana": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              118389,
+              0,
+              420
+            ],
+            [
+              0,
+              1292,
+              284
+            ],
+            [
+              343,
+              4517,
+              16638
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9967879229269895,
+                "iou": 0.9935964146636229,
+                "precision": 0.9971111410571708,
+                "recall": 0.9964649142741712,
+                "support": 118809
+              },
+              {
+                "class_id": 1,
+                "dice": 0.34989844278943805,
+                "iou": 0.21204661086492696,
+                "precision": 0.22241349629884663,
+                "recall": 0.8197969543147208,
+                "support": 1576
+              },
+              {
+                "class_id": 2,
+                "dice": 0.856745623069001,
+                "iou": 0.749391946671471,
+                "precision": 0.9594049129281513,
+                "recall": 0.7739324588333798,
+                "support": 21498
+              }
+            ],
+            "evaluated_pixels": 141883,
+            "macro_iou": 0.6516783240666736
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              118220,
+              0,
+              589
+            ],
+            [
+              0,
+              11,
+              1565
+            ],
+            [
+              52,
+              12,
+              21434
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9972962827050671,
+                "iou": 0.994607146162324,
+                "precision": 0.9995603354978355,
+                "recall": 0.9950424631130639,
+                "support": 118809
+              },
+              {
+                "class_id": 1,
+                "dice": 0.013758599124452783,
+                "iou": 0.0069269521410579345,
+                "precision": 0.4782608695652174,
+                "recall": 0.006979695431472081,
+                "support": 1576
+              },
+              {
+                "class_id": 2,
+                "dice": 0.9508051279776427,
+                "iou": 0.9062235751733468,
+                "precision": 0.9086823808716297,
+                "recall": 0.9970229788817564,
+                "support": 21498
+              }
+            ],
+            "evaluated_pixels": 141883,
+            "macro_iou": 0.6359192244922429
+          }
+        }
+      },
+      "test_chips": [
+        "Ghana_187318",
+        "Ghana_264787",
+        "Ghana_49890",
+        "Ghana_868803"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 5,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.298488190670899,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.36739590764045715,
+              "validation": {
+                "iou": 0.5050347299689141,
+                "precision": 0.5283481760797515,
+                "recall": 0.9196497088430461,
+                "support": 110765
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.1605371240638127,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3350660502910614,
+              "validation": {
+                "iou": 0.5182342421989592,
+                "precision": 0.5387953770387354,
+                "recall": 0.9314133525933282,
+                "support": 110765
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.26294695727876644,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3569072186946869,
+              "validation": {
+                "iou": 0.5332957460895473,
+                "precision": 0.5553095915201655,
+                "recall": 0.9308084683790006,
+                "support": 110765
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.32517883553167726,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3770497739315033,
+              "validation": {
+                "iou": 0.5309328749922809,
+                "precision": 0.552519118308592,
+                "recall": 0.9314584932063378,
+                "support": 110765
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.30575150254453903,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3544531762599945,
+              "validation": {
+                "iou": 0.5374208405296488,
+                "precision": 0.5611508825618886,
+                "recall": 0.9270527693766082,
+                "support": 110765
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.2809207807297312,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.34084391593933105,
+              "validation": {
+                "iou": 0.5318200743265123,
+                "precision": 0.5525565299125215,
+                "recall": 0.9340856768834921,
+                "support": 110765
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.3544531762599945,
+          "validation": {
+            "iou": 0.5374208405296488,
+            "precision": 0.5611508825618886,
+            "recall": 0.9270527693766082,
+            "support": 110765
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "dbb5a9de991c9c7ee6f532c3fe1b674e7f27443a359e9c44b1a25446f0f09988",
+        "train_windows": 1325
+      },
+      "training_events": [
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka",
+        "USA",
+        "Bolivia"
+      ],
+      "validation_events": [
+        "India",
+        "Mekong"
+      ]
+    },
+    "India": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              119057,
+              0,
+              487
+            ],
+            [
+              91,
+              154,
+              104
+            ],
+            [
+              6497,
+              221,
+              1656
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9711447087756792,
+                "iou": 0.9439079694288524,
+                "precision": 0.9475665565681085,
+                "recall": 0.9959261861741283,
+                "support": 119544
+              },
+              {
+                "class_id": 1,
+                "dice": 0.425414364640884,
+                "iou": 0.27017543859649124,
+                "precision": 0.4106666666666667,
+                "recall": 0.44126074498567336,
+                "support": 349
+              },
+              {
+                "class_id": 2,
+                "dice": 0.3118350437811882,
+                "iou": 0.18471834913552704,
+                "precision": 0.7369826435246996,
+                "recall": 0.19775495581561978,
+                "support": 8374
+              }
+            ],
+            "evaluated_pixels": 128267,
+            "macro_iou": 0.4662672523869569
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              116287,
+              0,
+              3257
+            ],
+            [
+              15,
+              0,
+              334
+            ],
+            [
+              3067,
+              0,
+              5307
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9734673291114339,
+                "iou": 0.9483062319573337,
+                "precision": 0.9741809012390151,
+                "recall": 0.9727548015793348,
+                "support": 119544
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": null,
+                "recall": 0.0,
+                "support": 349
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6145206113941639,
+                "iou": 0.4435436690346845,
+                "precision": 0.5964261631827377,
+                "recall": 0.6337473131120134,
+                "support": 8374
+              }
+            ],
+            "evaluated_pixels": 128267,
+            "macro_iou": 0.4639499669973394
+          }
+        }
+      },
+      "test_chips": [
+        "India_1068117",
+        "India_118868",
+        "India_631692",
+        "India_981708"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 4,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.12035759831351013,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.27521973848342896,
+              "validation": {
+                "iou": 0.6994204010942513,
+                "precision": 0.7244350901511523,
+                "recall": 0.9529533220263993,
+                "support": 149171
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.06629462389481733,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.333932101726532,
+              "validation": {
+                "iou": 0.7026544406292736,
+                "precision": 0.7252523508743425,
+                "recall": 0.9575386636812785,
+                "support": 149171
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.18478558304991985,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.32022690773010254,
+              "validation": {
+                "iou": 0.7026315531937798,
+                "precision": 0.7223437916584922,
+                "recall": 0.9626133765946464,
+                "support": 149171
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.2271266406983172,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.33678489923477173,
+              "validation": {
+                "iou": 0.7029590839133086,
+                "precision": 0.7165784371284368,
+                "recall": 0.9736745077796622,
+                "support": 149171
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.13475592484184684,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3207753896713257,
+              "validation": {
+                "iou": 0.664546646513576,
+                "precision": 0.6743774543774543,
+                "recall": 0.9785347017851995,
+                "support": 149171
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.15351709235272687,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.32705599069595337,
+              "validation": {
+                "iou": 0.6687400238740985,
+                "precision": 0.6778955371962132,
+                "recall": 0.9802039270367565,
+                "support": 149171
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.33678489923477173,
+          "validation": {
+            "iou": 0.7029590839133086,
+            "precision": 0.7165784371284368,
+            "recall": 0.9736745077796622,
+            "support": 149171
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "a42c8f28a467da6caa6abed08a96ab81b9cdb66bf3abfbbc3bc9e1aef223c27a",
+        "train_windows": 1260
+      },
+      "training_events": [
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka",
+        "USA",
+        "Bolivia",
+        "Ghana"
+      ],
+      "validation_events": [
+        "Mekong",
+        "Nigeria"
+      ]
+    },
+    "Mekong": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              112877,
+              349,
+              1854
+            ],
+            [
+              0,
+              26,
+              0
+            ],
+            [
+              2124,
+              17106,
+              5966
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9811935796523833,
+                "iou": 0.9630814647964233,
+                "precision": 0.9815305953861271,
+                "recall": 0.9808567952728536,
+                "support": 115080
+              },
+              {
+                "class_id": 1,
+                "dice": 0.002970240475238476,
+                "iou": 0.0014873291001658944,
+                "precision": 0.0014873291001658944,
+                "recall": 1.0,
+                "support": 26
+              },
+              {
+                "class_id": 2,
+                "dice": 0.3614005330748728,
+                "iou": 0.22055452865064695,
+                "precision": 0.7629156010230179,
+                "recall": 0.2367836164470551,
+                "support": 25196
+              }
+            ],
+            "evaluated_pixels": 140302,
+            "macro_iou": 0.3950411075157454
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              108513,
+              16,
+              6551
+            ],
+            [
+              0,
+              0,
+              26
+            ],
+            [
+              426,
+              449,
+              24321
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9687838977943836,
+                "iou": 0.9394576905095839,
+                "precision": 0.9960895547049267,
+                "recall": 0.9429353493222107,
+                "support": 115080
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 26
+              },
+              {
+                "class_id": 2,
+                "dice": 0.8671515670125147,
+                "iou": 0.7654612406760457,
+                "precision": 0.7871383261052496,
+                "recall": 0.9652722654389586,
+                "support": 25196
+              }
+            ],
+            "evaluated_pixels": 140302,
+            "macro_iou": 0.5683063103952098
+          }
+        }
+      },
+      "test_chips": [
+        "Mekong_1396181",
+        "Mekong_269835",
+        "Mekong_382276",
+        "Mekong_474783"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 2,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.03178850742311771,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.24931836128234863,
+              "validation": {
+                "iou": 0.7495601173020527,
+                "precision": 0.8301429040992973,
+                "recall": 0.8853444174574956,
+                "support": 119811
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.20076576541161856,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.32901298999786377,
+              "validation": {
+                "iou": 0.7766534860928047,
+                "precision": 0.8033082580609078,
+                "recall": 0.959027134403352,
+                "support": 119811
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.4035826193486575,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3029460608959198,
+              "validation": {
+                "iou": 0.7745434910661693,
+                "precision": 0.8289404559986792,
+                "recall": 0.9218936491641001,
+                "support": 119811
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.3013113874510794,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.30056536197662354,
+              "validation": {
+                "iou": 0.7749720139760508,
+                "precision": 0.8054875855892702,
+                "recall": 0.9533932610528248,
+                "support": 119811
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.28483717006335096,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.2979588210582733,
+              "validation": {
+                "iou": 0.7373765545568641,
+                "precision": 0.7540137800506868,
+                "recall": 0.9709459064693559,
+                "support": 119811
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.36859370798601776,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3380695879459381,
+              "validation": {
+                "iou": 0.6712882577033716,
+                "precision": 0.7500018096403159,
+                "recall": 0.8647953860663878,
+                "support": 119811
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.32901298999786377,
+          "validation": {
+            "iou": 0.7766534860928047,
+            "precision": 0.8033082580609078,
+            "recall": 0.959027134403352,
+            "support": 119811
+          },
+          "validation_precision_gate": true,
+          "validation_recall_gate": true
+        },
+        "sha256": "f2dd59e883aa065a1939be001e30ffd9873ee7373dea53dbd0426f3ab3a59a55",
+        "train_windows": 1280
+      },
+      "training_events": [
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka",
+        "USA",
+        "Bolivia",
+        "Ghana",
+        "India"
+      ],
+      "validation_events": [
+        "Nigeria",
+        "Pakistan"
+      ]
+    },
+    "Nigeria": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              121696,
+              679,
+              1715
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1345,
+              4413,
+              2742
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9848703723935889,
+                "iou": 0.9701917327699605,
+                "precision": 0.9890686844222657,
+                "recall": 0.9807075509710694,
+                "support": 124090
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.4232461217874508,
+                "iou": 0.2684287812041116,
+                "precision": 0.6152120260264752,
+                "recall": 0.3225882352941176,
+                "support": 8500
+              }
+            ],
+            "evaluated_pixels": 132590,
+            "macro_iou": 0.6193102569870361
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              120750,
+              0,
+              3340
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              934,
+              0,
+              7566
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9826100401181573,
+                "iou": 0.965814563603788,
+                "precision": 0.9923243811840505,
+                "recall": 0.9730840518978161,
+                "support": 124090
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.7797588374729465,
+                "iou": 0.6390202702702703,
+                "precision": 0.6937465615257656,
+                "recall": 0.8901176470588236,
+                "support": 8500
+              }
+            ],
+            "evaluated_pixels": 132590,
+            "macro_iou": 0.8024174169370292
+          }
+        }
+      },
+      "test_chips": [
+        "Nigeria_35845",
+        "Nigeria_598959",
+        "Nigeria_707067",
+        "Nigeria_78061"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 1,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.26324292036599606,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.2980392277240753,
+              "validation": {
+                "iou": 0.60456511029613,
+                "precision": 0.6494190695705349,
+                "recall": 0.8974696504314758,
+                "support": 61533
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.1644290415586685,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.24060867726802826,
+              "validation": {
+                "iou": 0.4993270524899058,
+                "precision": 0.5726714611471672,
+                "recall": 0.7958656330749354,
+                "support": 61533
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.309206968861691,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3217446804046631,
+              "validation": {
+                "iou": 0.5721019340712808,
+                "precision": 0.6032514589880075,
+                "recall": 0.917215152844815,
+                "support": 61533
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.4381357718863648,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3690827786922455,
+              "validation": {
+                "iou": 0.5398445092322643,
+                "precision": 0.5887457357665684,
+                "recall": 0.8666569158012773,
+                "support": 61533
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.40051845244731854,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.328396737575531,
+              "validation": {
+                "iou": 0.5339572062192328,
+                "precision": 0.5716074633718746,
+                "recall": 0.8901890042741293,
+                "support": 61533
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.41566540794141205,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3442436754703522,
+              "validation": {
+                "iou": 0.5489963983651006,
+                "precision": 0.5925679217262165,
+                "recall": 0.881884517250906,
+                "support": 61533
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.2980392277240753,
+          "validation": {
+            "iou": 0.60456511029613,
+            "precision": 0.6494190695705349,
+            "recall": 0.8974696504314758,
+            "support": 61533
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "89282c1ae3d517f37189f75d41dfe1bb8e6b8fba778406ed154604298be7adeb",
+        "train_windows": 1309
+      },
+      "training_events": [
+        "Somalia",
+        "Spain",
+        "Sri-Lanka",
+        "USA",
+        "Bolivia",
+        "Ghana",
+        "India",
+        "Mekong"
+      ],
+      "validation_events": [
+        "Pakistan",
+        "Paraguay"
+      ]
+    },
+    "Pakistan": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              86114,
+              1775,
+              3839
+            ],
+            [
+              0,
+              2031,
+              37
+            ],
+            [
+              513,
+              4034,
+              1335
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9656471643632082,
+                "iou": 0.9335761754534317,
+                "precision": 0.9940780588038372,
+                "recall": 0.9387973137973138,
+                "support": 91728
+              },
+              {
+                "class_id": 1,
+                "dice": 0.4099717400080743,
+                "iou": 0.25783927891329184,
+                "precision": 0.2590561224489796,
+                "recall": 0.9821083172147002,
+                "support": 2068
+              },
+              {
+                "class_id": 2,
+                "dice": 0.24069232849544758,
+                "iou": 0.1368108218897315,
+                "precision": 0.256188831318365,
+                "recall": 0.22696361781706903,
+                "support": 5882
+              }
+            ],
+            "evaluated_pixels": 99678,
+            "macro_iou": 0.442742092085485
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              84793,
+              14,
+              6921
+            ],
+            [
+              0,
+              0,
+              2068
+            ],
+            [
+              411,
+              20,
+              5451
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9584812244252029,
+                "iou": 0.920272631567523,
+                "precision": 0.9951762828036242,
+                "recall": 0.924396040467469,
+                "support": 91728
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": 0.0,
+                "support": 2068
+              },
+              {
+                "class_id": 2,
+                "dice": 0.536462946560378,
+                "iou": 0.36655235021182164,
+                "precision": 0.37749307479224375,
+                "recall": 0.9267256035362121,
+                "support": 5882
+              }
+            ],
+            "evaluated_pixels": 99678,
+            "macro_iou": 0.4289416605931149
+          }
+        }
+      },
+      "test_chips": [
+        "Pakistan_211386",
+        "Pakistan_35915",
+        "Pakistan_43105",
+        "Pakistan_528249"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.12236885345140702,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.34043875336647034,
+              "validation": {
+                "iou": 0.5160375560003813,
+                "precision": 0.5453080341966433,
+                "recall": 0.9057827041723309,
+                "support": 47815
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.3323685479980704,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.34494084119796753,
+              "validation": {
+                "iou": 0.49056603773584906,
+                "precision": 0.5584065509755067,
+                "recall": 0.8015058036181115,
+                "support": 47815
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.33339706598067165,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.38066551089286804,
+              "validation": {
+                "iou": 0.548074951822543,
+                "precision": 0.6126686324538219,
+                "recall": 0.8386698734706682,
+                "support": 47815
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.45584806251223725,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3725901246070862,
+              "validation": {
+                "iou": 0.5782299221058287,
+                "precision": 0.6177187948350071,
+                "recall": 0.9004496496915194,
+                "support": 47815
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.29013198281154085,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3243146240711212,
+              "validation": {
+                "iou": 0.5822944053374043,
+                "precision": 0.6424071359510963,
+                "recall": 0.8615497228903064,
+                "support": 47815
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.45067322155776496,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3869453966617584,
+              "validation": {
+                "iou": 0.6072787686016131,
+                "precision": 0.6541697258932941,
+                "recall": 0.8944264352190735,
+                "support": 47815
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.3869453966617584,
+          "validation": {
+            "iou": 0.6072787686016131,
+            "precision": 0.6541697258932941,
+            "recall": 0.8944264352190735,
+            "support": 47815
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "66f1ca1fc552f7339ff9d81e13f91580fae8d89883e8f5c798294382966eca32",
+        "train_windows": 1323
+      },
+      "training_events": [
+        "Spain",
+        "Sri-Lanka",
+        "USA",
+        "Bolivia",
+        "Ghana",
+        "India",
+        "Mekong",
+        "Nigeria"
+      ],
+      "validation_events": [
+        "Paraguay",
+        "Somalia"
+      ]
+    },
+    "Paraguay": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              117510,
+              242,
+              4625
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              3778,
+              4694,
+              16607
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9645209611556851,
+                "iou": 0.931473187745234,
+                "precision": 0.9688509992744542,
+                "recall": 0.9602294548812277,
+                "support": 122377
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.717194618989009,
+                "iou": 0.5590829517910045,
+                "precision": 0.7821684250188395,
+                "recall": 0.6621874875393756,
+                "support": 25079
+              }
+            ],
+            "evaluated_pixels": 147456,
+            "macro_iou": 0.7452780697681193
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              115375,
+              8,
+              6994
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              2841,
+              140,
+              22098
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9590885852871862,
+                "iou": 0.9213930904502547,
+                "precision": 0.9759677201055694,
+                "recall": 0.942783366155405,
+                "support": 122377
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.8158608849753558,
+                "iou": 0.688990739874661,
+                "precision": 0.7595902653650488,
+                "recall": 0.8811356114677619,
+                "support": 25079
+              }
+            ],
+            "evaluated_pixels": 147456,
+            "macro_iou": 0.8051919151624578
+          }
+        }
+      },
+      "test_chips": [
+        "Paraguay_126224",
+        "Paraguay_153941",
+        "Paraguay_191503",
+        "Paraguay_997480"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.1725070104299058,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.31019097566604614,
+              "validation": {
+                "iou": 0.5189716884562273,
+                "precision": 0.5517969320672024,
+                "recall": 0.8971615201900237,
+                "support": 84200
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.2555444281813591,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3780181407928467,
+              "validation": {
+                "iou": 0.4991992036702633,
+                "precision": 0.518954846669718,
+                "recall": 0.929144893111639,
+                "support": 84200
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.29871113097572766,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3923349380493164,
+              "validation": {
+                "iou": 0.5315852042140934,
+                "precision": 0.555868316520447,
+                "recall": 0.924061757719715,
+                "support": 84200
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.30186227000129967,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.4070008099079132,
+              "validation": {
+                "iou": 0.5301125581459077,
+                "precision": 0.5560945461340002,
+                "recall": 0.9190023752969121,
+                "support": 84200
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.338016912926308,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.38059091567993164,
+              "validation": {
+                "iou": 0.5309615144197554,
+                "precision": 0.5434958309198917,
+                "recall": 0.9583729216152019,
+                "support": 84200
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.27460710505821034,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3685998022556305,
+              "validation": {
+                "iou": 0.5448781359052565,
+                "precision": 0.5637816207149,
+                "recall": 0.9420308788598575,
+                "support": 84200
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.3685998022556305,
+          "validation": {
+            "iou": 0.5448781359052565,
+            "precision": 0.5637816207149,
+            "recall": 0.9420308788598575,
+            "support": 84200
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "7f98d2ec3811a1b43cd3e44ddd6fbc278c8928e026ee06fd0ba4ef1c053ca309",
+        "train_windows": 1292
+      },
+      "training_events": [
+        "Sri-Lanka",
+        "USA",
+        "Bolivia",
+        "Ghana",
+        "India",
+        "Mekong",
+        "Nigeria",
+        "Pakistan"
+      ],
+      "validation_events": [
+        "Somalia",
+        "Spain"
+      ]
+    },
+    "Somalia": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              114058,
+              13,
+              353
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              158,
+              71,
+              338
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9977081875437369,
+                "iou": 0.9954268558761411,
+                "precision": 0.9986166561602577,
+                "recall": 0.9968013703418863,
+                "support": 114424
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.5373608903020668,
+                "iou": 0.3673913043478261,
+                "precision": 0.48914616497829233,
+                "recall": 0.5961199294532628,
+                "support": 567
+              }
+            ],
+            "evaluated_pixels": 114991,
+            "macro_iou": 0.6814090801119836
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              113641,
+              1,
+              782
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              66,
+              21,
+              480
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9962784540461401,
+                "iou": 0.9925845051969604,
+                "precision": 0.9994195608010061,
+                "recall": 0.9931570299937076,
+                "support": 114424
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.5248769819573538,
+                "iou": 0.3558191252779837,
+                "precision": 0.3803486529318542,
+                "recall": 0.8465608465608465,
+                "support": 567
+              }
+            ],
+            "evaluated_pixels": 114991,
+            "macro_iou": 0.674201815237472
+          }
+        }
+      },
+      "test_chips": [
+        "Somalia_1068756",
+        "Somalia_61368",
+        "Somalia_626316",
+        "Somalia_7931"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.26591938945862154,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3012133538722992,
+              "validation": {
+                "iou": 0.4570854348061133,
+                "precision": 0.49078765860387613,
+                "recall": 0.8693884957358011,
+                "support": 82665
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.29790361198252086,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.34649455547332764,
+              "validation": {
+                "iou": 0.45490961894747384,
+                "precision": 0.48523530707757223,
+                "recall": 0.8792112744208552,
+                "support": 82665
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.28991894384312966,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.32999783754348755,
+              "validation": {
+                "iou": 0.46097435164411743,
+                "precision": 0.48665494436279655,
+                "recall": 0.8972842194399081,
+                "support": 82665
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.3564505470298847,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.32891690731048584,
+              "validation": {
+                "iou": 0.4785887766841365,
+                "precision": 0.5036488986043384,
+                "recall": 0.9058247142079477,
+                "support": 82665
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.30686936936936937,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3581269085407257,
+              "validation": {
+                "iou": 0.4765307901093155,
+                "precision": 0.49539538826940377,
+                "recall": 0.9260025403737978,
+                "support": 82665
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.3102204109102466,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.35244670510292053,
+              "validation": {
+                "iou": 0.48594791230724654,
+                "precision": 0.5095358649789029,
+                "recall": 0.9130224399685477,
+                "support": 82665
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.35244670510292053,
+          "validation": {
+            "iou": 0.48594791230724654,
+            "precision": 0.5095358649789029,
+            "recall": 0.9130224399685477,
+            "support": 82665
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "97dc2038572d12f124bcc059f4fcc08d1dfde0e4dbe55b47d9f6b194800422bb",
+        "train_windows": 1257
+      },
+      "training_events": [
+        "USA",
+        "Bolivia",
+        "Ghana",
+        "India",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay"
+      ],
+      "validation_events": [
+        "Spain",
+        "Sri-Lanka"
+      ]
+    },
+    "Spain": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              147140,
+              3,
+              64
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              80,
+              38,
+              70
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9995007251373006,
+                "iou": 0.9990019485765885,
+                "precision": 0.9994565955712539,
+                "recall": 0.9995448586004742,
+                "support": 147207
+              },
+              {
+                "class_id": 1,
+                "dice": 0.0,
+                "iou": 0.0,
+                "precision": 0.0,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.43478260869565216,
+                "iou": 0.2777777777777778,
+                "precision": 0.5223880597014925,
+                "recall": 0.3723404255319149,
+                "support": 188
+              }
+            ],
+            "evaluated_pixels": 147395,
+            "macro_iou": 0.6383898631771832
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              147050,
+              0,
+              157
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              49,
+              0,
+              139
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9993000482491012,
+                "iou": 0.9986010756777313,
+                "precision": 0.9996668910053773,
+                "recall": 0.9989334746309618,
+                "support": 147207
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.5743801652892562,
+                "iou": 0.4028985507246377,
+                "precision": 0.46959459459459457,
+                "recall": 0.7393617021276596,
+                "support": 188
+              }
+            ],
+            "evaluated_pixels": 147395,
+            "macro_iou": 0.7007498132011845
+          }
+        }
+      },
+      "test_chips": [
+        "Spain_2472849",
+        "Spain_4915752",
+        "Spain_6860600",
+        "Spain_8104659"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 5,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.30780322777438857,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.340121328830719,
+              "validation": {
+                "iou": 0.3484054596028204,
+                "precision": 0.3853060056515363,
+                "recall": 0.7843879705818102,
+                "support": 27466
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.1291273848353514,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.24723264575004578,
+              "validation": {
+                "iou": 0.33817486407889746,
+                "precision": 0.37405380836669405,
+                "recall": 0.7790358989295857,
+                "support": 27466
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.3314223194748359,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3722727298736572,
+              "validation": {
+                "iou": 0.36008140718127635,
+                "precision": 0.39291127639324613,
+                "recall": 0.8116580499526688,
+                "support": 27466
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.16346678798908099,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.2850361764431,
+              "validation": {
+                "iou": 0.3581707544451413,
+                "precision": 0.40125707341156813,
+                "recall": 0.7693511978446079,
+                "support": 27466
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.2736608444135519,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.34944987297058105,
+              "validation": {
+                "iou": 0.3771723813997182,
+                "precision": 0.41937792564509263,
+                "recall": 0.7893759557270807,
+                "support": 27466
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.282033538624778,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3397204279899597,
+              "validation": {
+                "iou": 0.3763980474436927,
+                "precision": 0.41546459967860855,
+                "recall": 0.8001165076822253,
+                "support": 27466
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.34944987297058105,
+          "validation": {
+            "iou": 0.3771723813997182,
+            "precision": 0.41937792564509263,
+            "recall": 0.7893759557270807,
+            "support": 27466
+          },
+          "validation_precision_gate": false,
+          "validation_recall_gate": true
+        },
+        "sha256": "7218ee62c68363c508a39adaccee03e4a103c345aa66a302521ded941d313bde",
+        "train_windows": 1224
+      },
+      "training_events": [
+        "Bolivia",
+        "Ghana",
+        "India",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Somalia"
+      ],
+      "validation_events": [
+        "Sri-Lanka",
+        "USA"
+      ]
+    },
+    "Sri-Lanka": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              120767,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              205,
+              0,
+              18
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9991147806807088,
+                "iou": 0.998231127201792,
+                "precision": 0.9983053929835003,
+                "recall": 0.999925481883818,
+                "support": 120776
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.144,
+                "iou": 0.07758620689655173,
+                "precision": 0.6666666666666666,
+                "recall": 0.08071748878923767,
+                "support": 223
+              }
+            ],
+            "evaluated_pixels": 120999,
+            "macro_iou": 0.5379086670491718
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              118616,
+              0,
+              2160
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              200,
+              0,
+              23
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9901499215332732,
+                "iou": 0.9804919984129083,
+                "precision": 0.9983167250201993,
+                "recall": 0.9821156521163145,
+                "support": 120776
+              },
+              {
+                "class_id": 1,
+                "dice": null,
+                "iou": null,
+                "precision": null,
+                "recall": null,
+                "support": 0
+              },
+              {
+                "class_id": 2,
+                "dice": 0.019118869492934332,
+                "iou": 0.009651699538396978,
+                "precision": 0.010535959688502062,
+                "recall": 0.1031390134529148,
+                "support": 223
+              }
+            ],
+            "evaluated_pixels": 120999,
+            "macro_iou": 0.49507184897565265
+          }
+        }
+      },
+      "test_chips": [
+        "Sri-Lanka_236030",
+        "Sri-Lanka_236628",
+        "Sri-Lanka_249079",
+        "Sri-Lanka_849649"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.25839994239216535,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.23394529521465302,
+              "validation": {
+                "iou": 0.5423735059638606,
+                "precision": 0.7016319979659617,
+                "recall": 0.7049703820791621,
+                "support": 62631
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.5069981115144048,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.4107188582420349,
+              "validation": {
+                "iou": 0.6193601520430789,
+                "precision": 0.7500038357089157,
+                "recall": 0.7804920885823314,
+                "support": 62631
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.5150012748958835,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3603777587413788,
+              "validation": {
+                "iou": 0.6288836727997779,
+                "precision": 0.750003762510347,
+                "recall": 0.7956762625536875,
+                "support": 62631
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.5165346463997716,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.35568657517433167,
+              "validation": {
+                "iou": 0.653193774824511,
+                "precision": 0.7500107562350309,
+                "recall": 0.8349858696172822,
+                "support": 62631
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.48550344719112903,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3821580111980438,
+              "validation": {
+                "iou": 0.6360456719920571,
+                "precision": 0.6843581183611532,
+                "recall": 0.9000973958582811,
+                "support": 62631
+              },
+              "validation_precision_gate": false,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.5712872804268182,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.39166176319122314,
+              "validation": {
+                "iou": 0.6665332110707874,
+                "precision": 0.7771620461698315,
+                "recall": 0.8240168606600565,
+                "support": 62631
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.39166176319122314,
+          "validation": {
+            "iou": 0.6665332110707874,
+            "precision": 0.7771620461698315,
+            "recall": 0.8240168606600565,
+            "support": 62631
+          },
+          "validation_precision_gate": true,
+          "validation_recall_gate": true
+        },
+        "sha256": "2032badb7dbd88311d96abaac4e9b842146dd0221553341d998c48bc186246da",
+        "train_windows": 1242
+      },
+      "training_events": [
+        "Ghana",
+        "India",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Spain"
+      ],
+      "validation_events": [
+        "USA",
+        "Bolivia"
+      ]
+    },
+    "USA": {
+      "evaluation": {
+        "argmax": {
+          "confusion": [
+            [
+              122678,
+              24,
+              929
+            ],
+            [
+              0,
+              16955,
+              462
+            ],
+            [
+              1744,
+              1174,
+              3469
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.989127323596167,
+                "iou": 0.9784885343968096,
+                "precision": 0.985983186253235,
+                "recall": 0.9922915773551941,
+                "support": 123631
+              },
+              {
+                "class_id": 1,
+                "dice": 0.9533314590947427,
+                "iou": 0.9108246038141284,
+                "precision": 0.9340053985567124,
+                "recall": 0.9734741918814951,
+                "support": 17417
+              },
+              {
+                "class_id": 2,
+                "dice": 0.6168756112741175,
+                "iou": 0.4460015428130625,
+                "precision": 0.7137860082304527,
+                "recall": 0.5431344919367466,
+                "support": 6387
+              }
+            ],
+            "evaluated_pixels": 147435,
+            "macro_iou": 0.7784382270080002
+          }
+        },
+        "precision": {
+          "confusion": [
+            [
+              121895,
+              0,
+              1736
+            ],
+            [
+              0,
+              1378,
+              16039
+            ],
+            [
+              1218,
+              33,
+              5136
+            ]
+          ],
+          "metrics": {
+            "classes": [
+              {
+                "class_id": 0,
+                "dice": 0.9880280776837532,
+                "iou": 0.9763394180169644,
+                "precision": 0.9901066499882222,
+                "recall": 0.9859582143637113,
+                "support": 123631
+              },
+              {
+                "class_id": 1,
+                "dice": 0.14637773528786913,
+                "iou": 0.07896848137535817,
+                "precision": 0.9766123316796598,
+                "recall": 0.07911810300281334,
+                "support": 17417
+              },
+              {
+                "class_id": 2,
+                "dice": 0.3506041368011468,
+                "iou": 0.2125651850012416,
+                "precision": 0.22417179520754224,
+                "recall": 0.8041333959605449,
+                "support": 6387
+              }
+            ],
+            "evaluated_pixels": 147435,
+            "macro_iou": 0.42262436146452137
+          }
+        }
+      },
+      "test_chips": [
+        "USA_181503",
+        "USA_652955",
+        "USA_770353",
+        "USA_788696"
+      ],
+      "training": {
+        "checkpoint": "unet.pth",
+        "epoch": 6,
+        "history": [
+          {
+            "epoch": 1,
+            "flood_argmax_iou": 0.5197032697032697,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.3671848475933075,
+              "validation": {
+                "iou": 0.7016970062113583,
+                "precision": 0.7971449058079656,
+                "recall": 0.854233973071617,
+                "support": 57263
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 2,
+            "flood_argmax_iou": 0.614535448898555,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.32158076763153076,
+              "validation": {
+                "iou": 0.7188274214844156,
+                "precision": 0.8268882897027202,
+                "recall": 0.8461659361193091,
+                "support": 57263
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 3,
+            "flood_argmax_iou": 0.37580537485833165,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.34048497676849365,
+              "validation": {
+                "iou": 0.7073599494595745,
+                "precision": 0.7681008127656401,
+                "recall": 0.8994464139147442,
+                "support": 57263
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 4,
+            "flood_argmax_iou": 0.4500114425204058,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.38876068592071533,
+              "validation": {
+                "iou": 0.7158855246785566,
+                "precision": 0.7981821081167277,
+                "recall": 0.874107189633795,
+                "support": 57263
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 5,
+            "flood_argmax_iou": 0.6080599089014128,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.38849279284477234,
+              "validation": {
+                "iou": 0.7206610377426571,
+                "precision": 0.8059496715251885,
+                "recall": 0.8719592057698689,
+                "support": 57263
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          },
+          {
+            "epoch": 6,
+            "flood_argmax_iou": 0.5983839709927482,
+            "rule": {
+              "model": "reference",
+              "threshold": 0.36618050932884216,
+              "validation": {
+                "iou": 0.72228068910834,
+                "precision": 0.8054434673568799,
+                "recall": 0.874927963955783,
+                "support": 57263
+              },
+              "validation_precision_gate": true,
+              "validation_recall_gate": true
+            }
+          }
+        ],
+        "rule": {
+          "model": "reference",
+          "threshold": 0.36618050932884216,
+          "validation": {
+            "iou": 0.72228068910834,
+            "precision": 0.8054434673568799,
+            "recall": 0.874927963955783,
+            "support": 57263
+          },
+          "validation_precision_gate": true,
+          "validation_recall_gate": true
+        },
+        "sha256": "d4fed74f135c41d6baa30e9919c639992543248a39f77ba6f735d61c8322e7a1",
+        "train_windows": 1321
+      },
+      "training_events": [
+        "India",
+        "Mekong",
+        "Nigeria",
+        "Pakistan",
+        "Paraguay",
+        "Somalia",
+        "Spain",
+        "Sri-Lanka"
+      ],
+      "validation_events": [
+        "Bolivia",
+        "Ghana"
+      ]
+    }
+  },
+  "inputs_sha256": {
+    "calibration-subset.json": "d1016e7d287170ed5334e1abdf039a1272524f47aaa211eb88fd922ee6f6517f",
+    "confirmation-subset.json": "7461090080480720034615f126fb89266f54455ecd5e87b044ed8a4be72204ff",
+    "hybrid-subset.json": "3bf649b1ccdd0ca7d82b6a6445a35f4d52634abc1f646d7c1808142dcf6d47e3",
+    "phase3-cpu.json": "2aa8f58143ca093c1ed5114fd61ae6bf03314a90e3ef9ab45d6cabaadf23fcee",
+    "phase3-subset.json": "57b931a25e53be561b2e73f01f2e02c07d0414c204b755759a24247adc0646f1",
+    "precision-subset.json": "ea8c74cd0c5310100048e93a88eafbcc752db55c36e8c68933f38c541fd613b4",
+    "sampling-subset.json": "e7b38c6f1af9982fa93967736c8fdb1e4a3caaf75b090219e02d8732771bdd83"
+  },
+  "inventory_sha256": "7ff864ec705fdb7c2e36f6a7f98f7cfc28065c656b509b6d30e59dc048b29698",
+  "pooled": {
+    "argmax": {
+      "confusion": [
+        [
+          1257562,
+          3085,
+          14337
+        ],
+        [
+          1912,
+          20458,
+          1582
+        ],
+        [
+          18139,
+          36268,
+          48871
+        ]
+      ],
+      "metrics": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9853196568044231,
+            "iou": 0.9710641025146038,
+            "precision": 0.9843058891855359,
+            "recall": 0.986335514798617,
+            "support": 1274984
+          },
+          {
+            "class_id": 1,
+            "dice": 0.4884734309898165,
+            "iou": 0.3231656267277466,
+            "precision": 0.3420441055993045,
+            "recall": 0.854124916499666,
+            "support": 23952
+          },
+          {
+            "class_id": 2,
+            "dice": 0.5815622248137658,
+            "iou": 0.4100019295787646,
+            "precision": 0.7542985028553789,
+            "recall": 0.4731985514824067,
+            "support": 103278
+          }
+        ],
+        "evaluated_pixels": 1402214,
+        "macro_iou": 0.5680772196070384
+      }
+    },
+    "precision": {
+      "confusion": [
+        [
+          1242363,
+          39,
+          32582
+        ],
+        [
+          1168,
+          1389,
+          21395
+        ],
+        [
+          10402,
+          675,
+          92201
+        ]
+      ],
+      "metrics": {
+        "classes": [
+          {
+            "class_id": 0,
+            "dice": 0.9825257214847304,
+            "iou": 0.9656516555076584,
+            "precision": 0.9907730317329554,
+            "recall": 0.9744145808888582,
+            "support": 1274984
+          },
+          {
+            "class_id": 1,
+            "dice": 0.10662061024755325,
+            "iou": 0.05631233276575043,
+            "precision": 0.6604850213980028,
+            "recall": 0.05799098196392786,
+            "support": 23952
+          },
+          {
+            "class_id": 2,
+            "dice": 0.7392165351805529,
+            "iou": 0.5863152205017329,
+            "precision": 0.6307447085060679,
+            "recall": 0.8927457929084607,
+            "support": 103278
+          }
+        ],
+        "evaluated_pixels": 1402214,
+        "macro_iou": 0.5360930695917139
+      }
+    }
+  },
+  "run_id": "retrain-20261205T044919Z-d785a647",
+  "seed": 71,
+  "source_sha256": "32d8b3394b096c1136623277c0314ab09dca55466a2b9d6099b85f6ea9b42d2e",
+  "threads": 3,
+  "torch": "2.7.1+cpu"
+}

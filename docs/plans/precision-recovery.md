@@ -1,0 +1,7 @@
+# Flood precision recovery
+
+Use the 44 chips selected by hash from the labeled v1.1 release before evaluation. Report the frozen Phase 3 decision rule, its validation-selected threshold and a validation-selected ensemble of frozen modality models. The working gate is pooled flood precision at least 75%, recall at least 65%, and flood IoU at least the matched frozen result. Scores use the same non-overlapping 64-pixel windows, labels and coverage masks.
+
+Train a CPU candidate with optical water and vegetation indices, complementary radar bands and local averages and texture. The prior five local subsets comprise the development pool. For each outer event, the next two events in sorted cyclic order are calibration events. Train on the other eight events using deterministic chip-level sampling and include scarce permanent-water training pixels. Fit thresholds and any mask fusion rule on calibration events. Evaluate on the fixed fresh-chip selection and preserve per-event confusion counts. This is a benchmark for comparing models under matched event holdout. Any later model choices informed by these results require independent confirmation.
+
+For Phase 4, run the same training procedure on co-registered areas with a same-day RTC image and two or more independently dated earlier RTC acquisitions. Compare matched optical/RTC inputs with and without earlier information. Keep chronology and source raster provenance, evaluate the same pixels for both models, and retain the comparison even when history is unhelpful.

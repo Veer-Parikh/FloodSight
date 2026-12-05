@@ -1,0 +1,77 @@
+{
+  "artifact": "Spain_5923267-pre-episode.tif",
+  "artifact_sha256": "f41a24391836ba63083d2d7b40a96fb3597ab55b698bf13d3821c8e10c7e2f03",
+  "chip_id": "Spain_5923267",
+  "chronology": {
+    "conservative_pre_episode_cutoff_utc": "2019-09-09T00:00:00Z",
+    "event": "Spain",
+    "rationale": "Use the start of 9 September UTC as a conservative boundary before the documented DANA episode, independent of the 17 September dataset acquisition.",
+    "region": "Lower Segura basin and Vega Baja, Alicante",
+    "source": "https://www.aemet.es/es/noticias/2019/09/temporal_sin_precedentes_en_la_vega_baja_del_segura",
+    "source_detail": "https://aemetblog.es/2019/09/26/analisis-meteorologico-y-climatico-temporal-de-precipitaciones-torrenciales-septiembre-de-2019-en-la-comunidad-valenciana/"
+  },
+  "event": "Spain",
+  "input_sha256": {
+    "inventory.json": "6440482a3f5ca62170a1e617e7ff9fb6610ed65549f8d6840edb569fcfec0a50",
+    "phase4-catalog.json": "0c270d000ac74ba803b84a91c66d0beae3fc18d9e4a696cb16b73b1b3f508ec9",
+    "phase4-spain-chronology.json": "2208283648603af5f99b41e746db01fe2839a16e1bafe62d11bd8c750ca72b2e"
+  },
+  "observations": [
+    {
+      "acquired": "2019-08-12T06:02:33.612892Z",
+      "id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+      "sources": {
+        "vh": {
+          "source_crs": "EPSG:32631",
+          "source_dtype": "float32",
+          "source_offset": 0.0,
+          "source_scale": 1.0
+        },
+        "vv": {
+          "source_crs": "EPSG:32631",
+          "source_dtype": "float32",
+          "source_offset": 0.0,
+          "source_scale": 1.0
+        }
+      }
+    },
+    {
+      "acquired": "2019-08-06T06:01:51.786590Z",
+      "id": "S1B_IW_GRDH_1SDV_20190806T060139_20190806T060204_017461_020D6F_rtc",
+      "sources": {
+        "vh": {
+          "source_crs": "EPSG:32631",
+          "source_dtype": "float32",
+          "source_offset": 0.0,
+          "source_scale": 1.0
+        },
+        "vv": {
+          "source_crs": "EPSG:32631",
+          "source_dtype": "float32",
+          "source_offset": 0.0,
+          "source_scale": 1.0
+        }
+      }
+    },
+    {
+      "acquired": "2019-07-31T06:02:32.533841Z",
+      "id": "S1A_IW_GRDH_1SDV_20190731T060220_20190731T060245_028357_03344B_rtc",
+      "sources": {
+        "vh": {
+          "source_crs": "EPSG:32631",
+          "source_dtype": "float32",
+          "source_offset": 0.0,
+          "source_scale": 1.0
+        },
+        "vv": {
+          "source_crs": "EPSG:32631",
+          "source_dtype": "float32",
+          "source_offset": 0.0,
+          "source_scale": 1.0
+        }
+      }
+    }
+  ],
+  "pixels": 262144,
+  "repeated_valid_pixels": 262144
+}

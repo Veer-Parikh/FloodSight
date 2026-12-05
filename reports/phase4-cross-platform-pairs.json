@@ -1,0 +1,5110 @@
+{
+  "allow_cross_platform_history": true,
+  "bands": [
+    "current_VV_dB",
+    "current_VH_dB",
+    "earlier_VV_dB",
+    "earlier_VH_dB",
+    "VV_change_dB",
+    "VH_change_dB",
+    "earlier_valid_days"
+  ],
+  "chips": {
+    "Ghana_103272": {
+      "artifact": "Ghana_103272.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181808_20180918T181833_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:20.576814Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181849_20180726T181914_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:01.983672+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181848_20180714T181913_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:01.269401+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181847_20180702T181912_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:00.435415+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "13af6c01233d0aba9fae9613a68a167f36ae127239ce9724959990844df17573"
+    },
+    "Ghana_11745": {
+      "artifact": "Ghana_11745.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181833_20180918T181908_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:50.956113Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181914_20180726T181939_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:26.983565+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181913_20180714T181938_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:26.269183+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181912_20180702T181937_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:25.435239+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "0a7ff15887825f628400c4fcae73223850a09c67ca3a3fd534c643a2a69cfae8"
+    },
+    "Ghana_146222": {
+      "artifact": "Ghana_146222.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181808_20180918T181833_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:20.576814Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181849_20180726T181914_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:01.983672+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181848_20180714T181913_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:01.269401+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181847_20180702T181912_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:00.435415+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "8802808587f32f7762c20b2c3f8511f5fac87dde7d036c5b81724acdaffc7577"
+    },
+    "Ghana_147015": {
+      "artifact": "Ghana_147015.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181833_20180918T181908_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:50.956113Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181914_20180726T181939_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:26.983565+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181913_20180714T181938_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:26.269183+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181912_20180702T181937_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:25.435239+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "2c3d4b1772ef6e78a86f0d7c16ace15a9acce1073782f6c27d38796bf4e52b9a"
+    },
+    "Ghana_24858": {
+      "artifact": "Ghana_24858.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181833_20180918T181908_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:50.956113Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181914_20180726T181939_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:26.983565+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181913_20180714T181938_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:26.269183+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181912_20180702T181937_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:25.435239+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "61d4738cf0d1c7dc12a1e9d7556852d31a31d2ac7518312b87e69671625c8ae1"
+    },
+    "Ghana_45911": {
+      "artifact": "Ghana_45911.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181808_20180918T181833_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:20.576814Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181849_20180726T181914_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:01.983672+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181848_20180714T181913_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:01.269401+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181847_20180702T181912_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:00.435415+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "192492d191098bf126e7b4445e74a4f262fa724d1b822d7402659addfcb0cdfd"
+    },
+    "Ghana_61925": {
+      "artifact": "Ghana_61925.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180918T181833_20180918T181908_012773_017943_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32630",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-18T18:18:50.956113Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180726T181914_20180726T181939_022969_027E1B_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-26T18:19:26.983565+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180714T181913_20180714T181938_022794_027893_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-14T18:19:26.269183+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180702T181912_20180702T181937_022619_027358_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32630",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-02T18:19:25.435239+00:00"
+        }
+      ],
+      "event": "Ghana",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 147,
+      "sha256": "f9f3433c64865b73126d04035eb8818ecf5631dbb350007e6af4c80ffebafc40"
+    },
+    "India_1072277": {
+      "artifact": "India_1072277.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20160812T234651_20160812T234716_012574_013B43_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2016-08-12T23:47:03.836053Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160414T234644_20160414T234709_010824_010310_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-04-14T23:46:57.476479+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160321T234644_20160321T234709_010474_00F8C5_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-03-21T23:46:56.587245+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160202T234643_20160202T234708_009774_00E4AD_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-02-02T23:46:56.426604+00:00"
+        }
+      ],
+      "event": "India",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 77,
+      "reused": true,
+      "sha256": "0210e049c82b35af9b74c23b9342d6e2c4b1c33a7381e0d1bf8b5aaa62fe1207"
+    },
+    "India_285297": {
+      "artifact": "India_285297.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20160812T234651_20160812T234716_012574_013B43_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2016-08-12T23:47:03.836053Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160414T234644_20160414T234709_010824_010310_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-04-14T23:46:57.476479+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160321T234644_20160321T234709_010474_00F8C5_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-03-21T23:46:56.587245+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160202T234643_20160202T234708_009774_00E4AD_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-02-02T23:46:56.426604+00:00"
+        }
+      ],
+      "event": "India",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 77,
+      "reused": true,
+      "sha256": "5f13a69417a52388e0600c48e9d91eb82ad86cc5b79f4cf4089d43e67300b537"
+    },
+    "India_324254": {
+      "artifact": "India_324254.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20160812T234651_20160812T234716_012574_013B43_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2016-08-12T23:47:03.836053Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160414T234644_20160414T234709_010824_010310_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-04-14T23:46:57.476479+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160321T234644_20160321T234709_010474_00F8C5_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-03-21T23:46:56.587245+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160202T234643_20160202T234708_009774_00E4AD_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-02-02T23:46:56.426604+00:00"
+        }
+      ],
+      "event": "India",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 77,
+      "reused": true,
+      "sha256": "544092f8454ccdb282c546867d15855a8f9df1be7ac0ccb35d00cc7d32a4aef3"
+    },
+    "India_747970": {
+      "artifact": "India_747970.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20160812T234651_20160812T234716_012574_013B43_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2016-08-12T23:47:03.836053Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160414T234644_20160414T234709_010824_010310_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-04-14T23:46:57.476479+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160321T234644_20160321T234709_010474_00F8C5_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-03-21T23:46:56.587245+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160202T234643_20160202T234708_009774_00E4AD_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-02-02T23:46:56.426604+00:00"
+        }
+      ],
+      "event": "India",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 77,
+      "reused": true,
+      "sha256": "8de4e7233edd11819a96feced7434d8c1502425be36817b55edb8731a6a90ad7"
+    },
+    "India_80221": {
+      "event": "India",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "India_869358": {
+      "artifact": "India_869358.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20160812T234651_20160812T234716_012574_013B43_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2016-08-12T23:47:03.836053Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160414T234644_20160414T234709_010824_010310_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-04-14T23:46:57.476479+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160321T234644_20160321T234709_010474_00F8C5_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-03-21T23:46:56.587245+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160202T234643_20160202T234708_009774_00E4AD_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-02-02T23:46:56.426604+00:00"
+        }
+      ],
+      "event": "India",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 77,
+      "reused": true,
+      "sha256": "a11067ed8c4ec9b87b5672abeedaba86135e61a565e93823f21ea19475f10aaa"
+    },
+    "India_979278": {
+      "artifact": "India_979278.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20160812T234651_20160812T234716_012574_013B43_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32646",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2016-08-12T23:47:03.836053Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160414T234644_20160414T234709_010824_010310_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-04-14T23:46:57.476479+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160321T234644_20160321T234709_010474_00F8C5_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-03-21T23:46:56.587245+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20160202T234643_20160202T234708_009774_00E4AD_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32646",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2016-02-02T23:46:56.426604+00:00"
+        }
+      ],
+      "event": "India",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 77,
+      "reused": true,
+      "sha256": "e0ff6b4770209efb30183f479210b4ddc04def6b26e0c38444496bb8de2275f4"
+    },
+    "Mekong_1248200": {
+      "artifact": "Mekong_1248200.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180805T111057_20180805T111127_012127_016547_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-08-05T11:11:12.496243Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180519T111142_20180519T111207_021973_025F81_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-19T11:11:55.036741+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180507T111141_20180507T111206_021798_0259ED_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-07T11:11:54.376229+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180425T111141_20180425T111206_021623_025460_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-04-25T11:11:53.849165+00:00"
+        }
+      ],
+      "event": "Mekong",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 26,
+      "sha256": "a6d0ad76fbfdf28b67fa1b834fcc460967eeeae1214cac76ae1b53bb4ce4aaf9"
+    },
+    "Mekong_1395593": {
+      "artifact": "Mekong_1395593.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180805T111057_20180805T111127_012127_016547_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-08-05T11:11:12.496243Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180519T111142_20180519T111207_021973_025F81_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-19T11:11:55.036741+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180507T111141_20180507T111206_021798_0259ED_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-07T11:11:54.376229+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180425T111141_20180425T111206_021623_025460_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-04-25T11:11:53.849165+00:00"
+        }
+      ],
+      "event": "Mekong",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 26,
+      "sha256": "67ec12406923f656495001fe289032078a77a3d25eac70f070f176c38185ad6f"
+    },
+    "Mekong_213094": {
+      "event": "Mekong",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Mekong_221789": {
+      "artifact": "Mekong_221789.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180805T111127_20180805T111152_012127_016547_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-08-05T11:11:39.508483Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180519T111207_20180519T111232_021973_025F81_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-19T11:12:20.036455+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180507T111206_20180507T111231_021798_0259ED_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-07T11:12:19.375952+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180425T111206_20180425T111231_021623_025460_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-04-25T11:12:18.848856+00:00"
+        }
+      ],
+      "event": "Mekong",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 26,
+      "sha256": "5061f048105a55e4b1ba58ac57f378d911f14d8145a2589b79c9700f2bb34bbd"
+    },
+    "Mekong_52610": {
+      "artifact": "Mekong_52610.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180805T111057_20180805T111127_012127_016547_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-08-05T11:11:12.496243Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180519T111142_20180519T111207_021973_025F81_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-19T11:11:55.036741+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180507T111141_20180507T111206_021798_0259ED_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-07T11:11:54.376229+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180425T111141_20180425T111206_021623_025460_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-04-25T11:11:53.849165+00:00"
+        }
+      ],
+      "event": "Mekong",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 26,
+      "sha256": "ba76c3619a1ec2923246e4e4fc808576e83bc3b278a83cef8bbccde10897e1d1"
+    },
+    "Mekong_596495": {
+      "event": "Mekong",
+      "partition": "development",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Mekong_774566": {
+      "artifact": "Mekong_774566.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180805T111127_20180805T111152_012127_016547_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32648",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-08-05T11:11:39.508483Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180519T111142_20180519T111207_021973_025F81_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-19T11:11:55.036741+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180507T111141_20180507T111206_021798_0259ED_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-05-07T11:11:54.376229+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180425T111141_20180425T111206_021623_025460_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32648",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-04-25T11:11:53.849165+00:00"
+        }
+      ],
+      "event": "Mekong",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 26,
+      "sha256": "423d3e8130efe27a844dbda16a98d1ad6789625cbd5e3d9e6da005404c17282d"
+    },
+    "Nigeria_143329": {
+      "artifact": "Nigeria_143329.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20180921T175422_20180921T175447_023800_0298AE_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-21T17:54:35.254151Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180711T175418_20180711T175443_022750_02773C_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-11T17:54:31.462131+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180617T175417_20180617T175442_022400_026CF1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-17T17:54:30.218454+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180605T175416_20180605T175441_022225_02678D_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-05T17:54:29.348060+00:00"
+        }
+      ],
+      "event": "Nigeria",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 103,
+      "reused": true,
+      "sha256": "933a24a006cfaecc349deb383f65c38a651b978ebc3eeeb2589c37a9ed6e523d"
+    },
+    "Nigeria_439488": {
+      "artifact": "Nigeria_439488.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20180921T175357_20180921T175422_023800_0298AE_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-21T17:54:10.254079Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180711T175353_20180711T175418_022750_02773C_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-11T17:54:06.461967+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180617T175352_20180617T175417_022400_026CF1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-17T17:54:05.218946+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180605T175351_20180605T175416_022225_02678D_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-05T17:54:04.348702+00:00"
+        }
+      ],
+      "event": "Nigeria",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 103,
+      "reused": true,
+      "sha256": "3c54cc22b8eaa77c2e43439d80136f033718d3d0e52d489d9459548fcc184f4a"
+    },
+    "Nigeria_529525": {
+      "artifact": "Nigeria_529525.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20180921T175357_20180921T175422_023800_0298AE_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-21T17:54:10.254079Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180711T175353_20180711T175418_022750_02773C_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-11T17:54:06.461967+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180617T175352_20180617T175417_022400_026CF1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-17T17:54:05.218946+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180605T175351_20180605T175416_022225_02678D_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-05T17:54:04.348702+00:00"
+        }
+      ],
+      "event": "Nigeria",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 103,
+      "reused": true,
+      "sha256": "824794040f798464a98de6c9fdf794e1800419b883e4d7bca2acd0319e3b93ff"
+    },
+    "Nigeria_600295": {
+      "artifact": "Nigeria_600295.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20180921T175357_20180921T175422_023800_0298AE_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-21T17:54:10.254079Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180711T175353_20180711T175418_022750_02773C_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-11T17:54:06.461967+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180617T175352_20180617T175417_022400_026CF1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-17T17:54:05.218946+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180605T175351_20180605T175416_022225_02678D_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-05T17:54:04.348702+00:00"
+        }
+      ],
+      "event": "Nigeria",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 103,
+      "reused": true,
+      "sha256": "cacfe324b73662c94930b247707191a7cb6854d3d181182cd99a797d6f51364c"
+    },
+    "Nigeria_81933": {
+      "artifact": "Nigeria_81933.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20180921T175357_20180921T175422_023800_0298AE_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-21T17:54:10.254079Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180711T175353_20180711T175418_022750_02773C_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-11T17:54:06.461967+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180617T175352_20180617T175417_022400_026CF1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-17T17:54:05.218946+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180605T175351_20180605T175416_022225_02678D_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-05T17:54:04.348702+00:00"
+        }
+      ],
+      "event": "Nigeria",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 103,
+      "reused": true,
+      "sha256": "84049e0d73228948b2ffd7ab1b66461cd41a6db0c58e36008c94e0e3d2850f9c"
+    },
+    "Nigeria_952958": {
+      "artifact": "Nigeria_952958.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20180921T175357_20180921T175422_023800_0298AE_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-09-21T17:54:10.254079Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180711T175353_20180711T175418_022750_02773C_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-07-11T17:54:06.461967+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180617T175352_20180617T175417_022400_026CF1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-17T17:54:05.218946+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20180605T175351_20180605T175416_022225_02678D_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-06-05T17:54:04.348702+00:00"
+        }
+      ],
+      "event": "Nigeria",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 103,
+      "reused": true,
+      "sha256": "d9a0f095264c68e5557fd376938a3e7d98e6abc476bea5d94aa5c1ed50ffccb2"
+    },
+    "Pakistan_132143": {
+      "artifact": "Pakistan_132143.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011544_20170628T011609_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:15:56.914124Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011543_20170616T011608_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:15:56.142829+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011542_20170523T011607_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:15:54.657510+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011541_20170511T011606_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:15:54.136138+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "3127032c36ab142f3ba40208ccc94eb90366b344dff25216d4651b4db9a3c9d4"
+    },
+    "Pakistan_667363": {
+      "artifact": "Pakistan_667363.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011519_20170628T011544_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:15:31.914114Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011518_20170616T011543_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:15:31.142837+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011517_20170523T011542_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:15:29.657548+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011516_20170511T011541_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:15:29.136080+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "7df348fa00598312e29f58f0e0e8f3c3ec61db66ecf56746182024d6f8c3b654"
+    },
+    "Pakistan_712873": {
+      "artifact": "Pakistan_712873.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011609_20170628T011634_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:16:21.914142Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011608_20170616T011633_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:16:21.142831+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011607_20170523T011632_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:16:19.657487+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011606_20170511T011631_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:16:19.136199+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "f6ca45d5101dd550ff318410ee6c867936369b70d7f7465dd43d70f6a1c4cbe9"
+    },
+    "Pakistan_740461": {
+      "artifact": "Pakistan_740461.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011544_20170628T011609_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:15:56.914124Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011543_20170616T011608_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:15:56.142829+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011542_20170523T011607_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:15:54.657510+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011541_20170511T011606_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:15:54.136138+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "957f59c93fdff5d847cfccd06f99540b2dde61406690c496bb07e94408385f06"
+    },
+    "Pakistan_760290": {
+      "artifact": "Pakistan_760290.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011519_20170628T011544_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:15:31.914114Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011518_20170616T011543_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:15:31.142837+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011517_20170523T011542_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:15:29.657548+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011516_20170511T011541_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:15:29.136080+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "d3881e336fe1d037e9052c5f999916b3a07fa210c1ce0975eaa5d6485fb6c58e"
+    },
+    "Pakistan_909806": {
+      "artifact": "Pakistan_909806.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011609_20170628T011634_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:16:21.914142Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011608_20170616T011633_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:16:21.142831+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011607_20170523T011632_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:16:19.657487+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011606_20170511T011631_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:16:19.136199+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "eb53eb5987ef8ee8ccd744ce636fab52e49460b8f0634bd93e5f2baea4e322ab"
+    },
+    "Pakistan_9684": {
+      "artifact": "Pakistan_9684.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20170628T011634_20170628T011659_017227_01CBD9_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32642",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-06-28T01:16:46.914140Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170616T011633_20170616T011658_017052_01C689_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-06-16T01:16:46.144309+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170523T011632_20170523T011657_016702_01BBBA_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-23T01:16:44.657440+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170511T011631_20170511T011656_016527_01B650_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32642",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-11T01:16:44.136255+00:00"
+        }
+      ],
+      "event": "Pakistan",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 5,
+      "reused": true,
+      "sha256": "1f3856b974244130336d0ec9e88b8b3a580994063c54eeea5695fb685f3d7d8f"
+    },
+    "Paraguay_12870": {
+      "event": "Paraguay",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Paraguay_148318": {
+      "event": "Paraguay",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Paraguay_36015": {
+      "event": "Paraguay",
+      "partition": "development",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Paraguay_482517": {
+      "event": "Paraguay",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Paraguay_62897": {
+      "event": "Paraguay",
+      "partition": "development",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Paraguay_683296": {
+      "event": "Paraguay",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Paraguay_721886": {
+      "event": "Paraguay",
+      "partition": "development",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "Somalia_230192": {
+      "artifact": "Somalia_230192.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151511_20180507T151540_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:15:25.843349Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151509_20180320T151538_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:15:23.970472+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151509_20180308T151538_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:15:23.881049+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151509_20180224T151538_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:15:23.859282+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "8acfca9533e7a56d484dc5dac7f1a36c4750547daa87c4775d46ebf0f8a8578f"
+    },
+    "Somalia_371421": {
+      "artifact": "Somalia_371421.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151540_20180507T151605_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:15:52.867611Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151538_20180320T151603_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:15:50.973306+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151538_20180308T151603_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:15:50.882398+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151538_20180224T151603_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:15:50.864362+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "c25beba4c1e084be67d6754d79aa74f11586111805510944a8695627421a9f60"
+    },
+    "Somalia_93023": {
+      "artifact": "Somalia_93023.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151511_20180507T151540_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:15:25.843349Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151509_20180320T151538_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:15:23.970472+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151509_20180308T151538_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:15:23.881049+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151509_20180224T151538_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:15:23.859282+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "060edc09471572cb17bc57034c658317a39735f9a22185293512e8ea25401d04"
+    },
+    "Somalia_94102": {
+      "artifact": "Somalia_94102.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151540_20180507T151605_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:15:52.867611Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151538_20180320T151603_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:15:50.973306+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151538_20180308T151603_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:15:50.882398+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151538_20180224T151603_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:15:50.864362+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "6d5c2469f3759e1702d4998444d9e591bd03a6fc9074846ce345929b2412882d"
+    },
+    "Somalia_970508": {
+      "artifact": "Somalia_970508.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151540_20180507T151605_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:15:52.867611Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151538_20180320T151603_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:15:50.973306+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151538_20180308T151603_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:15:50.882398+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151538_20180224T151603_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:15:50.864362+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "f1796535ad432b5511e5d29c4fca04eb25025e1f8ff5b20f08491432608990dc"
+    },
+    "Somalia_989553": {
+      "artifact": "Somalia_989553.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151605_20180507T151630_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:16:17.867380Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151603_20180320T151628_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:16:15.973228+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151603_20180308T151628_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:16:15.882322+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151603_20180224T151628_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:16:15.864296+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "f9cb4422ec900bd2a11472c3b862a763ec3b26b2b3cf2aad82108b0e07782700"
+    },
+    "Somalia_992457": {
+      "artifact": "Somalia_992457.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20180507T151511_20180507T151540_010817_013C63_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32638",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2018-05-07T15:15:25.843349Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180320T151509_20180320T151538_010117_0125D7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-20T15:15:23.970472+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180308T151509_20180308T151538_009942_012022_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-03-08T15:15:23.881049+00:00"
+        },
+        {
+          "item_id": "S1B_IW_GRDH_1SDV_20180224T151509_20180224T151538_009767_011A45_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32638",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-02-24T15:15:23.859282+00:00"
+        }
+      ],
+      "event": "Somalia",
+      "history_platform": "SENTINEL-1B",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 116,
+      "reused": true,
+      "sha256": "901026e89c8a9f2fcc068c2cfc71cc1a8016e1df2eb8b6e0d52728b351ca9e17"
+    },
+    "Spain_2523247": {
+      "artifact": "Spain_2523247.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "289f2e43a4e00753efa23feef1dc687cd3052eccc7fd344bdbef2e8b6b5f0ffd"
+    },
+    "Spain_3285448": {
+      "artifact": "Spain_3285448.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "2e36be883f47b6091a4ccb25847699e3c81210c6267ec3fd6000def9f44ee857"
+    },
+    "Spain_5923267": {
+      "artifact": "Spain_5923267.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "65ebc64a948b16feb0fa3923de18b89574ccd705d351af3fb126398268b4e8e1"
+    },
+    "Spain_7604243": {
+      "artifact": "Spain_7604243.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "d6b4390d2d2f0c572e041c0f6b3d6070490a4f06648b28a5405d05f006064c53"
+    },
+    "Spain_7786924": {
+      "artifact": "Spain_7786924.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "f920580881881898beae97eb3f4f950d2d0c13ac29dde7c99139e9c48d993b02"
+    },
+    "Spain_7856615": {
+      "artifact": "Spain_7856615.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "2e0132f77fa893e3d9615c9c7472a21a3fc20ceedebfc27c4735c7bc2518619a"
+    },
+    "Spain_8154154": {
+      "artifact": "Spain_8154154.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190917T060222_20190917T060247_029057_034C21_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32631",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-09-17T06:02:34.766304Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190905T060221_20190905T060246_028882_034607_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-09-05T06:02:34.277525+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190824T060220_20190824T060245_028707_033FEC_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-24T06:02:33.445626+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190812T060221_20190812T060246_028532_0339E1_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32631",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-08-12T06:02:33.612892+00:00"
+        }
+      ],
+      "event": "Spain",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 110,
+      "reused": true,
+      "sha256": "c6c4b0e4bfbab25a7349c03d426c5c2cdb351c777a35c3ea1fb8cc327ee00e07"
+    },
+    "Sri-Lanka_152185": {
+      "artifact": "Sri-Lanka_152185.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002405_20170530T002430_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:18.073780Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002446_20170512T002511_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:24:59.329759+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002445_20170418T002510_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:24:58.151374+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002445_20170406T002510_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:24:57.519343+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "800ae36d4d14ee318565750a990a712529a11fc51f3bfa2493d0565f0becf227"
+    },
+    "Sri-Lanka_233609": {
+      "artifact": "Sri-Lanka_233609.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002405_20170530T002430_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:18.073780Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002446_20170512T002511_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:24:59.329759+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002445_20170418T002510_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:24:58.151374+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002445_20170406T002510_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:24:57.519343+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "b0d6ccbc9465d5e37e22f496257b74e506c3df27ec5cdd04248b50216556dece"
+    },
+    "Sri-Lanka_52223": {
+      "artifact": "Sri-Lanka_52223.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002405_20170530T002430_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:18.073780Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002446_20170512T002511_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:24:59.329759+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002445_20170418T002510_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:24:58.151374+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002445_20170406T002510_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:24:57.519343+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "6f313f98c9b818bdcc4f87e95c5f4b7dd84c4862aa7c427b1058c8c7c0dfb051"
+    },
+    "Sri-Lanka_55568": {
+      "artifact": "Sri-Lanka_55568.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002430_20170530T002501_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:46.045691Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002511_20170512T002537_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:25:24.547368+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002510_20170418T002536_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:25:23.368914+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002510_20170406T002535_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:25:22.744300+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "900579e15f1b4fcd2b34c246a98f662ddc8c736b892fe4940ed25d71d396b99f"
+    },
+    "Sri-Lanka_653336": {
+      "artifact": "Sri-Lanka_653336.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002405_20170530T002430_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:18.073780Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002446_20170512T002511_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:24:59.329759+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002445_20170418T002510_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:24:58.151374+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002445_20170406T002510_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:24:57.519343+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "f1b9c85da7919a2d62945e862e117348aa1bc0d511cd89ffbf9a2a7652575eb1"
+    },
+    "Sri-Lanka_883641": {
+      "artifact": "Sri-Lanka_883641.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002405_20170530T002430_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:18.073780Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002446_20170512T002511_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:24:59.329759+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002445_20170418T002510_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:24:58.151374+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002445_20170406T002510_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:24:57.519343+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "b2a7758a5c42e5e103b931bb21cb150b21663099052c4469657dc6f918c9ea9d"
+    },
+    "Sri-Lanka_92824": {
+      "artifact": "Sri-Lanka_92824.tif",
+      "current": {
+        "item_id": "S1B_IW_GRDH_1SDV_20170530T002430_20170530T002501_005820_00A340_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32644",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2017-05-30T00:24:46.045691Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170512T002511_20170512T002537_016541_01B6BF_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-05-12T00:25:24.547368+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170418T002510_20170418T002536_016191_01AC26_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-18T00:25:23.368914+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20170406T002510_20170406T002535_016016_01A6C7_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32644",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2017-04-06T00:25:22.744300+00:00"
+        }
+      ],
+      "event": "Sri-Lanka",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "descending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1B",
+      "relative_orbit": 19,
+      "sha256": "5688a184df21aa2f333af5d2e6e0bb7c74ca065701026b4e23e54e78a9338cc0"
+    },
+    "USA_1068362": {
+      "artifact": "USA_1068362.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190522T002101_20190522T002126_027333_031530_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-05-22T00:21:13.903560Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190122T002059_20190122T002124_025583_02D6D0_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-22T00:21:12.225115+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190110T002059_20190110T002124_025408_02D072_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-10T00:21:12.417700+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20181229T002100_20181229T002125_025233_02CA25_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-12-29T00:21:13.083457+00:00"
+        }
+      ],
+      "event": "USA",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 136,
+      "reused": true,
+      "sha256": "b8bfcf3e7b9250ebf699f909dd191b106919ae9d17a6879a1fa3dc2d8fdab8cf"
+    },
+    "USA_11422": {
+      "artifact": "USA_11422.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190522T002101_20190522T002126_027333_031530_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-05-22T00:21:13.903560Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190122T002059_20190122T002124_025583_02D6D0_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-22T00:21:12.225115+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190110T002059_20190110T002124_025408_02D072_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-10T00:21:12.417700+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20181229T002100_20181229T002125_025233_02CA25_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-12-29T00:21:13.083457+00:00"
+        }
+      ],
+      "event": "USA",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 136,
+      "reused": true,
+      "sha256": "715670b95b7dd78b51ddb9390f095f484c37b97d8c15a1e238ce715154787796"
+    },
+    "USA_181263": {
+      "event": "USA",
+      "partition": "test",
+      "reason": "missing comparable observed scene or earlier history with at least 80% paired coverage"
+    },
+    "USA_260929": {
+      "artifact": "USA_260929.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190522T002101_20190522T002126_027333_031530_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-05-22T00:21:13.903560Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190122T002059_20190122T002124_025583_02D6D0_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-22T00:21:12.225115+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190110T002059_20190110T002124_025408_02D072_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-10T00:21:12.417700+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20181229T002100_20181229T002125_025233_02CA25_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-12-29T00:21:13.083457+00:00"
+        }
+      ],
+      "event": "USA",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 136,
+      "reused": true,
+      "sha256": "9a8677e4bafd6160c9cee29a577968d48b88bc958dd6bff27acdb48d30c3318b"
+    },
+    "USA_66026": {
+      "artifact": "USA_66026.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190522T002126_20190522T002151_027333_031530_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-05-22T00:21:38.903555Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190122T002124_20190122T002149_025583_02D6D0_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-22T00:21:37.224481+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190110T002124_20190110T002149_025408_02D072_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-10T00:21:37.417833+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20181229T002125_20181229T002150_025233_02CA25_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-12-29T00:21:38.082898+00:00"
+        }
+      ],
+      "event": "USA",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 136,
+      "reused": true,
+      "sha256": "de1cc13f42d83ad4d38448eae6f03be7352dfc7bca04a64190572e030fe20ad3"
+    },
+    "USA_86502": {
+      "artifact": "USA_86502.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190522T002101_20190522T002126_027333_031530_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-05-22T00:21:13.903560Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190122T002059_20190122T002124_025583_02D6D0_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-22T00:21:12.225115+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190110T002059_20190110T002124_025408_02D072_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-10T00:21:12.417700+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20181229T002100_20181229T002125_025233_02CA25_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-12-29T00:21:13.083457+00:00"
+        }
+      ],
+      "event": "USA",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "test",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 136,
+      "reused": true,
+      "sha256": "1f8a253e2df71e3f745dc462aa4ac7b584b39be08b653d4dbb288bb63a5907c0"
+    },
+    "USA_994009": {
+      "artifact": "USA_994009.tif",
+      "current": {
+        "item_id": "S1A_IW_GRDH_1SDV_20190522T002101_20190522T002126_027333_031530_rtc",
+        "source_bands": {
+          "vh": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          },
+          "vv": {
+            "source_crs": "EPSG:32614",
+            "source_dtype": "float32",
+            "source_offset": 0.0,
+            "source_scale": 1.0
+          }
+        },
+        "utc": "2019-05-22T00:21:13.903560Z"
+      },
+      "earlier": [
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190122T002059_20190122T002124_025583_02D6D0_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-22T00:21:12.225115+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20190110T002059_20190110T002124_025408_02D072_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2019-01-10T00:21:12.417700+00:00"
+        },
+        {
+          "item_id": "S1A_IW_GRDH_1SDV_20181229T002100_20181229T002125_025233_02CA25_rtc",
+          "source_bands": {
+            "vh": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            },
+            "vv": {
+              "source_crs": "EPSG:32614",
+              "source_dtype": "float32",
+              "source_offset": 0.0,
+              "source_scale": 1.0
+            }
+          },
+          "utc": "2018-12-29T00:21:13.083457+00:00"
+        }
+      ],
+      "event": "USA",
+      "history_platform": "SENTINEL-1A",
+      "orbit_state": "ascending",
+      "paired_fraction": 1.0,
+      "partition": "development",
+      "platform": "SENTINEL-1A",
+      "relative_orbit": 136,
+      "reused": true,
+      "sha256": "87c4e4b89b15f3b08886775fbc9f30e8b4886e3c95172ca5ff9fdcedbb7d08fe"
+    }
+  },
+  "chronologies": {
+    "Ghana": {
+      "cutoff_utc": "2018-08-01T00:00:00Z",
+      "rationale": "Start of August precedes the documented early-August rains and subsequent flood response.",
+      "region": "Northern Ghana and the White Volta basin",
+      "source": "https://adore.ifrc.org/Download.aspx?FileId=245411#page=1"
+    },
+    "India": {
+      "cutoff_utc": "2016-04-24T00:00:00Z",
+      "rationale": "The first dated 2016 flood in the atlas precedes the July flood wave.",
+      "region": "Assam, including Kaziranga",
+      "source": "https://www.nrsc.gov.in/sites/default/files/pdf/DMSP/Flood_Hazard_Zonation_Atlas_of_Assam_using_multi_sensor_satellite_data1998_2023.pdf#page=49"
+    },
+    "Mekong": {
+      "cutoff_utc": "2018-06-01T00:00:00Z",
+      "rationale": "Start of June precedes the documented July flood episode and July 31 peak at Stung Treng.",
+      "region": "Northern Cambodia, Mekong basin",
+      "source": "https://www.mrcmekong.org/wp-content/uploads/2024/08/Annual-Mekong-Hydrology-Flood-and-Drought-Report-2018.pdf#page=95"
+    },
+    "Nigeria": {
+      "cutoff_utc": "2018-07-13T00:00:00Z",
+      "rationale": "Start of the day of the documented July extreme rainfall and flash flood.",
+      "region": "Niger State",
+      "source": "https://adore.ifrc.org/Download.aspx?FileId=215893#page=2"
+    },
+    "Pakistan": {
+      "cutoff_utc": "2017-06-20T00:00:00Z",
+      "rationale": "Precedes the documented June 21 precipitation peak and the later June 27\u201329 spell.",
+      "region": "Punjab and the Indus near Chashma",
+      "source": "https://ffd.gov.pk/flood-reports/11/download#page=13"
+    },
+    "Paraguay": {
+      "cutoff_utc": "2018-09-01T00:00:00Z",
+      "rationale": "Precedes the October high-water period documented in the official incident report.",
+      "region": "Eastern Paraguay and the San Pedro region",
+      "source": "https://dgvs.mspbs.gov.py/files/boletines_inundaciones/SE43_2018_Boletin_Inundaciones.pdf"
+    },
+    "Somalia": {
+      "cutoff_utc": "2018-04-01T00:00:00Z",
+      "rationale": "Start of April precedes the documented April and May Gu-season flooding.",
+      "region": "Belet Weyne and the Shabelle River",
+      "source": "https://www.unicef.org/somalia/stories/halimos-story"
+    },
+    "Spain": {
+      "cutoff_utc": "2019-09-09T00:00:00Z",
+      "rationale": "Conservative boundary before the September DANA episode.",
+      "region": "Lower Segura, Alicante",
+      "source": "https://aemetblog.es/2019/09/26/analisis-meteorologico-y-climatico-temporal-de-precipitaciones-torrenciales-septiembre-de-2019-en-la-comunidad-valenciana/"
+    },
+    "Sri-Lanka": {
+      "cutoff_utc": "2017-05-20T00:00:00Z",
+      "rationale": "Uses a five-day buffer before the government post-disaster assessment dates the main rains.",
+      "region": "Sri Lanka monsoon flood episode",
+      "source": "https://ddlrs.uat.dmc.gov.lk/media/news/files/PDNA_SL_2017_NB0bohh.pdf#page=5"
+    },
+    "USA": {
+      "cutoff_utc": "2019-03-01T00:00:00Z",
+      "rationale": "Precedes the March rise documented by USACE and the second May\u2013June flood episode.",
+      "region": "Kansas City and the Lower Missouri",
+      "source": "https://www.nwk.usace.army.mil/Portals/29/Appendix%20A1%20Hydrology%20and%20Hydraulics.pdf#page=16"
+    }
+  },
+  "input_sha256": {
+    "catalog": "0c270d000ac74ba803b84a91c66d0beae3fc18d9e4a696cb16b73b1b3f508ec9",
+    "chronologies": "34305c8632d79f51b21d33417bd10eb2af4f12502b38fe08cbf7f2a8ef924c1f",
+    "development": "57b931a25e53be561b2e73f01f2e02c07d0414c204b755759a24247adc0646f1",
+    "reused_pairs": "e99e4f3595bf2eb3ff22ad2ea1580a58163a72689c3aa547b68e20b7043e3274",
+    "test": "92443bf1ad963a0089d9f2d560d2d80cfb615c61ed2a45d03a11c9da225e6af8"
+  },
+  "inventory_sha256": "8da40f8c49624cdea69fe52a1929f4b8a3da37f2284455e70cb2723fe1caba3b",
+  "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc",
+  "source_sha256": "defbc3e62b16c24546886dbc237b3011ec10fc4cd28842fe988225e73360b4c6"
+}

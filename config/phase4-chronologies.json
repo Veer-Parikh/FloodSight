@@ -1,0 +1,38 @@
+{
+  "Spain": {
+    "cutoff_utc": "2019-09-09T00:00:00Z",
+    "region": "Lower Segura, Alicante",
+    "source": "https://aemetblog.es/2019/09/26/analisis-meteorologico-y-climatico-temporal-de-precipitaciones-torrenciales-septiembre-de-2019-en-la-comunidad-valenciana/",
+    "rationale": "Conservative boundary before the September DANA episode."
+  },
+  "Ghana": {
+    "cutoff_utc": "2018-08-01T00:00:00Z",
+    "region": "Northern Ghana and the White Volta basin",
+    "source": "https://adore.ifrc.org/Download.aspx?FileId=245411#page=1",
+    "rationale": "Start of August precedes the documented early-August rains and subsequent flood response."
+  },
+  "India": {
+    "cutoff_utc": "2016-04-24T00:00:00Z",
+    "region": "Assam, including Kaziranga",
+    "source": "https://www.nrsc.gov.in/sites/default/files/pdf/DMSP/Flood_Hazard_Zonation_Atlas_of_Assam_using_multi_sensor_satellite_data1998_2023.pdf#page=49",
+    "rationale": "The first dated 2016 flood in the atlas precedes the July flood wave."
+  },
+  "Nigeria": {
+    "cutoff_utc": "2018-07-13T00:00:00Z",
+    "region": "Niger State",
+    "source": "https://adore.ifrc.org/Download.aspx?FileId=215893#page=2",
+    "rationale": "Start of the day of the documented July extreme rainfall and flash flood."
+  },
+  "Somalia": {
+    "cutoff_utc": "2018-04-01T00:00:00Z",
+    "region": "Belet Weyne and the Shabelle River",
+    "source": "https://www.unicef.org/somalia/stories/halimos-story",
+    "rationale": "Start of April precedes the documented April and May Gu-season flooding."
+  },
+  "Mekong": {
+    "cutoff_utc": "2018-06-01T00:00:00Z",
+    "region": "Northern Cambodia, Mekong basin",
+    "source": "https://www.mrcmekong.org/wp-content/uploads/2024/08/Annual-Mekong-Hydrology-Flood-and-Drought-Report-2018.pdf#page=95",
+    "rationale": "Start of June precedes the documented July flood episode and July 31 peak at Stung Treng."
+  }
+}

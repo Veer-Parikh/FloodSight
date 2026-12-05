@@ -16,3 +16,10 @@ FROM phase1 AS phase2
 USER root
 RUN python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torchvision==0.22.1
 USER 10001:10001
+
+
+FROM phase2 AS contextual
+USER root
+RUN python -m pip install --no-cache-dir \
+    scikit-learn==1.7.2 scipy==1.16.3 joblib==1.5.2 threadpoolctl==3.6.0
+USER 10001:10001
