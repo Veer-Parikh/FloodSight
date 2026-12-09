@@ -14,6 +14,8 @@ Build an independent earlier radar history to improve separation of longstanding
 - [x] Fit the local CPU reference and smoke-test full-chip georeferenced inference. [Model lineage](../../../reports/phase4-reference-release.json)
 - [x] Clear the pooled gate using a single-date fallback on the 36-chip reserve. [Fallback results](../../../reports/roadmap-fallback.md)
 - [x] Provide an aligned external-event scorer and exercise it on a synthetic fixture. [External runbook](../../runbooks/external-holdout.md)
+- [x] Improve the paired reserve using a fixed CPU combination and export a full-chip map. [CPU comparison](../../../reports/temporal-cpu-improvement.md)
+- [x] Compare CPU retraining and frozen-model combinations on the original windows and their spatial complement. [Spatial audit](../../audits/2026-12-09-temporal-spatial.md)
 - [ ] Validate the frozen model family on independently gathered real events and improve the lowest-scoring regions.
 
 The scope was added after the Phase 3 studies found a persistent permanent-water gap. Phase 4 begins with a catalog and an independently dated, one-chip temporal pilot.

@@ -56,3 +56,43 @@ Repeat the evaluation on the later 36-chip reserve by replacing the test subset 
 ```powershell
 docker compose run --rm -T @mounts contextual python -m floodsight.evaluation.temporal_confirmation --raw-root /raw --pairs /output/phase4-pairs-independent --temporal /output/contextual-20261205T050156Z-d77c54ff --study /output/phase3-study-20261203T104923Z-8b4bc398 --output /output/phase4-independent-run.json
 ```
+
+## CPU model improvement experiments
+
+The CPU challenger combines development pairs from the wider nine-event study and the original pilot. It withholds the final paired reserve and uses two separate inner validation events per fold. Use the existing pinned local products and acquisition manifests from this runbook.
+
+```powershell
+$mounts = @('--volume', "${PWD}/data/raw:/raw:ro", '--volume', "${PWD}/reports:/reports")
+docker compose run --rm -T @mounts contextual python -m floodsight.evaluation.temporal_challenger_study --raw-root /raw --pairs /reports/generated/phase4-pairs-independent --baseline /reports/phase4-independent-run.json --output /reports/generated --development /reports/generated/phase4-pairs-cross /reports/generated/phase4-pairs
+
+docker compose run --rm -T @mounts contextual python -m floodsight.evaluation.temporal_fusion --raw-root /raw --pairs /reports/generated/phase4-pairs-independent --baseline /reports/phase4-independent-run.json --temporal /reports/generated/contextual-20261205T050156Z-d77c54ff --single-date /reports/generated/fallback-20261205T091335Z-d3b21963 --output /reports/generated/temporal-fusion-run.json
+```
+
+Replace the generated run paths if you reproduce the earlier runs. The [CPU improvement plan](../plans/temporal-cpu-improvement.md) documents the comparison and selection rules.
+
+Export the fixed equal-weight combination with the same fold checkpoints. This accepts aligned products without any label files and writes class 255 where the prediction cannot be evaluated from both inputs.
+
+```powershell
+$mounts = @('--volume', "${PWD}/data/raw:/raw:ro", '--volume', "${PWD}/reports/generated:/output")
+$raw = '/raw/v1.1/data/flood_events/HandLabeled'
+$chip = 'Pakistan_1036366'
+docker compose run --rm -T @mounts contextual python -m floodsight.models.fusion_raster --rtc "/output/phase4-pairs-independent/$chip.tif" --radar "$raw/S1Hand/${chip}_S1Hand.tif" --optical "$raw/S2Hand/${chip}_S2Hand.tif" --temporal /output/contextual-20261205T050156Z-d77c54ff/run.json --single-date /output/fallback-20261205T091335Z-d3b21963/run.json --fold Pakistan --output "/output/fusion-export/${chip}-prediction.tif"
+```
+
+Use a new output path for repeat runs. The GeoTIFF sidecar records the exact model checkpoints and input products. See the [matched results](../../reports/temporal-cpu-improvement.md).
+
+Fit the optional score adjustment on the validation events shared by both frozen component models. The final reserve remains excluded from this choice.
+
+```powershell
+$mounts = @('--volume', "${PWD}/data/raw:/raw:ro", '--volume', "${PWD}/reports:/reports")
+docker compose run --rm -T @mounts contextual python -m floodsight.evaluation.fusion_calibration --raw-root /raw --pairs /reports/generated/phase4-pairs-independent --calibration /reports/generated/phase4-pairs-cross --fusion /reports/temporal-fusion-run.json --temporal /reports/generated/contextual-20261205T050156Z-d77c54ff --single-date /reports/generated/fallback-20261205T091335Z-d3b21963 --output /reports/generated/fusion-calibration-run.json
+```
+
+Check spatial coverage on the same acquisitions after the CPU challenger has finished. The command verifies checkpoint hashes and replays the original window counts before reporting the remaining pixels. The reserve chip IDs and outer evaluation events stay the same.
+
+```powershell
+$mounts = @('--volume', "${PWD}/data/raw:/raw:ro", '--volume', "${PWD}/reports:/reports")
+docker compose run --rm -T @mounts contextual python -m floodsight.evaluation.temporal_spatial --raw-root /raw --pairs /reports/generated/phase4-pairs-independent --fusion /reports/temporal-fusion-run.json --temporal /reports/generated/contextual-20261205T050156Z-d77c54ff --single-date /reports/generated/fallback-20261205T091335Z-d3b21963 --challenger /reports/generated/temporal-challenger-20261208T101228Z-9ddb61c3 --output /reports/generated/temporal-spatial-run.json
+```
+
+Use the generated challenger directory from your own run when repeating training. The manifest separates the original windows from the remaining pixels and includes an event breakdown for each model.

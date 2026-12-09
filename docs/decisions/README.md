@@ -26,4 +26,6 @@
 
 - [0014 · Use a two-stage model for the single-date fallback](0014-single-date-fallback.md) — accepted
 
+- [0015 · Combine the radar-history and single-date score maps](0015-fuse-frozen-flood-models.md) — accepted for research
+
 For a new ADR, record date, status, context, alternatives, decision, consequences and acceptance evidence. Link superseded records from the new ADR.

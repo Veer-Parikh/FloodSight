@@ -59,7 +59,7 @@ def _temporal_raster(root, chip, record):
 
 
 def _collect(raw, chip, temporal, training, sample_limit,
-             single_date_features=contextual_features):
+             single_date_features=contextual_features, temporal_extension=None):
     products = chip["products"]
     optical = _read(raw, products["optical"], OPTICAL).astype(np.float32).filled(np.nan)
     original = _read(raw, products["radar"], RADAR).astype(np.float32).filled(np.nan)
@@ -74,6 +74,8 @@ def _collect(raw, chip, temporal, training, sample_limit,
         target[~np.isfinite(paired).all(axis=0)] = IGNORE
         features = {"rtc_static": contextual_features(paired[:2], optical),
                     "rtc_temporal": contextual_features(paired[:2], optical, paired[2:6])}
+    if temporal is not None and temporal_extension is not None:
+        features['rtc_challenger'] = temporal_extension(paired[:2], optical, paired[2:6])
     chip_id = chip["chip_id"]
     rng = np.random.default_rng([SEED, int(chip_id.rsplit("_", 1)[1])])
     train = sample_indices(target.ravel(), rng, sample_limit) if training else np.array([], dtype=int)
